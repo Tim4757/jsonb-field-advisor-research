@@ -1,0 +1,208 @@
+{
+  "train": [
+    {
+      "name": "year_eq",
+      "weight": 12,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) = 2021",
+      "fields": [
+        "year"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "lang_eq",
+      "weight": 8,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{language}') = 'string' THEN (payload #>> '{language}')::text ELSE NULL END) = 'en'",
+      "fields": [
+        "language"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "type_eq",
+      "weight": 7,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{type}') = 'string' THEN (payload #>> '{type}')::text ELSE NULL END) = 'article'",
+      "fields": [
+        "kind"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "status_eq",
+      "weight": 9,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{open_access,oa_status}') = 'string' THEN (payload #>> '{open_access,oa_status}')::text ELSE NULL END) = 'gold'",
+      "fields": [
+        "status"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "topic_eq",
+      "weight": 12,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) = 'Medicine'",
+      "fields": [
+        "field"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "source_group",
+      "weight": 5,
+      "sql": "SELECT (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) AS source, count(*) FROM documents GROUP BY (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) ORDER BY source NULLS FIRST",
+      "fields": [
+        "source"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "citation_top",
+      "weight": 17,
+      "sql": "SELECT id, (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) AS c FROM documents ORDER BY c DESC NULLS LAST, id LIMIT 50",
+      "fields": [
+        "citations"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "year_group",
+      "weight": 8,
+      "sql": "SELECT (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) AS y, count(*) FROM documents GROUP BY (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) ORDER BY y NULLS FIRST",
+      "fields": [
+        "year"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "oa_eq",
+      "weight": 5,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{open_access,is_oa}') = 'boolean' THEN (payload #>> '{open_access,is_oa}')::boolean ELSE NULL END) = FALSE",
+      "fields": [
+        "oa"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "mixed",
+      "weight": 10,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) >= 2021 AND (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) >= 5",
+      "fields": [
+        "citations",
+        "year"
+      ],
+      "phase": 0
+    },
+    {
+      "name": "document_read",
+      "weight": 2,
+      "sql": "SELECT id, payload FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) = 'Medicine' ORDER BY id LIMIT 20",
+      "fields": [
+        "field"
+      ],
+      "phase": 0
+    }
+  ],
+  "heldout": [
+    {
+      "name": "year_eq",
+      "weight": 12,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) = 2022",
+      "fields": [
+        "year"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "lang_eq",
+      "weight": 8,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{language}') = 'string' THEN (payload #>> '{language}')::text ELSE NULL END) = 'es'",
+      "fields": [
+        "language"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "type_eq",
+      "weight": 7,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{type}') = 'string' THEN (payload #>> '{type}')::text ELSE NULL END) = 'article'",
+      "fields": [
+        "kind"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "status_eq",
+      "weight": 9,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{open_access,oa_status}') = 'string' THEN (payload #>> '{open_access,oa_status}')::text ELSE NULL END) = 'closed'",
+      "fields": [
+        "status"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "topic_eq",
+      "weight": 12,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) = 'Social Sciences'",
+      "fields": [
+        "field"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "source_group",
+      "weight": 5,
+      "sql": "SELECT (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) AS source, count(*) FROM documents GROUP BY (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) ORDER BY source NULLS FIRST",
+      "fields": [
+        "source"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "citation_top",
+      "weight": 17,
+      "sql": "SELECT id, (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) AS c FROM documents ORDER BY c DESC NULLS LAST, id LIMIT 50",
+      "fields": [
+        "citations"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "year_group",
+      "weight": 8,
+      "sql": "SELECT (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) AS y, count(*) FROM documents GROUP BY (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) ORDER BY y NULLS FIRST",
+      "fields": [
+        "year"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "oa_eq",
+      "weight": 5,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{open_access,is_oa}') = 'boolean' THEN (payload #>> '{open_access,is_oa}')::boolean ELSE NULL END) = TRUE",
+      "fields": [
+        "oa"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "mixed",
+      "weight": 10,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) >= 2022 AND (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) >= 20",
+      "fields": [
+        "citations",
+        "year"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "document_read",
+      "weight": 2,
+      "sql": "SELECT id, payload FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) = 'Social Sciences' ORDER BY id LIMIT 20",
+      "fields": [
+        "field"
+      ],
+      "phase": 1
+    }
+  ],
+  "kind": "controlled, researcher-designed; held-out parameters, same query families",
+  "weights": "fixed experimental weights; not observed production frequencies"
+}

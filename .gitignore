@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+work/
+tmp/
+data/*
+!data/manifest.json
+report/*.log
+report/*.aux
+report/*.toc
+report/*.out
+report/*.xdv
+results/reproduction/
+output/
+.env

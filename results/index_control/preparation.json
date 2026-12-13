@@ -1,0 +1,55 @@
+{
+  "J0": {
+    "table": "idxctl_j0",
+    "fields": [],
+    "migration_ms": 11114.50060000061,
+    "index_build_ms": 0.0022000021999701858,
+    "table_bytes": 331841536,
+    "index_bytes": 1138688,
+    "total_bytes": 332980224
+  },
+  "JE": {
+    "table": "idxctl_je",
+    "fields": [],
+    "migration_ms": 10104.59880000053,
+    "index_build_ms": 19631.717400003254,
+    "table_bytes": 331841536,
+    "index_bytes": 3792896,
+    "total_bytes": 335634432
+  },
+  "MG": {
+    "table": "idxctl_mg",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "migration_ms": 24477.33479999806,
+    "index_build_ms": 0.0015000005078036338,
+    "table_bytes": 333062144,
+    "index_bytes": 1138688,
+    "total_bytes": 334200832
+  },
+  "JET": {
+    "table": "idxctl_jet",
+    "fields": [],
+    "migration_ms": 10186.0239000016,
+    "index_build_ms": 69228.8770999985,
+    "table_bytes": 331841536,
+    "index_bytes": 10878976,
+    "total_bytes": 342720512
+  },
+  "MGT": {
+    "table": "idxctl_mgt",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "migration_ms": 24270.21650000097,
+    "index_build_ms": 32290.396000000328,
+    "table_bytes": 333062144,
+    "index_bytes": 10878976,
+    "total_bytes": 343941120
+  }
+}

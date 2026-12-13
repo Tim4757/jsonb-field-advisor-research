@@ -1,0 +1,330 @@
+{
+  "selected": [
+    "citations",
+    "year",
+    "field"
+  ],
+  "frequency": [
+    "year",
+    "citations",
+    "field"
+  ],
+  "manual": [
+    "citations",
+    "year",
+    "field"
+  ],
+  "train_rows": 2000,
+  "baseline_weighted_ms": 25730.5539,
+  "selection_weighted_ms": 7588.3205,
+  "history": [
+    {
+      "step": 1,
+      "field": "year",
+      "selected": [
+        "year"
+      ],
+      "weighted_ms": 18304.9726,
+      "storage_ratio": 1.0,
+      "write_ratio": 1.1554342104823894,
+      "improvement": 0.28859002914818704,
+      "migration_ms": 703.412599999865,
+      "eligible": true
+    },
+    {
+      "step": 1,
+      "field": "citations",
+      "selected": [
+        "citations"
+      ],
+      "weighted_ms": 17484.8412,
+      "storage_ratio": 1.0,
+      "write_ratio": 1.0930055458432513,
+      "improvement": 0.32046386300296476,
+      "migration_ms": 615.9064000003127,
+      "eligible": true
+    },
+    {
+      "step": 1,
+      "field": "kind",
+      "selected": [
+        "kind"
+      ],
+      "weighted_ms": 24781.3141,
+      "storage_ratio": 1.0012269938650307,
+      "write_ratio": 1.183548085921808,
+      "improvement": 0.036891541615821935,
+      "migration_ms": 595.2311999999438,
+      "eligible": false
+    },
+    {
+      "step": 1,
+      "field": "language",
+      "selected": [
+        "language"
+      ],
+      "weighted_ms": 25627.651700000002,
+      "storage_ratio": 1.0,
+      "write_ratio": 1.2452404453737593,
+      "improvement": 0.003999222107690298,
+      "migration_ms": 596.5690000002724,
+      "eligible": false
+    },
+    {
+      "step": 1,
+      "field": "oa",
+      "selected": [
+        "oa"
+      ],
+      "weighted_ms": 24879.9036,
+      "storage_ratio": 1.0,
+      "write_ratio": 1.0944514489262,
+      "improvement": 0.03305992958045095,
+      "migration_ms": 656.9430999998076,
+      "eligible": false
+    },
+    {
+      "step": 1,
+      "field": "status",
+      "selected": [
+        "status"
+      ],
+      "weighted_ms": 23375.111100000002,
+      "storage_ratio": 1.0006134969325153,
+      "write_ratio": 1.1280143536854021,
+      "improvement": 0.09154263873036939,
+      "migration_ms": 569.2739999994956,
+      "eligible": true
+    },
+    {
+      "step": 1,
+      "field": "field",
+      "selected": [
+        "field"
+      ],
+      "weighted_ms": 22076.971700000002,
+      "storage_ratio": 1.001840490797546,
+      "write_ratio": 1.1692463313640415,
+      "improvement": 0.14199391953237342,
+      "migration_ms": 626.2572000005093,
+      "eligible": true
+    },
+    {
+      "step": 1,
+      "field": "source",
+      "selected": [
+        "source"
+      ],
+      "weighted_ms": 24386.9872,
+      "storage_ratio": 1.0042944785276073,
+      "write_ratio": 1.0925589405810987,
+      "improvement": 0.05221678107753442,
+      "migration_ms": 898.6272000001918,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "year",
+      "selected": [
+        "citations",
+        "year"
+      ],
+      "weighted_ms": 12039.9885,
+      "storage_ratio": 1.0012269938650307,
+      "write_ratio": 1.2541406502409407,
+      "improvement": 0.3114041836422283,
+      "migration_ms": 790.7979999999952,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "kind",
+      "selected": [
+        "citations",
+        "kind"
+      ],
+      "weighted_ms": 14697.821,
+      "storage_ratio": 1.0012269938650307,
+      "write_ratio": 1.0488190740507877,
+      "improvement": 0.1593963690102029,
+      "migration_ms": 876.6051000002335,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "language",
+      "selected": [
+        "citations",
+        "language"
+      ],
+      "weighted_ms": 13894.0855,
+      "storage_ratio": 1.0,
+      "write_ratio": 1.0574151125434135,
+      "improvement": 0.20536392975647957,
+      "migration_ms": 790.9579000006488,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "oa",
+      "selected": [
+        "citations",
+        "oa"
+      ],
+      "weighted_ms": 14396.918,
+      "storage_ratio": 1.0,
+      "write_ratio": 1.0219711984118065,
+      "improvement": 0.17660573319933837,
+      "migration_ms": 724.3329000002632,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "status",
+      "selected": [
+        "citations",
+        "status"
+      ],
+      "weighted_ms": 13731.3395,
+      "storage_ratio": 1.0012269938650307,
+      "write_ratio": 1.0525629170000443,
+      "improvement": 0.21467176379045405,
+      "migration_ms": 705.3297000002203,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "field",
+      "selected": [
+        "citations",
+        "field"
+      ],
+      "weighted_ms": 12464.9617,
+      "storage_ratio": 1.0024539877300613,
+      "write_ratio": 1.054930592571738,
+      "improvement": 0.28709894717259427,
+      "migration_ms": 751.6485999994984,
+      "eligible": true
+    },
+    {
+      "step": 2,
+      "field": "source",
+      "selected": [
+        "citations",
+        "source"
+      ],
+      "weighted_ms": 14493.5804,
+      "storage_ratio": 1.0042944785276073,
+      "write_ratio": 1.0469439996320329,
+      "improvement": 0.17107737872963916,
+      "migration_ms": 790.0416000002224,
+      "eligible": true
+    },
+    {
+      "step": 3,
+      "field": "kind",
+      "selected": [
+        "citations",
+        "year",
+        "kind"
+      ],
+      "weighted_ms": 9042.1351,
+      "storage_ratio": 1.0024539877300613,
+      "write_ratio": 1.133764581902917,
+      "improvement": 0.24899138400339835,
+      "migration_ms": 947.8929999995671,
+      "eligible": true
+    },
+    {
+      "step": 3,
+      "field": "language",
+      "selected": [
+        "citations",
+        "year",
+        "language"
+      ],
+      "weighted_ms": 8897.5106,
+      "storage_ratio": 1.0012269938650307,
+      "write_ratio": 1.1478044566308825,
+      "improvement": 0.26100339713779624,
+      "migration_ms": 973.7057000002096,
+      "eligible": true
+    },
+    {
+      "step": 3,
+      "field": "oa",
+      "selected": [
+        "citations",
+        "year",
+        "oa"
+      ],
+      "weighted_ms": 9484.2571,
+      "storage_ratio": 1.0012269938650307,
+      "write_ratio": 1.1636693296061826,
+      "improvement": 0.21227025258371293,
+      "migration_ms": 980.5311999998594,
+      "eligible": true
+    },
+    {
+      "step": 3,
+      "field": "status",
+      "selected": [
+        "citations",
+        "year",
+        "status"
+      ],
+      "weighted_ms": 8615.2806,
+      "storage_ratio": 1.001840490797546,
+      "write_ratio": 1.1312318404328363,
+      "improvement": 0.28444444942783786,
+      "migration_ms": 973.4956000002057,
+      "eligible": true
+    },
+    {
+      "step": 3,
+      "field": "field",
+      "selected": [
+        "citations",
+        "year",
+        "field"
+      ],
+      "weighted_ms": 7588.3205,
+      "storage_ratio": 1.0030674846625767,
+      "write_ratio": 1.1436255073921704,
+      "improvement": 0.3697402202668217,
+      "migration_ms": 1002.3230999995576,
+      "eligible": true
+    },
+    {
+      "step": 3,
+      "field": "source",
+      "selected": [
+        "citations",
+        "year",
+        "source"
+      ],
+      "weighted_ms": 9498.3274,
+      "storage_ratio": 1.0049079754601227,
+      "write_ratio": 1.138276630415228,
+      "improvement": 0.21110162189938964,
+      "migration_ms": 921.9368999993094,
+      "eligible": true
+    }
+  ],
+  "max_fields": 3,
+  "storage_ratio_limit": 1.5,
+  "write_ratio_limit": 2.0,
+  "min_improvement": 0.05,
+  "weights": {
+    "year": 30,
+    "language": 8,
+    "kind": 7,
+    "status": 9,
+    "field": 14,
+    "source": 5,
+    "citations": 27,
+    "oa": 5
+  },
+  "selection_indexed": false,
+  "write_cost_mode": "rolled-back execution; not durable commit"
+}

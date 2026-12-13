@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "server_version": "17.2",
+    "data_directory": "C:/Users/ADMIN/Documents/Codex/2026-09-21/new-chat/work/json_pg",
+    "shared_buffers": "128MB",
+    "work_mem": "32MB",
+    "jit": "off",
+    "max_parallel_workers_per_gather": "0",
+    "fsync": "on",
+    "synchronous_commit": "on"
+  },
+  "n": 49987
+}

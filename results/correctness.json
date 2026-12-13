@@ -1,0 +1,5 @@
+{
+  "query_comparisons": 176,
+  "passed": true,
+  "note": "Held-out queries on all configurations; edge cases covered by pytest separately"
+}

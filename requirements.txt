@@ -1,0 +1,6 @@
+psycopg[binary]==3.3.6
+pglast==8.5
+matplotlib==3.11.2
+requests==2.34.2
+pytest==9.1.1
+reportlab==4.4.9

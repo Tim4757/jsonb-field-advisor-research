@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "query_comparisons": 55,
+  "raw_samples": 550,
+  "rounds": 10,
+  "configs": 5,
+  "completed_at": "2026-10-07T13:33:14.256749+00:00"
+}

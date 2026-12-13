@@ -1,0 +1,231 @@
+{
+  "created_at": "2026-10-07T12:54:56.299181+00:00",
+  "n": 49987,
+  "repeats": 10,
+  "warmup": 1,
+  "query_order_seed": 49010,
+  "representation_order_seed": 79010,
+  "selected": [
+    "citations",
+    "field",
+    "year"
+  ],
+  "configs": {
+    "J0": [],
+    "JE": [],
+    "MG": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "JET": [],
+    "MGT": [
+      "citations",
+      "field",
+      "year"
+    ]
+  },
+  "indexes": {
+    "J0": [],
+    "JE": [
+      "CREATE INDEX idxctl_je_citations_idx ON research.idxctl_je ((CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END))",
+      "CREATE INDEX idxctl_je_field_idx ON research.idxctl_je ((CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END))",
+      "CREATE INDEX idxctl_je_year_idx ON research.idxctl_je ((CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END))"
+    ],
+    "MG": [],
+    "JET": [
+      "CREATE INDEX idxctl_jet_year_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_language_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{language}') = 'string' THEN (payload #>> '{language}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_kind_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{type}') = 'string' THEN (payload #>> '{type}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_status_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{open_access,oa_status}') = 'string' THEN (payload #>> '{open_access,oa_status}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_field_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_oa_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{open_access,is_oa}') = 'boolean' THEN (payload #>> '{open_access,is_oa}')::boolean ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_source_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_jet_top_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) DESC NULLS LAST, id)",
+      "CREATE INDEX idxctl_jet_mixed_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END), (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END))",
+      "CREATE INDEX idxctl_jet_document_idx ON research.idxctl_jet ((CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END), id)"
+    ],
+    "MGT": [
+      "CREATE INDEX idxctl_mgt_year_idx ON research.idxctl_mgt (p_year NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_language_idx ON research.idxctl_mgt ((CASE WHEN jsonb_typeof(payload #> '{language}') = 'string' THEN (payload #>> '{language}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_kind_idx ON research.idxctl_mgt ((CASE WHEN jsonb_typeof(payload #> '{type}') = 'string' THEN (payload #>> '{type}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_status_idx ON research.idxctl_mgt ((CASE WHEN jsonb_typeof(payload #> '{open_access,oa_status}') = 'string' THEN (payload #>> '{open_access,oa_status}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_field_idx ON research.idxctl_mgt (p_field NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_oa_idx ON research.idxctl_mgt ((CASE WHEN jsonb_typeof(payload #> '{open_access,is_oa}') = 'boolean' THEN (payload #>> '{open_access,is_oa}')::boolean ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_source_idx ON research.idxctl_mgt ((CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) NULLS FIRST)",
+      "CREATE INDEX idxctl_mgt_top_idx ON research.idxctl_mgt (p_citations DESC NULLS LAST, id)",
+      "CREATE INDEX idxctl_mgt_mixed_idx ON research.idxctl_mgt (p_year, p_citations)",
+      "CREATE INDEX idxctl_mgt_document_idx ON research.idxctl_mgt (p_field, id)"
+    ]
+  },
+  "queries": [
+    {
+      "name": "year_eq",
+      "weight": 12,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) = 2022",
+      "fields": [
+        "year"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "lang_eq",
+      "weight": 8,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{language}') = 'string' THEN (payload #>> '{language}')::text ELSE NULL END) = 'es'",
+      "fields": [
+        "language"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "type_eq",
+      "weight": 7,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{type}') = 'string' THEN (payload #>> '{type}')::text ELSE NULL END) = 'article'",
+      "fields": [
+        "kind"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "status_eq",
+      "weight": 9,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{open_access,oa_status}') = 'string' THEN (payload #>> '{open_access,oa_status}')::text ELSE NULL END) = 'closed'",
+      "fields": [
+        "status"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "topic_eq",
+      "weight": 12,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) = 'Social Sciences'",
+      "fields": [
+        "field"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "source_group",
+      "weight": 5,
+      "sql": "SELECT (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) AS source, count(*) FROM documents GROUP BY (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) ORDER BY source NULLS FIRST",
+      "fields": [
+        "source"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "citation_top",
+      "weight": 17,
+      "sql": "SELECT id, (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) AS c FROM documents ORDER BY c DESC NULLS LAST, id LIMIT 50",
+      "fields": [
+        "citations"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "year_group",
+      "weight": 8,
+      "sql": "SELECT (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) AS y, count(*) FROM documents GROUP BY (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) ORDER BY y NULLS FIRST",
+      "fields": [
+        "year"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "oa_eq",
+      "weight": 5,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{open_access,is_oa}') = 'boolean' THEN (payload #>> '{open_access,is_oa}')::boolean ELSE NULL END) = TRUE",
+      "fields": [
+        "oa"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "mixed",
+      "weight": 10,
+      "sql": "SELECT count(*) FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) >= 2022 AND (CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) >= 20",
+      "fields": [
+        "citations",
+        "year"
+      ],
+      "phase": 1
+    },
+    {
+      "name": "document_read",
+      "weight": 2,
+      "sql": "SELECT id, payload FROM documents WHERE (CASE WHEN jsonb_typeof(payload #> '{primary_topic,field,display_name}') = 'string' THEN (payload #>> '{primary_topic,field,display_name}')::text ELSE NULL END) = 'Social Sciences' ORDER BY id LIMIT 20",
+      "fields": [
+        "field"
+      ],
+      "phase": 1
+    }
+  ],
+  "profiles": {
+    "balanced": {
+      "title": "Исходная смешанная нагрузка",
+      "weights": {
+        "year_eq": 12,
+        "lang_eq": 8,
+        "type_eq": 7,
+        "status_eq": 9,
+        "topic_eq": 12,
+        "source_group": 5,
+        "citation_top": 17,
+        "year_group": 8,
+        "oa_eq": 5,
+        "mixed": 10,
+        "document_read": 2
+      }
+    },
+    "filters": {
+      "title": "Преобладание фильтров",
+      "weights": {
+        "year_eq": 20,
+        "lang_eq": 20,
+        "type_eq": 20,
+        "status_eq": 20,
+        "topic_eq": 20,
+        "source_group": 1,
+        "citation_top": 1,
+        "year_group": 1,
+        "oa_eq": 20,
+        "mixed": 2,
+        "document_read": 1
+      }
+    },
+    "analytics": {
+      "title": "Группировки и сортировка",
+      "weights": {
+        "year_eq": 1,
+        "lang_eq": 1,
+        "type_eq": 1,
+        "status_eq": 1,
+        "topic_eq": 1,
+        "source_group": 25,
+        "citation_top": 25,
+        "year_group": 25,
+        "oa_eq": 1,
+        "mixed": 1,
+        "document_read": 1
+      }
+    },
+    "limited": {
+      "title": "Частый LIMIT и редкие полные проходы",
+      "weights": {
+        "year_eq": 1,
+        "lang_eq": 1,
+        "type_eq": 10,
+        "status_eq": 1,
+        "topic_eq": 1,
+        "source_group": 5,
+        "citation_top": 5,
+        "year_group": 1,
+        "oa_eq": 1,
+        "mixed": 1,
+        "document_read": 100
+      }
+    }
+  },
+  "writes": "100 rows, 3 repeats, execution only; ROLLBACK; VACUUM without ANALYZE",
+  "purpose": "Post-hoc strengthening of index baseline, SQL-shape-defined and frozen before this series. No optimality claim, no selection retuning, original results retained."
+}

@@ -1,0 +1,185 @@
+{
+  "samples": {
+    "10000": {
+      "n": 10000,
+      "json_bytes": 139251031,
+      "mean_json_bytes": 13925.1031,
+      "fields": {
+        "year": {
+          "path": [
+            "publication_year"
+          ],
+          "type_counts": {
+            "int": 10000
+          },
+          "present_nonnull": 10000
+        },
+        "citations": {
+          "path": [
+            "cited_by_count"
+          ],
+          "type_counts": {
+            "int": 10000
+          },
+          "present_nonnull": 10000
+        },
+        "kind": {
+          "path": [
+            "type"
+          ],
+          "type_counts": {
+            "str": 10000
+          },
+          "present_nonnull": 10000
+        },
+        "language": {
+          "path": [
+            "language"
+          ],
+          "type_counts": {
+            "str": 9075,
+            "NoneType": 925
+          },
+          "present_nonnull": 9075
+        },
+        "oa": {
+          "path": [
+            "open_access",
+            "is_oa"
+          ],
+          "type_counts": {
+            "bool": 10000
+          },
+          "present_nonnull": 10000
+        },
+        "status": {
+          "path": [
+            "open_access",
+            "oa_status"
+          ],
+          "type_counts": {
+            "str": 10000
+          },
+          "present_nonnull": 10000
+        },
+        "field": {
+          "path": [
+            "primary_topic",
+            "field",
+            "display_name"
+          ],
+          "type_counts": {
+            "str": 9260,
+            "NoneType": 740
+          },
+          "present_nonnull": 9260
+        },
+        "source": {
+          "path": [
+            "primary_location",
+            "source",
+            "display_name"
+          ],
+          "type_counts": {
+            "str": 9062,
+            "NoneType": 938
+          },
+          "present_nonnull": 9062
+        }
+      }
+    },
+    "49987": {
+      "n": 49987,
+      "json_bytes": 695125449,
+      "mean_json_bytes": 13906.12457238882,
+      "fields": {
+        "year": {
+          "path": [
+            "publication_year"
+          ],
+          "type_counts": {
+            "int": 49987
+          },
+          "present_nonnull": 49987
+        },
+        "citations": {
+          "path": [
+            "cited_by_count"
+          ],
+          "type_counts": {
+            "int": 49987
+          },
+          "present_nonnull": 49987
+        },
+        "kind": {
+          "path": [
+            "type"
+          ],
+          "type_counts": {
+            "str": 49987
+          },
+          "present_nonnull": 49987
+        },
+        "language": {
+          "path": [
+            "language"
+          ],
+          "type_counts": {
+            "str": 45440,
+            "NoneType": 4547
+          },
+          "present_nonnull": 45440
+        },
+        "oa": {
+          "path": [
+            "open_access",
+            "is_oa"
+          ],
+          "type_counts": {
+            "bool": 49987
+          },
+          "present_nonnull": 49987
+        },
+        "status": {
+          "path": [
+            "open_access",
+            "oa_status"
+          ],
+          "type_counts": {
+            "str": 49987
+          },
+          "present_nonnull": 49987
+        },
+        "field": {
+          "path": [
+            "primary_topic",
+            "field",
+            "display_name"
+          ],
+          "type_counts": {
+            "str": 46310,
+            "NoneType": 3677
+          },
+          "present_nonnull": 46310
+        },
+        "source": {
+          "path": [
+            "primary_location",
+            "source",
+            "display_name"
+          ],
+          "type_counts": {
+            "str": 45329,
+            "NoneType": 4658
+          },
+          "present_nonnull": 45329
+        }
+      }
+    }
+  },
+  "unique_ids": 49987,
+  "sha256_verified": "78c061b50da693e239d0c607d2e556de22c23feeac27d5031d4622f1af12e2c1",
+  "actual_uncompressed_bytes": 695125449,
+  "lf_normalized_bytes": 695075462,
+  "note": "Original manifest counts UTF-8 lines with LF; Windows physical stream may use CRLF. Snapshot preserved."
+}

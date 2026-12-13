@@ -1,0 +1,2482 @@
+[
+  {
+    "n": 2000,
+    "config": "J0",
+    "fields": [],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 344.1265999999814,
+    "index_build_ms": 0.00030000046535860747,
+    "table_bytes": 13287424,
+    "index_bytes": 65536,
+    "total_bytes": 13352960,
+    "weighted_ms": 22743.85495,
+    "queries": {
+      "year_eq": {
+        "median_ms": 225.78665,
+        "p95_ms": 242.5742,
+        "q1_ms": 221.164325,
+        "q3_ms": 229.4832
+      },
+      "lang_eq": {
+        "median_ms": 217.02495,
+        "p95_ms": 227.7677,
+        "q1_ms": 213.163325,
+        "q3_ms": 220.533925
+      },
+      "type_eq": {
+        "median_ms": 222.17534999999998,
+        "p95_ms": 238.5853,
+        "q1_ms": 218.0038,
+        "q3_ms": 228.194825
+      },
+      "status_eq": {
+        "median_ms": 223.19774999999998,
+        "p95_ms": 245.7768,
+        "q1_ms": 221.425925,
+        "q3_ms": 227.93392500000002
+      },
+      "topic_eq": {
+        "median_ms": 218.7074,
+        "p95_ms": 228.5807,
+        "q1_ms": 214.8091,
+        "q3_ms": 223.054625
+      },
+      "source_group": {
+        "median_ms": 219.65460000000002,
+        "p95_ms": 235.7057,
+        "q1_ms": 216.83365,
+        "q3_ms": 225.32085
+      },
+      "citation_top": {
+        "median_ms": 225.87369999999999,
+        "p95_ms": 242.3654,
+        "q1_ms": 222.99525,
+        "q3_ms": 230.0972
+      },
+      "year_group": {
+        "median_ms": 225.45280000000002,
+        "p95_ms": 248.711,
+        "q1_ms": 221.36945,
+        "q3_ms": 232.0446
+      },
+      "oa_eq": {
+        "median_ms": 224.82725,
+        "p95_ms": 233.2997,
+        "q1_ms": 221.165175,
+        "q3_ms": 228.6033
+      },
+      "mixed": {
+        "median_ms": 377.9402,
+        "p95_ms": 422.3885,
+        "q1_ms": 372.40195,
+        "q3_ms": 382.78177500000004
+      },
+      "document_read": {
+        "median_ms": 232.2165,
+        "p95_ms": 245.5551,
+        "q1_ms": 229.749375,
+        "q3_ms": 235.47017499999998
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 10.14735,
+        "samples_ms": [
+          11.9493,
+          11.3915,
+          9.2153,
+          9.3387,
+          9.3504,
+          9.7164,
+          10.2999,
+          9.9948,
+          13.176,
+          12.2328
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 107.9505,
+        "samples_ms": [
+          106.1394,
+          105.4338,
+          112.808,
+          108.3699,
+          110.1138,
+          107.5311,
+          112.09,
+          106.8957,
+          106.9002,
+          109.664
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 108.57425,
+        "samples_ms": [
+          110.1071,
+          107.4831,
+          108.155,
+          110.1386,
+          108.9935,
+          113.9683,
+          108.1346,
+          104.3639,
+          106.8403,
+          110.4068
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 12.56035,
+        "samples_ms": [
+          12.397,
+          12.7237,
+          15.2606,
+          12.808,
+          12.3621,
+          12.3791,
+          11.9741,
+          11.9848,
+          12.9006,
+          12.9474
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "JE",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "expression",
+    "migration_ms": 364.474799999698,
+    "index_build_ms": 720.8474000008209,
+    "table_bytes": 13287424,
+    "index_bytes": 229376,
+    "total_bytes": 13516800,
+    "weighted_ms": 13320.8979,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.5790500000000001,
+        "p95_ms": 1.0419,
+        "q1_ms": 0.52515,
+        "q3_ms": 0.687975
+      },
+      "lang_eq": {
+        "median_ms": 215.58245,
+        "p95_ms": 234.9869,
+        "q1_ms": 211.18734999999998,
+        "q3_ms": 225.49555
+      },
+      "type_eq": {
+        "median_ms": 220.63369999999998,
+        "p95_ms": 253.5717,
+        "q1_ms": 217.48542500000002,
+        "q3_ms": 222.9402
+      },
+      "status_eq": {
+        "median_ms": 221.24865,
+        "p95_ms": 248.2493,
+        "q1_ms": 218.596475,
+        "q3_ms": 226.025575
+      },
+      "topic_eq": {
+        "median_ms": 0.52005,
+        "p95_ms": 1.1423,
+        "q1_ms": 0.482625,
+        "q3_ms": 0.593175
+      },
+      "source_group": {
+        "median_ms": 216.25685,
+        "p95_ms": 258.4656,
+        "q1_ms": 213.788125,
+        "q3_ms": 222.726475
+      },
+      "citation_top": {
+        "median_ms": 223.62855,
+        "p95_ms": 255.3693,
+        "q1_ms": 220.9004,
+        "q3_ms": 227.54387499999999
+      },
+      "year_group": {
+        "median_ms": 228.3854,
+        "p95_ms": 252.2718,
+        "q1_ms": 223.99625000000003,
+        "q3_ms": 236.86509999999998
+      },
+      "oa_eq": {
+        "median_ms": 221.50215,
+        "p95_ms": 243.5741,
+        "q1_ms": 218.84310000000002,
+        "q3_ms": 226.366325
+      },
+      "mixed": {
+        "median_ms": 17.6214,
+        "p95_ms": 20.7238,
+        "q1_ms": 17.201825,
+        "q3_ms": 18.7023
+      },
+      "document_read": {
+        "median_ms": 26.7989,
+        "p95_ms": 31.9663,
+        "q1_ms": 26.093575,
+        "q3_ms": 28.30295
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 48.806799999999996,
+        "samples_ms": [
+          49.0768,
+          48.7168,
+          48.5179,
+          48.8968,
+          49.039,
+          47.9509,
+          54.298,
+          49.6053,
+          47.3868,
+          46.3568
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 109.33555000000001,
+        "samples_ms": [
+          113.0649,
+          109.5181,
+          110.6683,
+          107.9741,
+          116.0274,
+          107.0368,
+          109.153,
+          107.5057,
+          108.9935,
+          118.0272
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 110.79374999999999,
+        "samples_ms": [
+          115.5035,
+          109.2288,
+          108.3221,
+          111.2341,
+          109.8484,
+          109.0101,
+          110.3534,
+          111.2811,
+          118.6339,
+          114.2942
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 50.0403,
+        "samples_ms": [
+          55.6827,
+          52.4298,
+          50.2874,
+          49.4695,
+          49.4773,
+          51.068,
+          58.9557,
+          49.4626,
+          48.8294,
+          49.7932
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "MF",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 941.1929000007149,
+    "index_build_ms": 0.0002999995558639057,
+    "table_bytes": 13328384,
+    "index_bytes": 65536,
+    "total_bytes": 13393920,
+    "weighted_ms": 7497.78,
+    "queries": {
+      "year_eq": {
+        "median_ms": 1.1836,
+        "p95_ms": 1.3659,
+        "q1_ms": 1.085675,
+        "q3_ms": 1.2166249999999998
+      },
+      "lang_eq": {
+        "median_ms": 212.2256,
+        "p95_ms": 225.1839,
+        "q1_ms": 210.710075,
+        "q3_ms": 215.404575
+      },
+      "type_eq": {
+        "median_ms": 219.45655,
+        "p95_ms": 227.4512,
+        "q1_ms": 216.81847499999998,
+        "q3_ms": 222.66395
+      },
+      "status_eq": {
+        "median_ms": 218.8939,
+        "p95_ms": 232.2263,
+        "q1_ms": 218.0993,
+        "q3_ms": 226.581025
+      },
+      "topic_eq": {
+        "median_ms": 0.8672,
+        "p95_ms": 1.1444,
+        "q1_ms": 0.767225,
+        "q3_ms": 0.951125
+      },
+      "source_group": {
+        "median_ms": 216.3844,
+        "p95_ms": 228.4869,
+        "q1_ms": 214.49755,
+        "q3_ms": 219.606375
+      },
+      "citation_top": {
+        "median_ms": 1.8684,
+        "p95_ms": 2.1166,
+        "q1_ms": 1.8128,
+        "q3_ms": 1.933575
+      },
+      "year_group": {
+        "median_ms": 1.92685,
+        "p95_ms": 2.3151,
+        "q1_ms": 1.8198750000000001,
+        "q3_ms": 2.02365
+      },
+      "oa_eq": {
+        "median_ms": 219.88605,
+        "p95_ms": 230.1255,
+        "q1_ms": 218.15404999999998,
+        "q3_ms": 222.055825
+      },
+      "mixed": {
+        "median_ms": 1.21075,
+        "p95_ms": 1.9614,
+        "q1_ms": 1.1274499999999998,
+        "q3_ms": 1.290875
+      },
+      "document_read": {
+        "median_ms": 14.243649999999999,
+        "p95_ms": 17.2997,
+        "q1_ms": 13.94665,
+        "q3_ms": 14.556125000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 46.43195,
+        "samples_ms": [
+          53.1154,
+          54.0895,
+          46.4069,
+          45.9875,
+          46.3182,
+          46.824,
+          46.457,
+          48.8784,
+          46.1326,
+          45.9356
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 109.50145,
+        "samples_ms": [
+          110.7608,
+          109.5078,
+          109.206,
+          119.3634,
+          109.4951,
+          109.9406,
+          111.3186,
+          107.9748,
+          107.7976,
+          108.2406
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 111.41704999999999,
+        "samples_ms": [
+          111.4626,
+          118.8999,
+          108.0297,
+          110.2585,
+          109.4972,
+          114.6908,
+          111.3715,
+          112.4076,
+          111.0807,
+          119.871
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 49.52405,
+        "samples_ms": [
+          49.5936,
+          51.9963,
+          50.0199,
+          51.2608,
+          49.027,
+          49.1193,
+          49.0378,
+          49.4545,
+          49.1614,
+          49.6219
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "MM",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 941.1929000007149,
+    "index_build_ms": 0.0002999995558639057,
+    "table_bytes": 13328384,
+    "index_bytes": 65536,
+    "total_bytes": 13393920,
+    "shared_measurement_with": "MF",
+    "weighted_ms": 7497.78,
+    "queries": {
+      "year_eq": {
+        "median_ms": 1.1836,
+        "p95_ms": 1.3659,
+        "q1_ms": 1.085675,
+        "q3_ms": 1.2166249999999998
+      },
+      "lang_eq": {
+        "median_ms": 212.2256,
+        "p95_ms": 225.1839,
+        "q1_ms": 210.710075,
+        "q3_ms": 215.404575
+      },
+      "type_eq": {
+        "median_ms": 219.45655,
+        "p95_ms": 227.4512,
+        "q1_ms": 216.81847499999998,
+        "q3_ms": 222.66395
+      },
+      "status_eq": {
+        "median_ms": 218.8939,
+        "p95_ms": 232.2263,
+        "q1_ms": 218.0993,
+        "q3_ms": 226.581025
+      },
+      "topic_eq": {
+        "median_ms": 0.8672,
+        "p95_ms": 1.1444,
+        "q1_ms": 0.767225,
+        "q3_ms": 0.951125
+      },
+      "source_group": {
+        "median_ms": 216.3844,
+        "p95_ms": 228.4869,
+        "q1_ms": 214.49755,
+        "q3_ms": 219.606375
+      },
+      "citation_top": {
+        "median_ms": 1.8684,
+        "p95_ms": 2.1166,
+        "q1_ms": 1.8128,
+        "q3_ms": 1.933575
+      },
+      "year_group": {
+        "median_ms": 1.92685,
+        "p95_ms": 2.3151,
+        "q1_ms": 1.8198750000000001,
+        "q3_ms": 2.02365
+      },
+      "oa_eq": {
+        "median_ms": 219.88605,
+        "p95_ms": 230.1255,
+        "q1_ms": 218.15404999999998,
+        "q3_ms": 222.055825
+      },
+      "mixed": {
+        "median_ms": 1.21075,
+        "p95_ms": 1.9614,
+        "q1_ms": 1.1274499999999998,
+        "q3_ms": 1.290875
+      },
+      "document_read": {
+        "median_ms": 14.243649999999999,
+        "p95_ms": 17.2997,
+        "q1_ms": 13.94665,
+        "q3_ms": 14.556125000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 46.43195,
+        "samples_ms": [
+          53.1154,
+          54.0895,
+          46.4069,
+          45.9875,
+          46.3182,
+          46.824,
+          46.457,
+          48.8784,
+          46.1326,
+          45.9356
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 109.50145,
+        "samples_ms": [
+          110.7608,
+          109.5078,
+          109.206,
+          119.3634,
+          109.4951,
+          109.9406,
+          111.3186,
+          107.9748,
+          107.7976,
+          108.2406
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 111.41704999999999,
+        "samples_ms": [
+          111.4626,
+          118.8999,
+          108.0297,
+          110.2585,
+          109.4972,
+          114.6908,
+          111.3715,
+          112.4076,
+          111.0807,
+          119.871
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 49.52405,
+        "samples_ms": [
+          49.5936,
+          51.9963,
+          50.0199,
+          51.2608,
+          49.027,
+          49.1193,
+          49.0378,
+          49.4545,
+          49.1614,
+          49.6219
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "MG",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 941.1929000007149,
+    "index_build_ms": 0.0002999995558639057,
+    "table_bytes": 13328384,
+    "index_bytes": 65536,
+    "total_bytes": 13393920,
+    "shared_measurement_with": "MF",
+    "weighted_ms": 7497.78,
+    "queries": {
+      "year_eq": {
+        "median_ms": 1.1836,
+        "p95_ms": 1.3659,
+        "q1_ms": 1.085675,
+        "q3_ms": 1.2166249999999998
+      },
+      "lang_eq": {
+        "median_ms": 212.2256,
+        "p95_ms": 225.1839,
+        "q1_ms": 210.710075,
+        "q3_ms": 215.404575
+      },
+      "type_eq": {
+        "median_ms": 219.45655,
+        "p95_ms": 227.4512,
+        "q1_ms": 216.81847499999998,
+        "q3_ms": 222.66395
+      },
+      "status_eq": {
+        "median_ms": 218.8939,
+        "p95_ms": 232.2263,
+        "q1_ms": 218.0993,
+        "q3_ms": 226.581025
+      },
+      "topic_eq": {
+        "median_ms": 0.8672,
+        "p95_ms": 1.1444,
+        "q1_ms": 0.767225,
+        "q3_ms": 0.951125
+      },
+      "source_group": {
+        "median_ms": 216.3844,
+        "p95_ms": 228.4869,
+        "q1_ms": 214.49755,
+        "q3_ms": 219.606375
+      },
+      "citation_top": {
+        "median_ms": 1.8684,
+        "p95_ms": 2.1166,
+        "q1_ms": 1.8128,
+        "q3_ms": 1.933575
+      },
+      "year_group": {
+        "median_ms": 1.92685,
+        "p95_ms": 2.3151,
+        "q1_ms": 1.8198750000000001,
+        "q3_ms": 2.02365
+      },
+      "oa_eq": {
+        "median_ms": 219.88605,
+        "p95_ms": 230.1255,
+        "q1_ms": 218.15404999999998,
+        "q3_ms": 222.055825
+      },
+      "mixed": {
+        "median_ms": 1.21075,
+        "p95_ms": 1.9614,
+        "q1_ms": 1.1274499999999998,
+        "q3_ms": 1.290875
+      },
+      "document_read": {
+        "median_ms": 14.243649999999999,
+        "p95_ms": 17.2997,
+        "q1_ms": 13.94665,
+        "q3_ms": 14.556125000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 46.43195,
+        "samples_ms": [
+          53.1154,
+          54.0895,
+          46.4069,
+          45.9875,
+          46.3182,
+          46.824,
+          46.457,
+          48.8784,
+          46.1326,
+          45.9356
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 109.50145,
+        "samples_ms": [
+          110.7608,
+          109.5078,
+          109.206,
+          119.3634,
+          109.4951,
+          109.9406,
+          111.3186,
+          107.9748,
+          107.7976,
+          108.2406
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 111.41704999999999,
+        "samples_ms": [
+          111.4626,
+          118.8999,
+          108.0297,
+          110.2585,
+          109.4972,
+          114.6908,
+          111.3715,
+          112.4076,
+          111.0807,
+          119.871
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 49.52405,
+        "samples_ms": [
+          49.5936,
+          51.9963,
+          50.0199,
+          51.2608,
+          49.027,
+          49.1193,
+          49.0378,
+          49.4545,
+          49.1614,
+          49.6219
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "MFI",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "projection",
+    "migration_ms": 1042.0453000006091,
+    "index_build_ms": 25.581200000488025,
+    "table_bytes": 13328384,
+    "index_bytes": 229376,
+    "total_bytes": 13557760,
+    "weighted_ms": 7769.1061,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.5164,
+        "p95_ms": 0.829,
+        "q1_ms": 0.461175,
+        "q3_ms": 0.611275
+      },
+      "lang_eq": {
+        "median_ms": 215.64159999999998,
+        "p95_ms": 272.1303,
+        "q1_ms": 211.64937500000002,
+        "q3_ms": 243.54272500000002
+      },
+      "type_eq": {
+        "median_ms": 229.20499999999998,
+        "p95_ms": 300.1884,
+        "q1_ms": 218.664875,
+        "q3_ms": 265.396975
+      },
+      "status_eq": {
+        "median_ms": 234.98930000000001,
+        "p95_ms": 286.1237,
+        "q1_ms": 219.81172500000002,
+        "q3_ms": 263.6175
+      },
+      "topic_eq": {
+        "median_ms": 0.4404,
+        "p95_ms": 0.7434,
+        "q1_ms": 0.385275,
+        "q3_ms": 0.5018750000000001
+      },
+      "source_group": {
+        "median_ms": 220.43275,
+        "p95_ms": 276.9055,
+        "q1_ms": 213.418975,
+        "q3_ms": 239.622475
+      },
+      "citation_top": {
+        "median_ms": 1.89805,
+        "p95_ms": 2.3026,
+        "q1_ms": 1.7510750000000002,
+        "q3_ms": 1.9553500000000001
+      },
+      "year_group": {
+        "median_ms": 1.88545,
+        "p95_ms": 2.3967,
+        "q1_ms": 1.7812999999999999,
+        "q3_ms": 2.1481500000000002
+      },
+      "oa_eq": {
+        "median_ms": 225.3217,
+        "p95_ms": 297.9816,
+        "q1_ms": 218.723175,
+        "q3_ms": 249.61107499999997
+      },
+      "mixed": {
+        "median_ms": 0.57755,
+        "p95_ms": 1.0586,
+        "q1_ms": 0.46897500000000003,
+        "q3_ms": 0.6773499999999999
+      },
+      "document_read": {
+        "median_ms": 15.627400000000002,
+        "p95_ms": 18.7726,
+        "q1_ms": 14.125225,
+        "q3_ms": 16.931849999999997
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 52.6084,
+        "samples_ms": [
+          61.5791,
+          66.2889,
+          51.0584,
+          51.8061,
+          50.3454,
+          55.4965,
+          50.9692,
+          52.9874,
+          52.2294,
+          69.39
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 126.054,
+        "samples_ms": [
+          135.1196,
+          145.817,
+          125.1044,
+          129.8803,
+          118.0131,
+          127.0036,
+          119.9277,
+          115.6504,
+          138.2835,
+          120.9314
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 136.5774,
+        "samples_ms": [
+          123.937,
+          217.3762,
+          190.9614,
+          192.222,
+          138.9736,
+          129.2931,
+          113.8556,
+          134.1812,
+          121.6732,
+          144.7711
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 59.4375,
+        "samples_ms": [
+          56.4851,
+          64.2835,
+          60.2985,
+          53.6387,
+          59.1079,
+          61.0501,
+          69.9397,
+          57.8322,
+          54.7882,
+          59.7671
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "MMI",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "projection",
+    "migration_ms": 1042.0453000006091,
+    "index_build_ms": 25.581200000488025,
+    "table_bytes": 13328384,
+    "index_bytes": 229376,
+    "total_bytes": 13557760,
+    "shared_measurement_with": "MFI",
+    "weighted_ms": 7769.1061,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.5164,
+        "p95_ms": 0.829,
+        "q1_ms": 0.461175,
+        "q3_ms": 0.611275
+      },
+      "lang_eq": {
+        "median_ms": 215.64159999999998,
+        "p95_ms": 272.1303,
+        "q1_ms": 211.64937500000002,
+        "q3_ms": 243.54272500000002
+      },
+      "type_eq": {
+        "median_ms": 229.20499999999998,
+        "p95_ms": 300.1884,
+        "q1_ms": 218.664875,
+        "q3_ms": 265.396975
+      },
+      "status_eq": {
+        "median_ms": 234.98930000000001,
+        "p95_ms": 286.1237,
+        "q1_ms": 219.81172500000002,
+        "q3_ms": 263.6175
+      },
+      "topic_eq": {
+        "median_ms": 0.4404,
+        "p95_ms": 0.7434,
+        "q1_ms": 0.385275,
+        "q3_ms": 0.5018750000000001
+      },
+      "source_group": {
+        "median_ms": 220.43275,
+        "p95_ms": 276.9055,
+        "q1_ms": 213.418975,
+        "q3_ms": 239.622475
+      },
+      "citation_top": {
+        "median_ms": 1.89805,
+        "p95_ms": 2.3026,
+        "q1_ms": 1.7510750000000002,
+        "q3_ms": 1.9553500000000001
+      },
+      "year_group": {
+        "median_ms": 1.88545,
+        "p95_ms": 2.3967,
+        "q1_ms": 1.7812999999999999,
+        "q3_ms": 2.1481500000000002
+      },
+      "oa_eq": {
+        "median_ms": 225.3217,
+        "p95_ms": 297.9816,
+        "q1_ms": 218.723175,
+        "q3_ms": 249.61107499999997
+      },
+      "mixed": {
+        "median_ms": 0.57755,
+        "p95_ms": 1.0586,
+        "q1_ms": 0.46897500000000003,
+        "q3_ms": 0.6773499999999999
+      },
+      "document_read": {
+        "median_ms": 15.627400000000002,
+        "p95_ms": 18.7726,
+        "q1_ms": 14.125225,
+        "q3_ms": 16.931849999999997
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 52.6084,
+        "samples_ms": [
+          61.5791,
+          66.2889,
+          51.0584,
+          51.8061,
+          50.3454,
+          55.4965,
+          50.9692,
+          52.9874,
+          52.2294,
+          69.39
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 126.054,
+        "samples_ms": [
+          135.1196,
+          145.817,
+          125.1044,
+          129.8803,
+          118.0131,
+          127.0036,
+          119.9277,
+          115.6504,
+          138.2835,
+          120.9314
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 136.5774,
+        "samples_ms": [
+          123.937,
+          217.3762,
+          190.9614,
+          192.222,
+          138.9736,
+          129.2931,
+          113.8556,
+          134.1812,
+          121.6732,
+          144.7711
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 59.4375,
+        "samples_ms": [
+          56.4851,
+          64.2835,
+          60.2985,
+          53.6387,
+          59.1079,
+          61.0501,
+          69.9397,
+          57.8322,
+          54.7882,
+          59.7671
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 2000,
+    "config": "MGI",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "projection",
+    "migration_ms": 1042.0453000006091,
+    "index_build_ms": 25.581200000488025,
+    "table_bytes": 13328384,
+    "index_bytes": 229376,
+    "total_bytes": 13557760,
+    "shared_measurement_with": "MFI",
+    "weighted_ms": 7769.1061,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.5164,
+        "p95_ms": 0.829,
+        "q1_ms": 0.461175,
+        "q3_ms": 0.611275
+      },
+      "lang_eq": {
+        "median_ms": 215.64159999999998,
+        "p95_ms": 272.1303,
+        "q1_ms": 211.64937500000002,
+        "q3_ms": 243.54272500000002
+      },
+      "type_eq": {
+        "median_ms": 229.20499999999998,
+        "p95_ms": 300.1884,
+        "q1_ms": 218.664875,
+        "q3_ms": 265.396975
+      },
+      "status_eq": {
+        "median_ms": 234.98930000000001,
+        "p95_ms": 286.1237,
+        "q1_ms": 219.81172500000002,
+        "q3_ms": 263.6175
+      },
+      "topic_eq": {
+        "median_ms": 0.4404,
+        "p95_ms": 0.7434,
+        "q1_ms": 0.385275,
+        "q3_ms": 0.5018750000000001
+      },
+      "source_group": {
+        "median_ms": 220.43275,
+        "p95_ms": 276.9055,
+        "q1_ms": 213.418975,
+        "q3_ms": 239.622475
+      },
+      "citation_top": {
+        "median_ms": 1.89805,
+        "p95_ms": 2.3026,
+        "q1_ms": 1.7510750000000002,
+        "q3_ms": 1.9553500000000001
+      },
+      "year_group": {
+        "median_ms": 1.88545,
+        "p95_ms": 2.3967,
+        "q1_ms": 1.7812999999999999,
+        "q3_ms": 2.1481500000000002
+      },
+      "oa_eq": {
+        "median_ms": 225.3217,
+        "p95_ms": 297.9816,
+        "q1_ms": 218.723175,
+        "q3_ms": 249.61107499999997
+      },
+      "mixed": {
+        "median_ms": 0.57755,
+        "p95_ms": 1.0586,
+        "q1_ms": 0.46897500000000003,
+        "q3_ms": 0.6773499999999999
+      },
+      "document_read": {
+        "median_ms": 15.627400000000002,
+        "p95_ms": 18.7726,
+        "q1_ms": 14.125225,
+        "q3_ms": 16.931849999999997
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 52.6084,
+        "samples_ms": [
+          61.5791,
+          66.2889,
+          51.0584,
+          51.8061,
+          50.3454,
+          55.4965,
+          50.9692,
+          52.9874,
+          52.2294,
+          69.39
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 126.054,
+        "samples_ms": [
+          135.1196,
+          145.817,
+          125.1044,
+          129.8803,
+          118.0131,
+          127.0036,
+          119.9277,
+          115.6504,
+          138.2835,
+          120.9314
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 136.5774,
+        "samples_ms": [
+          123.937,
+          217.3762,
+          190.9614,
+          192.222,
+          138.9736,
+          129.2931,
+          113.8556,
+          134.1812,
+          121.6732,
+          144.7711
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 59.4375,
+        "samples_ms": [
+          56.4851,
+          64.2835,
+          60.2985,
+          53.6387,
+          59.1079,
+          61.0501,
+          69.9397,
+          57.8322,
+          54.7882,
+          59.7671
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "J0",
+    "fields": [],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 1871.866699999373,
+    "index_build_ms": 0.0002999986463692039,
+    "table_bytes": 66527232,
+    "index_bytes": 245760,
+    "total_bytes": 66772992,
+    "weighted_ms": 112486.26455,
+    "queries": {
+      "year_eq": {
+        "median_ms": 1138.94195,
+        "p95_ms": 1242.6146,
+        "q1_ms": 1126.1353,
+        "q3_ms": 1157.80895
+      },
+      "lang_eq": {
+        "median_ms": 1090.975,
+        "p95_ms": 1182.9696,
+        "q1_ms": 1077.88265,
+        "q3_ms": 1101.868575
+      },
+      "type_eq": {
+        "median_ms": 1116.4578000000001,
+        "p95_ms": 1191.5076,
+        "q1_ms": 1104.8921,
+        "q3_ms": 1126.614
+      },
+      "status_eq": {
+        "median_ms": 1126.391,
+        "p95_ms": 1308.0044,
+        "q1_ms": 1109.42775,
+        "q3_ms": 1149.3836999999999
+      },
+      "topic_eq": {
+        "median_ms": 1113.6835,
+        "p95_ms": 1208.3414,
+        "q1_ms": 1106.9604749999999,
+        "q3_ms": 1123.9466499999999
+      },
+      "source_group": {
+        "median_ms": 1111.09505,
+        "p95_ms": 1267.0088,
+        "q1_ms": 1099.58025,
+        "q3_ms": 1126.089525
+      },
+      "citation_top": {
+        "median_ms": 1142.01845,
+        "p95_ms": 1233.2239,
+        "q1_ms": 1129.1991500000001,
+        "q3_ms": 1153.7174
+      },
+      "year_group": {
+        "median_ms": 1148.505,
+        "p95_ms": 1234.6774,
+        "q1_ms": 1138.599775,
+        "q3_ms": 1160.4926
+      },
+      "oa_eq": {
+        "median_ms": 1134.58435,
+        "p95_ms": 1223.1206,
+        "q1_ms": 1115.769975,
+        "q3_ms": 1155.939175
+      },
+      "mixed": {
+        "median_ms": 1888.92735,
+        "p95_ms": 1999.3586,
+        "q1_ms": 1878.9442250000002,
+        "q3_ms": 1921.6930750000001
+      },
+      "document_read": {
+        "median_ms": 27.1057,
+        "p95_ms": 40.9509,
+        "q1_ms": 26.332275,
+        "q3_ms": 30.871425
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 10.78415,
+        "samples_ms": [
+          12.6364,
+          11.2008,
+          10.948,
+          10.7885,
+          10.5275,
+          10.3274,
+          10.7798,
+          10.2029,
+          12.2073,
+          10.3841
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 103.6214,
+        "samples_ms": [
+          104.9255,
+          101.5717,
+          116.5821,
+          101.3813,
+          105.9522,
+          104.0756,
+          102.4472,
+          102.0963,
+          103.1672,
+          107.4608
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 104.48894999999999,
+        "samples_ms": [
+          111.4251,
+          107.8464,
+          103.9385,
+          104.5016,
+          104.4763,
+          103.148,
+          103.8183,
+          102.8651,
+          115.0253,
+          108.5662
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 15.8448,
+        "samples_ms": [
+          16.8897,
+          15.9495,
+          15.8517,
+          15.5909,
+          15.8379,
+          15.6299,
+          15.7502,
+          15.5122,
+          18.3736,
+          16.4121
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "JE",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "expression",
+    "migration_ms": 2002.2886999995535,
+    "index_build_ms": 3536.750499999471,
+    "table_bytes": 66527232,
+    "index_bytes": 827392,
+    "total_bytes": 67354624,
+    "weighted_ms": 66450.02285,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.9101999999999999,
+        "p95_ms": 1.5789,
+        "q1_ms": 0.853,
+        "q3_ms": 1.0217999999999998
+      },
+      "lang_eq": {
+        "median_ms": 1072.812,
+        "p95_ms": 1123.5318,
+        "q1_ms": 1068.3596499999999,
+        "q3_ms": 1082.345875
+      },
+      "type_eq": {
+        "median_ms": 1102.53455,
+        "p95_ms": 1119.9694,
+        "q1_ms": 1097.331175,
+        "q3_ms": 1110.189775
+      },
+      "status_eq": {
+        "median_ms": 1113.6639,
+        "p95_ms": 1140.3851,
+        "q1_ms": 1108.5387249999999,
+        "q3_ms": 1116.85905
+      },
+      "topic_eq": {
+        "median_ms": 0.79615,
+        "p95_ms": 1.3962,
+        "q1_ms": 0.77355,
+        "q3_ms": 0.8888750000000001
+      },
+      "source_group": {
+        "median_ms": 1093.8737,
+        "p95_ms": 1300.1389,
+        "q1_ms": 1089.604325,
+        "q3_ms": 1100.91105
+      },
+      "citation_top": {
+        "median_ms": 1118.9807999999998,
+        "p95_ms": 1143.8132,
+        "q1_ms": 1114.864325,
+        "q3_ms": 1131.928325
+      },
+      "year_group": {
+        "median_ms": 1129.1613,
+        "p95_ms": 1214.9862,
+        "q1_ms": 1126.06105,
+        "q3_ms": 1140.575075
+      },
+      "oa_eq": {
+        "median_ms": 1113.4687,
+        "p95_ms": 1133.9101,
+        "q1_ms": 1108.901075,
+        "q3_ms": 1118.432675
+      },
+      "mixed": {
+        "median_ms": 95.94655,
+        "p95_ms": 100.9308,
+        "q1_ms": 95.212675,
+        "q3_ms": 97.80560000000001
+      },
+      "document_read": {
+        "median_ms": 27.0961,
+        "p95_ms": 29.088,
+        "q1_ms": 26.16035,
+        "q3_ms": 27.694625000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 49.2235,
+        "samples_ms": [
+          53.2193,
+          48.5831,
+          57.6154,
+          51.875,
+          47.9061,
+          48.1813,
+          48.7188,
+          49.4657,
+          52.9405,
+          48.9813
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 107.32565,
+        "samples_ms": [
+          106.9052,
+          109.7761,
+          105.9206,
+          109.1761,
+          108.0122,
+          107.3718,
+          105.8792,
+          107.2795,
+          105.3067,
+          107.9114
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 109.07939999999999,
+        "samples_ms": [
+          109.396,
+          109.5447,
+          120.3187,
+          108.4416,
+          108.0366,
+          109.2578,
+          109.7017,
+          107.4748,
+          108.901,
+          107.6492
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 54.6398,
+        "samples_ms": [
+          54.2277,
+          54.5268,
+          56.6199,
+          56.0278,
+          62.9722,
+          54.5277,
+          58.9169,
+          54.7519,
+          52.3904,
+          53.7388
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "MF",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 4930.33910000122,
+    "index_build_ms": 0.00030000046535860747,
+    "table_bytes": 66772992,
+    "index_bytes": 245760,
+    "total_bytes": 67018752,
+    "weighted_ms": 37716.9088,
+    "queries": {
+      "year_eq": {
+        "median_ms": 3.7920499999999997,
+        "p95_ms": 5.1578,
+        "q1_ms": 3.70875,
+        "q3_ms": 4.07425
+      },
+      "lang_eq": {
+        "median_ms": 1071.68365,
+        "p95_ms": 1124.88,
+        "q1_ms": 1068.189175,
+        "q3_ms": 1077.956525
+      },
+      "type_eq": {
+        "median_ms": 1106.603,
+        "p95_ms": 1180.4666,
+        "q1_ms": 1100.0702499999998,
+        "q3_ms": 1120.133225
+      },
+      "status_eq": {
+        "median_ms": 1112.1306,
+        "p95_ms": 1216.4039,
+        "q1_ms": 1106.598325,
+        "q3_ms": 1120.810175
+      },
+      "topic_eq": {
+        "median_ms": 2.7525500000000003,
+        "p95_ms": 3.2101,
+        "q1_ms": 2.62495,
+        "q3_ms": 2.870775
+      },
+      "source_group": {
+        "median_ms": 1097.8193999999999,
+        "p95_ms": 1229.7074,
+        "q1_ms": 1091.638,
+        "q3_ms": 1105.920075
+      },
+      "citation_top": {
+        "median_ms": 6.2773,
+        "p95_ms": 8.2156,
+        "q1_ms": 6.192225,
+        "q3_ms": 6.5442
+      },
+      "year_group": {
+        "median_ms": 7.14845,
+        "p95_ms": 8.1102,
+        "q1_ms": 7.0443750000000005,
+        "q3_ms": 7.31065
+      },
+      "oa_eq": {
+        "median_ms": 1116.6805,
+        "p95_ms": 1230.4001,
+        "q1_ms": 1110.8814,
+        "q3_ms": 1124.5647000000001
+      },
+      "mixed": {
+        "median_ms": 4.3933,
+        "p95_ms": 5.8549,
+        "q1_ms": 4.287425,
+        "q3_ms": 4.643175
+      },
+      "document_read": {
+        "median_ms": 14.5869,
+        "p95_ms": 16.8604,
+        "q1_ms": 14.294199999999998,
+        "q3_ms": 14.928075000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 47.337900000000005,
+        "samples_ms": [
+          47.2274,
+          47.1207,
+          50.4145,
+          50.2877,
+          47.4484,
+          47.729,
+          47.0526,
+          47.6009,
+          46.3412,
+          45.7846
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 108.06190000000001,
+        "samples_ms": [
+          224.0999,
+          130.8536,
+          106.569,
+          106.8173,
+          110.3592,
+          109.3065,
+          106.5501,
+          111.5983,
+          105.1542,
+          105.4909
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 109.92009999999999,
+        "samples_ms": [
+          112.6667,
+          108.1824,
+          120.8854,
+          112.8186,
+          114.0306,
+          111.3279,
+          105.6995,
+          108.5123,
+          107.4449,
+          106.2
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 52.1332,
+        "samples_ms": [
+          55.336,
+          52.3349,
+          51.5885,
+          51.735,
+          51.9315,
+          51.6642,
+          53.1888,
+          52.4802,
+          51.9172,
+          52.4158
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "MM",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 4930.33910000122,
+    "index_build_ms": 0.00030000046535860747,
+    "table_bytes": 66772992,
+    "index_bytes": 245760,
+    "total_bytes": 67018752,
+    "shared_measurement_with": "MF",
+    "weighted_ms": 37716.9088,
+    "queries": {
+      "year_eq": {
+        "median_ms": 3.7920499999999997,
+        "p95_ms": 5.1578,
+        "q1_ms": 3.70875,
+        "q3_ms": 4.07425
+      },
+      "lang_eq": {
+        "median_ms": 1071.68365,
+        "p95_ms": 1124.88,
+        "q1_ms": 1068.189175,
+        "q3_ms": 1077.956525
+      },
+      "type_eq": {
+        "median_ms": 1106.603,
+        "p95_ms": 1180.4666,
+        "q1_ms": 1100.0702499999998,
+        "q3_ms": 1120.133225
+      },
+      "status_eq": {
+        "median_ms": 1112.1306,
+        "p95_ms": 1216.4039,
+        "q1_ms": 1106.598325,
+        "q3_ms": 1120.810175
+      },
+      "topic_eq": {
+        "median_ms": 2.7525500000000003,
+        "p95_ms": 3.2101,
+        "q1_ms": 2.62495,
+        "q3_ms": 2.870775
+      },
+      "source_group": {
+        "median_ms": 1097.8193999999999,
+        "p95_ms": 1229.7074,
+        "q1_ms": 1091.638,
+        "q3_ms": 1105.920075
+      },
+      "citation_top": {
+        "median_ms": 6.2773,
+        "p95_ms": 8.2156,
+        "q1_ms": 6.192225,
+        "q3_ms": 6.5442
+      },
+      "year_group": {
+        "median_ms": 7.14845,
+        "p95_ms": 8.1102,
+        "q1_ms": 7.0443750000000005,
+        "q3_ms": 7.31065
+      },
+      "oa_eq": {
+        "median_ms": 1116.6805,
+        "p95_ms": 1230.4001,
+        "q1_ms": 1110.8814,
+        "q3_ms": 1124.5647000000001
+      },
+      "mixed": {
+        "median_ms": 4.3933,
+        "p95_ms": 5.8549,
+        "q1_ms": 4.287425,
+        "q3_ms": 4.643175
+      },
+      "document_read": {
+        "median_ms": 14.5869,
+        "p95_ms": 16.8604,
+        "q1_ms": 14.294199999999998,
+        "q3_ms": 14.928075000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 47.337900000000005,
+        "samples_ms": [
+          47.2274,
+          47.1207,
+          50.4145,
+          50.2877,
+          47.4484,
+          47.729,
+          47.0526,
+          47.6009,
+          46.3412,
+          45.7846
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 108.06190000000001,
+        "samples_ms": [
+          224.0999,
+          130.8536,
+          106.569,
+          106.8173,
+          110.3592,
+          109.3065,
+          106.5501,
+          111.5983,
+          105.1542,
+          105.4909
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 109.92009999999999,
+        "samples_ms": [
+          112.6667,
+          108.1824,
+          120.8854,
+          112.8186,
+          114.0306,
+          111.3279,
+          105.6995,
+          108.5123,
+          107.4449,
+          106.2
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 52.1332,
+        "samples_ms": [
+          55.336,
+          52.3349,
+          51.5885,
+          51.735,
+          51.9315,
+          51.6642,
+          53.1888,
+          52.4802,
+          51.9172,
+          52.4158
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "MG",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": false,
+    "kind": "projection",
+    "migration_ms": 4930.33910000122,
+    "index_build_ms": 0.00030000046535860747,
+    "table_bytes": 66772992,
+    "index_bytes": 245760,
+    "total_bytes": 67018752,
+    "shared_measurement_with": "MF",
+    "weighted_ms": 37716.9088,
+    "queries": {
+      "year_eq": {
+        "median_ms": 3.7920499999999997,
+        "p95_ms": 5.1578,
+        "q1_ms": 3.70875,
+        "q3_ms": 4.07425
+      },
+      "lang_eq": {
+        "median_ms": 1071.68365,
+        "p95_ms": 1124.88,
+        "q1_ms": 1068.189175,
+        "q3_ms": 1077.956525
+      },
+      "type_eq": {
+        "median_ms": 1106.603,
+        "p95_ms": 1180.4666,
+        "q1_ms": 1100.0702499999998,
+        "q3_ms": 1120.133225
+      },
+      "status_eq": {
+        "median_ms": 1112.1306,
+        "p95_ms": 1216.4039,
+        "q1_ms": 1106.598325,
+        "q3_ms": 1120.810175
+      },
+      "topic_eq": {
+        "median_ms": 2.7525500000000003,
+        "p95_ms": 3.2101,
+        "q1_ms": 2.62495,
+        "q3_ms": 2.870775
+      },
+      "source_group": {
+        "median_ms": 1097.8193999999999,
+        "p95_ms": 1229.7074,
+        "q1_ms": 1091.638,
+        "q3_ms": 1105.920075
+      },
+      "citation_top": {
+        "median_ms": 6.2773,
+        "p95_ms": 8.2156,
+        "q1_ms": 6.192225,
+        "q3_ms": 6.5442
+      },
+      "year_group": {
+        "median_ms": 7.14845,
+        "p95_ms": 8.1102,
+        "q1_ms": 7.0443750000000005,
+        "q3_ms": 7.31065
+      },
+      "oa_eq": {
+        "median_ms": 1116.6805,
+        "p95_ms": 1230.4001,
+        "q1_ms": 1110.8814,
+        "q3_ms": 1124.5647000000001
+      },
+      "mixed": {
+        "median_ms": 4.3933,
+        "p95_ms": 5.8549,
+        "q1_ms": 4.287425,
+        "q3_ms": 4.643175
+      },
+      "document_read": {
+        "median_ms": 14.5869,
+        "p95_ms": 16.8604,
+        "q1_ms": 14.294199999999998,
+        "q3_ms": 14.928075000000002
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 47.337900000000005,
+        "samples_ms": [
+          47.2274,
+          47.1207,
+          50.4145,
+          50.2877,
+          47.4484,
+          47.729,
+          47.0526,
+          47.6009,
+          46.3412,
+          45.7846
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 108.06190000000001,
+        "samples_ms": [
+          224.0999,
+          130.8536,
+          106.569,
+          106.8173,
+          110.3592,
+          109.3065,
+          106.5501,
+          111.5983,
+          105.1542,
+          105.4909
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 109.92009999999999,
+        "samples_ms": [
+          112.6667,
+          108.1824,
+          120.8854,
+          112.8186,
+          114.0306,
+          111.3279,
+          105.6995,
+          108.5123,
+          107.4449,
+          106.2
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 52.1332,
+        "samples_ms": [
+          55.336,
+          52.3349,
+          51.5885,
+          51.735,
+          51.9315,
+          51.6642,
+          53.1888,
+          52.4802,
+          51.9172,
+          52.4158
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "MFI",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "projection",
+    "migration_ms": 4810.961099999986,
+    "index_build_ms": 82.33800000016345,
+    "table_bytes": 66772992,
+    "index_bytes": 827392,
+    "total_bytes": 67600384,
+    "weighted_ms": 37685.01575,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.7676499999999999,
+        "p95_ms": 1.0979,
+        "q1_ms": 0.7181,
+        "q3_ms": 0.8799750000000001
+      },
+      "lang_eq": {
+        "median_ms": 1075.2660999999998,
+        "p95_ms": 1113.0891,
+        "q1_ms": 1068.1768,
+        "q3_ms": 1081.3465500000002
+      },
+      "type_eq": {
+        "median_ms": 1107.6023,
+        "p95_ms": 1147.4098,
+        "q1_ms": 1098.461175,
+        "q3_ms": 1116.55365
+      },
+      "status_eq": {
+        "median_ms": 1111.9899,
+        "p95_ms": 1137.6901,
+        "q1_ms": 1107.625475,
+        "q3_ms": 1118.89635
+      },
+      "topic_eq": {
+        "median_ms": 0.66045,
+        "p95_ms": 0.9892,
+        "q1_ms": 0.61185,
+        "q3_ms": 0.78155
+      },
+      "source_group": {
+        "median_ms": 1096.6120999999998,
+        "p95_ms": 1182.5884,
+        "q1_ms": 1090.9854,
+        "q3_ms": 1109.52505
+      },
+      "citation_top": {
+        "median_ms": 6.3791,
+        "p95_ms": 6.7923,
+        "q1_ms": 6.244625000000001,
+        "q3_ms": 6.51725
+      },
+      "year_group": {
+        "median_ms": 7.97525,
+        "p95_ms": 8.9057,
+        "q1_ms": 7.476375,
+        "q3_ms": 8.315825
+      },
+      "oa_eq": {
+        "median_ms": 1121.83135,
+        "p95_ms": 1297.1619,
+        "q1_ms": 1114.468775,
+        "q3_ms": 1135.1182
+      },
+      "mixed": {
+        "median_ms": 1.0793,
+        "p95_ms": 1.3481,
+        "q1_ms": 1.012125,
+        "q3_ms": 1.1515250000000001
+      },
+      "document_read": {
+        "median_ms": 14.683800000000002,
+        "p95_ms": 16.4402,
+        "q1_ms": 14.1875,
+        "q3_ms": 15.3877
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 48.92385,
+        "samples_ms": [
+          51.0881,
+          48.6141,
+          47.7422,
+          48.9311,
+          48.9967,
+          48.9166,
+          59.1472,
+          49.0884,
+          47.8501,
+          47.8664
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 108.7089,
+        "samples_ms": [
+          115.2344,
+          109.5187,
+          112.3392,
+          108.0583,
+          115.344,
+          106.5021,
+          106.593,
+          108.8427,
+          108.5751,
+          108.1658
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 108.86175,
+        "samples_ms": [
+          108.949,
+          116.5141,
+          107.9678,
+          107.03,
+          108.6845,
+          109.765,
+          108.7745,
+          114.2544,
+          109.1041,
+          106.0276
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 54.18345,
+        "samples_ms": [
+          53.9347,
+          53.493,
+          53.3832,
+          54.6281,
+          53.3378,
+          54.4322,
+          53.8077,
+          57.6507,
+          57.0311,
+          56.6455
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "MMI",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "projection",
+    "migration_ms": 4810.961099999986,
+    "index_build_ms": 82.33800000016345,
+    "table_bytes": 66772992,
+    "index_bytes": 827392,
+    "total_bytes": 67600384,
+    "shared_measurement_with": "MFI",
+    "weighted_ms": 37685.01575,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.7676499999999999,
+        "p95_ms": 1.0979,
+        "q1_ms": 0.7181,
+        "q3_ms": 0.8799750000000001
+      },
+      "lang_eq": {
+        "median_ms": 1075.2660999999998,
+        "p95_ms": 1113.0891,
+        "q1_ms": 1068.1768,
+        "q3_ms": 1081.3465500000002
+      },
+      "type_eq": {
+        "median_ms": 1107.6023,
+        "p95_ms": 1147.4098,
+        "q1_ms": 1098.461175,
+        "q3_ms": 1116.55365
+      },
+      "status_eq": {
+        "median_ms": 1111.9899,
+        "p95_ms": 1137.6901,
+        "q1_ms": 1107.625475,
+        "q3_ms": 1118.89635
+      },
+      "topic_eq": {
+        "median_ms": 0.66045,
+        "p95_ms": 0.9892,
+        "q1_ms": 0.61185,
+        "q3_ms": 0.78155
+      },
+      "source_group": {
+        "median_ms": 1096.6120999999998,
+        "p95_ms": 1182.5884,
+        "q1_ms": 1090.9854,
+        "q3_ms": 1109.52505
+      },
+      "citation_top": {
+        "median_ms": 6.3791,
+        "p95_ms": 6.7923,
+        "q1_ms": 6.244625000000001,
+        "q3_ms": 6.51725
+      },
+      "year_group": {
+        "median_ms": 7.97525,
+        "p95_ms": 8.9057,
+        "q1_ms": 7.476375,
+        "q3_ms": 8.315825
+      },
+      "oa_eq": {
+        "median_ms": 1121.83135,
+        "p95_ms": 1297.1619,
+        "q1_ms": 1114.468775,
+        "q3_ms": 1135.1182
+      },
+      "mixed": {
+        "median_ms": 1.0793,
+        "p95_ms": 1.3481,
+        "q1_ms": 1.012125,
+        "q3_ms": 1.1515250000000001
+      },
+      "document_read": {
+        "median_ms": 14.683800000000002,
+        "p95_ms": 16.4402,
+        "q1_ms": 14.1875,
+        "q3_ms": 15.3877
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 48.92385,
+        "samples_ms": [
+          51.0881,
+          48.6141,
+          47.7422,
+          48.9311,
+          48.9967,
+          48.9166,
+          59.1472,
+          49.0884,
+          47.8501,
+          47.8664
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 108.7089,
+        "samples_ms": [
+          115.2344,
+          109.5187,
+          112.3392,
+          108.0583,
+          115.344,
+          106.5021,
+          106.593,
+          108.8427,
+          108.5751,
+          108.1658
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 108.86175,
+        "samples_ms": [
+          108.949,
+          116.5141,
+          107.9678,
+          107.03,
+          108.6845,
+          109.765,
+          108.7745,
+          114.2544,
+          109.1041,
+          106.0276
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 54.18345,
+        "samples_ms": [
+          53.9347,
+          53.493,
+          53.3832,
+          54.6281,
+          53.3378,
+          54.4322,
+          53.8077,
+          57.6507,
+          57.0311,
+          56.6455
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  },
+  {
+    "n": 10000,
+    "config": "MGI",
+    "fields": [
+      "citations",
+      "field",
+      "year"
+    ],
+    "indexed": true,
+    "kind": "projection",
+    "migration_ms": 4810.961099999986,
+    "index_build_ms": 82.33800000016345,
+    "table_bytes": 66772992,
+    "index_bytes": 827392,
+    "total_bytes": 67600384,
+    "shared_measurement_with": "MFI",
+    "weighted_ms": 37685.01575,
+    "queries": {
+      "year_eq": {
+        "median_ms": 0.7676499999999999,
+        "p95_ms": 1.0979,
+        "q1_ms": 0.7181,
+        "q3_ms": 0.8799750000000001
+      },
+      "lang_eq": {
+        "median_ms": 1075.2660999999998,
+        "p95_ms": 1113.0891,
+        "q1_ms": 1068.1768,
+        "q3_ms": 1081.3465500000002
+      },
+      "type_eq": {
+        "median_ms": 1107.6023,
+        "p95_ms": 1147.4098,
+        "q1_ms": 1098.461175,
+        "q3_ms": 1116.55365
+      },
+      "status_eq": {
+        "median_ms": 1111.9899,
+        "p95_ms": 1137.6901,
+        "q1_ms": 1107.625475,
+        "q3_ms": 1118.89635
+      },
+      "topic_eq": {
+        "median_ms": 0.66045,
+        "p95_ms": 0.9892,
+        "q1_ms": 0.61185,
+        "q3_ms": 0.78155
+      },
+      "source_group": {
+        "median_ms": 1096.6120999999998,
+        "p95_ms": 1182.5884,
+        "q1_ms": 1090.9854,
+        "q3_ms": 1109.52505
+      },
+      "citation_top": {
+        "median_ms": 6.3791,
+        "p95_ms": 6.7923,
+        "q1_ms": 6.244625000000001,
+        "q3_ms": 6.51725
+      },
+      "year_group": {
+        "median_ms": 7.97525,
+        "p95_ms": 8.9057,
+        "q1_ms": 7.476375,
+        "q3_ms": 8.315825
+      },
+      "oa_eq": {
+        "median_ms": 1121.83135,
+        "p95_ms": 1297.1619,
+        "q1_ms": 1114.468775,
+        "q3_ms": 1135.1182
+      },
+      "mixed": {
+        "median_ms": 1.0793,
+        "p95_ms": 1.3481,
+        "q1_ms": 1.012125,
+        "q3_ms": 1.1515250000000001
+      },
+      "document_read": {
+        "median_ms": 14.683800000000002,
+        "p95_ms": 16.4402,
+        "q1_ms": 14.1875,
+        "q3_ms": 15.3877
+      }
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 48.92385,
+        "samples_ms": [
+          51.0881,
+          48.6141,
+          47.7422,
+          48.9311,
+          48.9967,
+          48.9166,
+          59.1472,
+          49.0884,
+          47.8501,
+          47.8664
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_selected": {
+        "median_ms": 108.7089,
+        "samples_ms": [
+          115.2344,
+          109.5187,
+          112.3392,
+          108.0583,
+          115.344,
+          106.5021,
+          106.593,
+          108.8427,
+          108.5751,
+          108.1658
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "update_other": {
+        "median_ms": 108.86175,
+        "samples_ms": [
+          108.949,
+          116.5141,
+          107.9678,
+          107.03,
+          108.6845,
+          109.765,
+          108.7745,
+          114.2544,
+          109.1041,
+          106.0276
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      },
+      "replace": {
+        "median_ms": 54.18345,
+        "samples_ms": [
+          53.9347,
+          53.493,
+          53.3832,
+          54.6281,
+          53.3378,
+          54.4322,
+          53.8077,
+          57.6507,
+          57.0311,
+          56.6455
+        ],
+        "batch": 100,
+        "transaction": "execution only; rollback excluded; no durable commit"
+      }
+    }
+  }
+]

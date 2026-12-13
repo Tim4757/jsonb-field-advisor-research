@@ -1,0 +1,439 @@
+{
+  "n": 49987,
+  "raw": [
+    {
+      "round": 1,
+      "query": "mixed",
+      "config": "MGI",
+      "ms": 3.8576
+    },
+    {
+      "round": 1,
+      "query": "mixed",
+      "config": "MG",
+      "ms": 19.4671
+    },
+    {
+      "round": 1,
+      "query": "year_eq",
+      "config": "MGI",
+      "ms": 2.5215
+    },
+    {
+      "round": 1,
+      "query": "year_eq",
+      "config": "MG",
+      "ms": 16.7803
+    },
+    {
+      "round": 1,
+      "query": "citation_top",
+      "config": "MG",
+      "ms": 28.2584
+    },
+    {
+      "round": 1,
+      "query": "citation_top",
+      "config": "MGI",
+      "ms": 28.9111
+    },
+    {
+      "round": 1,
+      "query": "status_eq",
+      "config": "MGI",
+      "ms": 6784.3998
+    },
+    {
+      "round": 1,
+      "query": "status_eq",
+      "config": "MG",
+      "ms": 6733.288
+    },
+    {
+      "round": 1,
+      "query": "source_group",
+      "config": "MGI",
+      "ms": 6732.3377
+    },
+    {
+      "round": 1,
+      "query": "source_group",
+      "config": "MG",
+      "ms": 6674.4652
+    },
+    {
+      "round": 1,
+      "query": "lang_eq",
+      "config": "MGI",
+      "ms": 6595.8306
+    },
+    {
+      "round": 1,
+      "query": "lang_eq",
+      "config": "MG",
+      "ms": 6582.6198
+    },
+    {
+      "round": 1,
+      "query": "oa_eq",
+      "config": "MGI",
+      "ms": 6746.8176
+    },
+    {
+      "round": 1,
+      "query": "oa_eq",
+      "config": "MG",
+      "ms": 6781.5048
+    },
+    {
+      "round": 1,
+      "query": "topic_eq",
+      "config": "MG",
+      "ms": 18.9196
+    },
+    {
+      "round": 1,
+      "query": "topic_eq",
+      "config": "MGI",
+      "ms": 2.0277
+    },
+    {
+      "round": 1,
+      "query": "document_read",
+      "config": "MG",
+      "ms": 17.374
+    },
+    {
+      "round": 1,
+      "query": "document_read",
+      "config": "MGI",
+      "ms": 17.6728
+    },
+    {
+      "round": 1,
+      "query": "year_group",
+      "config": "MG",
+      "ms": 32.6198
+    },
+    {
+      "round": 1,
+      "query": "year_group",
+      "config": "MGI",
+      "ms": 42.27
+    },
+    {
+      "round": 1,
+      "query": "type_eq",
+      "config": "MG",
+      "ms": 6670.824
+    },
+    {
+      "round": 1,
+      "query": "type_eq",
+      "config": "MGI",
+      "ms": 6754.4656
+    },
+    {
+      "round": 2,
+      "query": "document_read",
+      "config": "MGI",
+      "ms": 21.0314
+    },
+    {
+      "round": 2,
+      "query": "document_read",
+      "config": "MG",
+      "ms": 16.0504
+    },
+    {
+      "round": 2,
+      "query": "year_group",
+      "config": "MG",
+      "ms": 49.1877
+    },
+    {
+      "round": 2,
+      "query": "year_group",
+      "config": "MGI",
+      "ms": 40.8899
+    },
+    {
+      "round": 2,
+      "query": "lang_eq",
+      "config": "MGI",
+      "ms": 6527.8371
+    },
+    {
+      "round": 2,
+      "query": "lang_eq",
+      "config": "MG",
+      "ms": 6492.621
+    },
+    {
+      "round": 2,
+      "query": "oa_eq",
+      "config": "MGI",
+      "ms": 6800.4534
+    },
+    {
+      "round": 2,
+      "query": "oa_eq",
+      "config": "MG",
+      "ms": 6820.3367
+    },
+    {
+      "round": 2,
+      "query": "citation_top",
+      "config": "MGI",
+      "ms": 45.8224
+    },
+    {
+      "round": 2,
+      "query": "citation_top",
+      "config": "MG",
+      "ms": 45.8473
+    },
+    {
+      "round": 2,
+      "query": "topic_eq",
+      "config": "MGI",
+      "ms": 2.7007
+    },
+    {
+      "round": 2,
+      "query": "topic_eq",
+      "config": "MG",
+      "ms": 15.3635
+    },
+    {
+      "round": 2,
+      "query": "type_eq",
+      "config": "MG",
+      "ms": 6655.5278
+    },
+    {
+      "round": 2,
+      "query": "type_eq",
+      "config": "MGI",
+      "ms": 6705.4412
+    },
+    {
+      "round": 2,
+      "query": "mixed",
+      "config": "MG",
+      "ms": 25.4201
+    },
+    {
+      "round": 2,
+      "query": "mixed",
+      "config": "MGI",
+      "ms": 14.1824
+    },
+    {
+      "round": 2,
+      "query": "year_eq",
+      "config": "MG",
+      "ms": 23.5062
+    },
+    {
+      "round": 2,
+      "query": "year_eq",
+      "config": "MGI",
+      "ms": 3.2826
+    },
+    {
+      "round": 2,
+      "query": "source_group",
+      "config": "MG",
+      "ms": 6679.9622
+    },
+    {
+      "round": 2,
+      "query": "source_group",
+      "config": "MGI",
+      "ms": 6684.5534
+    },
+    {
+      "round": 2,
+      "query": "status_eq",
+      "config": "MG",
+      "ms": 6838.4295
+    },
+    {
+      "round": 2,
+      "query": "status_eq",
+      "config": "MGI",
+      "ms": 7284.3855
+    },
+    {
+      "round": 3,
+      "query": "document_read",
+      "config": "MG",
+      "ms": 23.8307
+    },
+    {
+      "round": 3,
+      "query": "document_read",
+      "config": "MGI",
+      "ms": 24.3594
+    },
+    {
+      "round": 3,
+      "query": "status_eq",
+      "config": "MGI",
+      "ms": 7578.4924
+    },
+    {
+      "round": 3,
+      "query": "status_eq",
+      "config": "MG",
+      "ms": 6863.0025
+    },
+    {
+      "round": 3,
+      "query": "year_group",
+      "config": "MGI",
+      "ms": 38.9003
+    },
+    {
+      "round": 3,
+      "query": "year_group",
+      "config": "MG",
+      "ms": 37.5809
+    },
+    {
+      "round": 3,
+      "query": "oa_eq",
+      "config": "MGI",
+      "ms": 6868.8652
+    },
+    {
+      "round": 3,
+      "query": "oa_eq",
+      "config": "MG",
+      "ms": 6887.2978
+    },
+    {
+      "round": 3,
+      "query": "mixed",
+      "config": "MGI",
+      "ms": 11.9146
+    },
+    {
+      "round": 3,
+      "query": "mixed",
+      "config": "MG",
+      "ms": 25.3598
+    },
+    {
+      "round": 3,
+      "query": "citation_top",
+      "config": "MG",
+      "ms": 28.0361
+    },
+    {
+      "round": 3,
+      "query": "citation_top",
+      "config": "MGI",
+      "ms": 30.722
+    },
+    {
+      "round": 3,
+      "query": "topic_eq",
+      "config": "MG",
+      "ms": 14.3095
+    },
+    {
+      "round": 3,
+      "query": "topic_eq",
+      "config": "MGI",
+      "ms": 2.0227
+    },
+    {
+      "round": 3,
+      "query": "source_group",
+      "config": "MG",
+      "ms": 7095.4947
+    },
+    {
+      "round": 3,
+      "query": "source_group",
+      "config": "MGI",
+      "ms": 6686.876
+    },
+    {
+      "round": 3,
+      "query": "type_eq",
+      "config": "MG",
+      "ms": 6768.5461
+    },
+    {
+      "round": 3,
+      "query": "type_eq",
+      "config": "MGI",
+      "ms": 6791.9782
+    },
+    {
+      "round": 3,
+      "query": "lang_eq",
+      "config": "MG",
+      "ms": 7217.8499
+    },
+    {
+      "round": 3,
+      "query": "lang_eq",
+      "config": "MGI",
+      "ms": 6630.8638
+    },
+    {
+      "round": 3,
+      "query": "year_eq",
+      "config": "MG",
+      "ms": 32.5186
+    },
+    {
+      "round": 3,
+      "query": "year_eq",
+      "config": "MGI",
+      "ms": 3.3468
+    }
+  ],
+  "medians": {
+    "MG": {
+      "year_eq": 23.5062,
+      "lang_eq": 6582.6198,
+      "type_eq": 6670.824,
+      "status_eq": 6838.4295,
+      "topic_eq": 15.3635,
+      "source_group": 6679.9622,
+      "citation_top": 28.2584,
+      "year_group": 37.5809,
+      "oa_eq": 6820.3367,
+      "mixed": 25.3598,
+      "document_read": 17.374
+    },
+    "MGI": {
+      "year_eq": 3.2826,
+      "lang_eq": 6595.8306,
+      "type_eq": 6754.4656,
+      "status_eq": 7284.3855,
+      "topic_eq": 2.0277,
+      "source_group": 6686.876,
+      "citation_top": 30.722,
+      "year_group": 40.8899,
+      "oa_eq": 6800.4534,
+      "mixed": 11.9146,
+      "document_read": 21.0314
+    }
+  },
+  "weighted_ms": {
+    "MG": 229939.9088,
+    "MGI": 234118.34610000002
+  },
+  "query_comparisons": 11,
+  "passed": true,
+  "repeats": 3,
+  "warmup": 1,
+  "completed_at": "2026-10-07T12:02:10.985653+00:00",
+  "note": "Post-hoc counterbalanced diagnostic after observing primary MG/MGI drift; original measurements retained; descriptive, not independent replicates."
+}

@@ -1,0 +1,12 @@
+{
+  "unit_and_database_tests_passed": 11,
+  "read_samples": 2640,
+  "execution_plans": 88,
+  "configuration_labels_across_two_sizes": 16,
+  "unique_physical_configurations_across_two_sizes": 8,
+  "query_equivalence_comparisons_including_aliases": 176,
+  "pdf_pages": 28,
+  "pdf_visual_review": "All 28 pages inspected through rendered contact sheets; title, results, figures and references also inspected at full-page resolution. Final chart title clipping and orphan reference page corrected.",
+  "dataset_sha256_verified": "78c061b50da693e239d0c607d2e556de22c23feeac27d5031d4622f1af12e2c1",
+  "server_after_experiment": "Owned isolated cluster stopped; files retained. Existing PostgreSQL service not changed."
+}

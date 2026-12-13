@@ -1,0 +1,3302 @@
+[
+  {
+    "round": 1,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6028.414
+  },
+  {
+    "round": 1,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 3.1344
+  },
+  {
+    "round": 1,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 20.0144
+  },
+  {
+    "round": 1,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 2.1135
+  },
+  {
+    "round": 1,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.634
+  },
+  {
+    "round": 1,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6218.9145
+  },
+  {
+    "round": 1,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 33.6987
+  },
+  {
+    "round": 1,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6232.0914
+  },
+  {
+    "round": 1,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 14.9886
+  },
+  {
+    "round": 1,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.9144
+  },
+  {
+    "round": 1,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 560.1445
+  },
+  {
+    "round": 1,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 564.8178
+  },
+  {
+    "round": 1,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 9989.0482
+  },
+  {
+    "round": 1,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 25.9191
+  },
+  {
+    "round": 1,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 9.1603
+  },
+  {
+    "round": 1,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6149.0296
+  },
+  {
+    "round": 1,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6538.1086
+  },
+  {
+    "round": 1,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.9463
+  },
+  {
+    "round": 1,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 7.4572
+  },
+  {
+    "round": 1,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6185.7099
+  },
+  {
+    "round": 1,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 22.4074
+  },
+  {
+    "round": 1,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.1362
+  },
+  {
+    "round": 1,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 3.0456
+  },
+  {
+    "round": 1,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6374.7707
+  },
+  {
+    "round": 1,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.4538
+  },
+  {
+    "round": 1,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6105.787
+  },
+  {
+    "round": 1,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6136.0261
+  },
+  {
+    "round": 1,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 6.0765
+  },
+  {
+    "round": 1,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6124.2661
+  },
+  {
+    "round": 1,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.9927
+  },
+  {
+    "round": 1,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.6734
+  },
+  {
+    "round": 1,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 5986.3917
+  },
+  {
+    "round": 1,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5937.4557
+  },
+  {
+    "round": 1,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.4851
+  },
+  {
+    "round": 1,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5956.8765
+  },
+  {
+    "round": 1,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 15.5641
+  },
+  {
+    "round": 1,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 16.0591
+  },
+  {
+    "round": 1,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.6431
+  },
+  {
+    "round": 1,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 45.9663
+  },
+  {
+    "round": 1,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 27.975
+  },
+  {
+    "round": 1,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6023.1088
+  },
+  {
+    "round": 1,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6100.4448
+  },
+  {
+    "round": 1,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6083.372
+  },
+  {
+    "round": 1,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6069.9408
+  },
+  {
+    "round": 1,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6426.0714
+  },
+  {
+    "round": 1,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.5796
+  },
+  {
+    "round": 1,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6196.1776
+  },
+  {
+    "round": 1,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6136.0792
+  },
+  {
+    "round": 1,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6256.1338
+  },
+  {
+    "round": 1,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 6.2861
+  },
+  {
+    "round": 1,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6328.5279
+  },
+  {
+    "round": 1,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6341.5835
+  },
+  {
+    "round": 1,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6247.8146
+  },
+  {
+    "round": 1,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 41.6838
+  },
+  {
+    "round": 1,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 23.1284
+  },
+  {
+    "round": 2,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 2.4388
+  },
+  {
+    "round": 2,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.7036
+  },
+  {
+    "round": 2,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6022.4168
+  },
+  {
+    "round": 2,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 20.1996
+  },
+  {
+    "round": 2,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.9888
+  },
+  {
+    "round": 2,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6203.4134
+  },
+  {
+    "round": 2,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6205.3629
+  },
+  {
+    "round": 2,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6180.4471
+  },
+  {
+    "round": 2,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 8.2837
+  },
+  {
+    "round": 2,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.8756
+  },
+  {
+    "round": 2,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6614.0115
+  },
+  {
+    "round": 2,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6304.0089
+  },
+  {
+    "round": 2,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6373.1972
+  },
+  {
+    "round": 2,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 38.3669
+  },
+  {
+    "round": 2,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 22.685
+  },
+  {
+    "round": 2,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 6.2398
+  },
+  {
+    "round": 2,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.2367
+  },
+  {
+    "round": 2,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6121.7657
+  },
+  {
+    "round": 2,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6098.8463
+  },
+  {
+    "round": 2,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6108.1042
+  },
+  {
+    "round": 2,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 3.277
+  },
+  {
+    "round": 2,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.5144
+  },
+  {
+    "round": 2,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 23.4322
+  },
+  {
+    "round": 2,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6239.8678
+  },
+  {
+    "round": 2,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.5442
+  },
+  {
+    "round": 2,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 35.4403
+  },
+  {
+    "round": 2,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 15.1186
+  },
+  {
+    "round": 2,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.9604
+  },
+  {
+    "round": 2,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6274.3313
+  },
+  {
+    "round": 2,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6413.7955
+  },
+  {
+    "round": 2,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5933.3815
+  },
+  {
+    "round": 2,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.5176
+  },
+  {
+    "round": 2,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.4371
+  },
+  {
+    "round": 2,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5955.7417
+  },
+  {
+    "round": 2,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 5996.6714
+  },
+  {
+    "round": 2,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 28.0579
+  },
+  {
+    "round": 2,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 15.0636
+  },
+  {
+    "round": 2,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.1476
+  },
+  {
+    "round": 2,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 15.2029
+  },
+  {
+    "round": 2,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.6056
+  },
+  {
+    "round": 2,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.8808
+  },
+  {
+    "round": 2,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6126.8409
+  },
+  {
+    "round": 2,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 4.965
+  },
+  {
+    "round": 2,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6167.3963
+  },
+  {
+    "round": 2,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6273.4073
+  },
+  {
+    "round": 2,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 9.2261
+  },
+  {
+    "round": 2,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10089.8004
+  },
+  {
+    "round": 2,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 29.3119
+  },
+  {
+    "round": 2,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 569.7566
+  },
+  {
+    "round": 2,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 571.2052
+  },
+  {
+    "round": 2,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6072.5377
+  },
+  {
+    "round": 2,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6152.4522
+  },
+  {
+    "round": 2,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6351.4783
+  },
+  {
+    "round": 2,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6172.1522
+  },
+  {
+    "round": 2,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6174.843
+  },
+  {
+    "round": 3,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6161.9823
+  },
+  {
+    "round": 3,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 6.0542
+  },
+  {
+    "round": 3,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6225.009
+  },
+  {
+    "round": 3,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 7.8182
+  },
+  {
+    "round": 3,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6181.472
+  },
+  {
+    "round": 3,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6337.9724
+  },
+  {
+    "round": 3,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6349.4518
+  },
+  {
+    "round": 3,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6393.7041
+  },
+  {
+    "round": 3,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 4.8651
+  },
+  {
+    "round": 3,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.5712
+  },
+  {
+    "round": 3,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6256.8638
+  },
+  {
+    "round": 3,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6296.2041
+  },
+  {
+    "round": 3,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 14.6087
+  },
+  {
+    "round": 3,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 34.1445
+  },
+  {
+    "round": 3,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 1.1805
+  },
+  {
+    "round": 3,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6157.839
+  },
+  {
+    "round": 3,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.6141
+  },
+  {
+    "round": 3,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 18.1189
+  },
+  {
+    "round": 3,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 1.918
+  },
+  {
+    "round": 3,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.5526
+  },
+  {
+    "round": 3,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 17.2298
+  },
+  {
+    "round": 3,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.0024
+  },
+  {
+    "round": 3,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6273.4469
+  },
+  {
+    "round": 3,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.6515
+  },
+  {
+    "round": 3,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 3.4383
+  },
+  {
+    "round": 3,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 15.7661
+  },
+  {
+    "round": 3,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 30.1511
+  },
+  {
+    "round": 3,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 28.0959
+  },
+  {
+    "round": 3,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 14.8058
+  },
+  {
+    "round": 3,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.1659
+  },
+  {
+    "round": 3,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6101.6835
+  },
+  {
+    "round": 3,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6061.8607
+  },
+  {
+    "round": 3,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6106.4403
+  },
+  {
+    "round": 3,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6088.4582
+  },
+  {
+    "round": 3,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6310.7126
+  },
+  {
+    "round": 3,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6187.1848
+  },
+  {
+    "round": 3,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6144.2387
+  },
+  {
+    "round": 3,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6152.5101
+  },
+  {
+    "round": 3,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 8.1143
+  },
+  {
+    "round": 3,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 8.6181
+  },
+  {
+    "round": 3,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 574.8747
+  },
+  {
+    "round": 3,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 9.3471
+  },
+  {
+    "round": 3,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 570.4306
+  },
+  {
+    "round": 3,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10069.2387
+  },
+  {
+    "round": 3,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 26.3692
+  },
+  {
+    "round": 3,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.4347
+  },
+  {
+    "round": 3,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 6068.747
+  },
+  {
+    "round": 3,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.4815
+  },
+  {
+    "round": 3,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 6004.359
+  },
+  {
+    "round": 3,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 6159.4622
+  },
+  {
+    "round": 3,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6269.2961
+  },
+  {
+    "round": 3,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 23.1137
+  },
+  {
+    "round": 3,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 38.0323
+  },
+  {
+    "round": 3,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6214.6553
+  },
+  {
+    "round": 3,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6231.8007
+  },
+  {
+    "round": 4,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6030.9313
+  },
+  {
+    "round": 4,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 1.969
+  },
+  {
+    "round": 4,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 17.8498
+  },
+  {
+    "round": 4,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.5657
+  },
+  {
+    "round": 4,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 3.0147
+  },
+  {
+    "round": 4,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 5953.9837
+  },
+  {
+    "round": 4,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.511
+  },
+  {
+    "round": 4,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5925.6704
+  },
+  {
+    "round": 4,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5918.8595
+  },
+  {
+    "round": 4,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.647
+  },
+  {
+    "round": 4,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6215.4424
+  },
+  {
+    "round": 4,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.9844
+  },
+  {
+    "round": 4,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 14.7796
+  },
+  {
+    "round": 4,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 33.8955
+  },
+  {
+    "round": 4,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6224.8114
+  },
+  {
+    "round": 4,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 39.4515
+  },
+  {
+    "round": 4,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 22.6925
+  },
+  {
+    "round": 4,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6209.1415
+  },
+  {
+    "round": 4,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6246.4076
+  },
+  {
+    "round": 4,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6332.1329
+  },
+  {
+    "round": 4,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6593.3495
+  },
+  {
+    "round": 4,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 6.6323
+  },
+  {
+    "round": 4,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6182.6087
+  },
+  {
+    "round": 4,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.86
+  },
+  {
+    "round": 4,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6130.4103
+  },
+  {
+    "round": 4,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6073.2351
+  },
+  {
+    "round": 4,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6135.4871
+  },
+  {
+    "round": 4,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6143.649
+  },
+  {
+    "round": 4,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6168.3797
+  },
+  {
+    "round": 4,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6053.9383
+  },
+  {
+    "round": 4,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 567.5352
+  },
+  {
+    "round": 4,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 25.963
+  },
+  {
+    "round": 4,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 9922.1057
+  },
+  {
+    "round": 4,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 573.3859
+  },
+  {
+    "round": 4,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 9.1001
+  },
+  {
+    "round": 4,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.3037
+  },
+  {
+    "round": 4,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6181.4904
+  },
+  {
+    "round": 4,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 25.7954
+  },
+  {
+    "round": 4,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 3.6259
+  },
+  {
+    "round": 4,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.5237
+  },
+  {
+    "round": 4,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 15.5275
+  },
+  {
+    "round": 4,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.9857
+  },
+  {
+    "round": 4,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 28.0887
+  },
+  {
+    "round": 4,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.4584
+  },
+  {
+    "round": 4,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 15.0877
+  },
+  {
+    "round": 4,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 6.2016
+  },
+  {
+    "round": 4,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6081.6273
+  },
+  {
+    "round": 4,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.2788
+  },
+  {
+    "round": 4,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6217.5241
+  },
+  {
+    "round": 4,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6161.6436
+  },
+  {
+    "round": 4,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 5.9508
+  },
+  {
+    "round": 4,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6209.5316
+  },
+  {
+    "round": 4,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6264.7995
+  },
+  {
+    "round": 4,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6414.7639
+  },
+  {
+    "round": 4,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.8287
+  },
+  {
+    "round": 5,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 571.9269
+  },
+  {
+    "round": 5,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 9.3968
+  },
+  {
+    "round": 5,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 9976.3057
+  },
+  {
+    "round": 5,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 569.4551
+  },
+  {
+    "round": 5,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 26.3367
+  },
+  {
+    "round": 5,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6119.9642
+  },
+  {
+    "round": 5,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6067.6592
+  },
+  {
+    "round": 5,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6271.0173
+  },
+  {
+    "round": 5,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6144.878
+  },
+  {
+    "round": 5,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6173.2099
+  },
+  {
+    "round": 5,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 4.1213
+  },
+  {
+    "round": 5,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.1729
+  },
+  {
+    "round": 5,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.4986
+  },
+  {
+    "round": 5,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 23.125
+  },
+  {
+    "round": 5,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6258.3235
+  },
+  {
+    "round": 5,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 43.9484
+  },
+  {
+    "round": 5,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 24.3515
+  },
+  {
+    "round": 5,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6308.0111
+  },
+  {
+    "round": 5,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6300.6103
+  },
+  {
+    "round": 5,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6258.598
+  },
+  {
+    "round": 5,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.1485
+  },
+  {
+    "round": 5,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 15.2807
+  },
+  {
+    "round": 5,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 15.312
+  },
+  {
+    "round": 5,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.4541
+  },
+  {
+    "round": 5,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 28.1508
+  },
+  {
+    "round": 5,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6091.191
+  },
+  {
+    "round": 5,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.636
+  },
+  {
+    "round": 5,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 6.5084
+  },
+  {
+    "round": 5,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6059.8663
+  },
+  {
+    "round": 5,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6078.0799
+  },
+  {
+    "round": 5,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 5.0529
+  },
+  {
+    "round": 5,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6155.7338
+  },
+  {
+    "round": 5,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6119.2508
+  },
+  {
+    "round": 5,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 5.3394
+  },
+  {
+    "round": 5,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6116.9903
+  },
+  {
+    "round": 5,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.7428
+  },
+  {
+    "round": 5,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.5461
+  },
+  {
+    "round": 5,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 5900.3117
+  },
+  {
+    "round": 5,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5905.9784
+  },
+  {
+    "round": 5,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5978.8092
+  },
+  {
+    "round": 5,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.7876
+  },
+  {
+    "round": 5,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.6554
+  },
+  {
+    "round": 5,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6015.9679
+  },
+  {
+    "round": 5,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 18.1212
+  },
+  {
+    "round": 5,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 2.6705
+  },
+  {
+    "round": 5,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 6.8427
+  },
+  {
+    "round": 5,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 7.1511
+  },
+  {
+    "round": 5,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6300.6004
+  },
+  {
+    "round": 5,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6247.8981
+  },
+  {
+    "round": 5,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6161.5945
+  },
+  {
+    "round": 5,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6209.9903
+  },
+  {
+    "round": 5,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 15.6913
+  },
+  {
+    "round": 5,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 34.5172
+  },
+  {
+    "round": 5,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 1.0591
+  },
+  {
+    "round": 5,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6268.9729
+  },
+  {
+    "round": 6,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 1.0237
+  },
+  {
+    "round": 6,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6445.954
+  },
+  {
+    "round": 6,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 14.2443
+  },
+  {
+    "round": 6,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 33.8125
+  },
+  {
+    "round": 6,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6235.2231
+  },
+  {
+    "round": 6,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6075.7865
+  },
+  {
+    "round": 6,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6157.235
+  },
+  {
+    "round": 6,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 5.8829
+  },
+  {
+    "round": 6,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6180.5434
+  },
+  {
+    "round": 6,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 7.5271
+  },
+  {
+    "round": 6,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 5.3103
+  },
+  {
+    "round": 6,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6344.561
+  },
+  {
+    "round": 6,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 4.607
+  },
+  {
+    "round": 6,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6702.4121
+  },
+  {
+    "round": 6,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6343.223
+  },
+  {
+    "round": 6,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.8939
+  },
+  {
+    "round": 6,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 1.7725
+  },
+  {
+    "round": 6,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.4164
+  },
+  {
+    "round": 6,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 22.9
+  },
+  {
+    "round": 6,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6271.4424
+  },
+  {
+    "round": 6,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6276.2413
+  },
+  {
+    "round": 6,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6457.4672
+  },
+  {
+    "round": 6,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6088.4012
+  },
+  {
+    "round": 6,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6342.8076
+  },
+  {
+    "round": 6,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6101.2134
+  },
+  {
+    "round": 6,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 15.9409
+  },
+  {
+    "round": 6,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.6452
+  },
+  {
+    "round": 6,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 27.757
+  },
+  {
+    "round": 6,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 14.8687
+  },
+  {
+    "round": 6,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 27.9401
+  },
+  {
+    "round": 6,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 22.5147
+  },
+  {
+    "round": 6,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6305.8628
+  },
+  {
+    "round": 6,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 46.1314
+  },
+  {
+    "round": 6,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6269.1383
+  },
+  {
+    "round": 6,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6261.7066
+  },
+  {
+    "round": 6,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6187.0275
+  },
+  {
+    "round": 6,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6212.3039
+  },
+  {
+    "round": 6,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 7.9625
+  },
+  {
+    "round": 6,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6241.3522
+  },
+  {
+    "round": 6,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 8.4152
+  },
+  {
+    "round": 6,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 578.8153
+  },
+  {
+    "round": 6,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 570.9375
+  },
+  {
+    "round": 6,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 10.0861
+  },
+  {
+    "round": 6,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 28.7823
+  },
+  {
+    "round": 6,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10081.1565
+  },
+  {
+    "round": 6,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 2.6087
+  },
+  {
+    "round": 6,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6223.1151
+  },
+  {
+    "round": 6,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 22.5713
+  },
+  {
+    "round": 6,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.0651
+  },
+  {
+    "round": 6,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 2.6627
+  },
+  {
+    "round": 6,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 6140.872
+  },
+  {
+    "round": 6,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 6064.6204
+  },
+  {
+    "round": 6,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 6432.9471
+  },
+  {
+    "round": 6,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.1911
+  },
+  {
+    "round": 6,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 0.9937
+  },
+  {
+    "round": 7,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 29.8471
+  },
+  {
+    "round": 7,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.5759
+  },
+  {
+    "round": 7,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.6146
+  },
+  {
+    "round": 7,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 14.9374
+  },
+  {
+    "round": 7,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 14.758
+  },
+  {
+    "round": 7,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5886.8821
+  },
+  {
+    "round": 7,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.1707
+  },
+  {
+    "round": 7,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 6004.5744
+  },
+  {
+    "round": 7,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5982.5807
+  },
+  {
+    "round": 7,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.1409
+  },
+  {
+    "round": 7,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 13.9964
+  },
+  {
+    "round": 7,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 33.624
+  },
+  {
+    "round": 7,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6243.3465
+  },
+  {
+    "round": 7,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6270.8458
+  },
+  {
+    "round": 7,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.6277
+  },
+  {
+    "round": 7,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 5.8258
+  },
+  {
+    "round": 7,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6050.3842
+  },
+  {
+    "round": 7,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6130.3534
+  },
+  {
+    "round": 7,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.019
+  },
+  {
+    "round": 7,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6170.4459
+  },
+  {
+    "round": 7,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 594.26
+  },
+  {
+    "round": 7,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 9.1135
+  },
+  {
+    "round": 7,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 26.009
+  },
+  {
+    "round": 7,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 598.3492
+  },
+  {
+    "round": 7,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10131.3444
+  },
+  {
+    "round": 7,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 22.493
+  },
+  {
+    "round": 7,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 39.8169
+  },
+  {
+    "round": 7,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6286.4708
+  },
+  {
+    "round": 7,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6361.7282
+  },
+  {
+    "round": 7,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6437.8175
+  },
+  {
+    "round": 7,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6071.9008
+  },
+  {
+    "round": 7,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 1.8166
+  },
+  {
+    "round": 7,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.7299
+  },
+  {
+    "round": 7,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.3034
+  },
+  {
+    "round": 7,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 20.3873
+  },
+  {
+    "round": 7,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6146.1104
+  },
+  {
+    "round": 7,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6060.3469
+  },
+  {
+    "round": 7,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6394.0522
+  },
+  {
+    "round": 7,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6158.5741
+  },
+  {
+    "round": 7,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6064.7825
+  },
+  {
+    "round": 7,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 6.0163
+  },
+  {
+    "round": 7,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6150.1022
+  },
+  {
+    "round": 7,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6116.3071
+  },
+  {
+    "round": 7,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.4711
+  },
+  {
+    "round": 7,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6131.3008
+  },
+  {
+    "round": 7,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.0081
+  },
+  {
+    "round": 7,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6183.6925
+  },
+  {
+    "round": 7,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.1115
+  },
+  {
+    "round": 7,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 25.5644
+  },
+  {
+    "round": 7,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 3.1419
+  },
+  {
+    "round": 7,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 6.2115
+  },
+  {
+    "round": 7,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.5625
+  },
+  {
+    "round": 7,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6144.1737
+  },
+  {
+    "round": 7,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6186.1577
+  },
+  {
+    "round": 7,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6159.1693
+  },
+  {
+    "round": 8,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10049.541
+  },
+  {
+    "round": 8,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 28.7379
+  },
+  {
+    "round": 8,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 10.119
+  },
+  {
+    "round": 8,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 565.2361
+  },
+  {
+    "round": 8,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 565.405
+  },
+  {
+    "round": 8,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.492
+  },
+  {
+    "round": 8,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 2.5668
+  },
+  {
+    "round": 8,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6172.212
+  },
+  {
+    "round": 8,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 23.0715
+  },
+  {
+    "round": 8,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 2.7317
+  },
+  {
+    "round": 8,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6195.6705
+  },
+  {
+    "round": 8,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6115.2583
+  },
+  {
+    "round": 8,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 4.6652
+  },
+  {
+    "round": 8,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6352.6299
+  },
+  {
+    "round": 8,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 5.4289
+  },
+  {
+    "round": 8,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5904.4539
+  },
+  {
+    "round": 8,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.1607
+  },
+  {
+    "round": 8,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.0853
+  },
+  {
+    "round": 8,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 6101.5792
+  },
+  {
+    "round": 8,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 6047.2576
+  },
+  {
+    "round": 8,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.4623
+  },
+  {
+    "round": 8,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6212.5687
+  },
+  {
+    "round": 8,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 6.303
+  },
+  {
+    "round": 8,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6110.5786
+  },
+  {
+    "round": 8,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6155.5426
+  },
+  {
+    "round": 8,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6129.998
+  },
+  {
+    "round": 8,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 5.9763
+  },
+  {
+    "round": 8,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 5.9518
+  },
+  {
+    "round": 8,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6195.3002
+  },
+  {
+    "round": 8,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6493.3148
+  },
+  {
+    "round": 8,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6074.4989
+  },
+  {
+    "round": 8,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6156.35
+  },
+  {
+    "round": 8,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6172.9274
+  },
+  {
+    "round": 8,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6191.8746
+  },
+  {
+    "round": 8,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6067.2785
+  },
+  {
+    "round": 8,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6302.9487
+  },
+  {
+    "round": 8,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6289.416
+  },
+  {
+    "round": 8,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6289.8622
+  },
+  {
+    "round": 8,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 39.6549
+  },
+  {
+    "round": 8,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 24.0286
+  },
+  {
+    "round": 8,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.9013
+  },
+  {
+    "round": 8,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 14.9517
+  },
+  {
+    "round": 8,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 28.5122
+  },
+  {
+    "round": 8,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 15.6966
+  },
+  {
+    "round": 8,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.9272
+  },
+  {
+    "round": 8,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 13.078
+  },
+  {
+    "round": 8,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6312.7973
+  },
+  {
+    "round": 8,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 34.6959
+  },
+  {
+    "round": 8,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6273.6811
+  },
+  {
+    "round": 8,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.5634
+  },
+  {
+    "round": 8,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.4514
+  },
+  {
+    "round": 8,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 6053.5062
+  },
+  {
+    "round": 8,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.6777
+  },
+  {
+    "round": 8,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 18.2402
+  },
+  {
+    "round": 8,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 2.1396
+  },
+  {
+    "round": 9,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6190.6619
+  },
+  {
+    "round": 9,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 4.5856
+  },
+  {
+    "round": 9,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6159.4456
+  },
+  {
+    "round": 9,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6183.7831
+  },
+  {
+    "round": 9,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.5049
+  },
+  {
+    "round": 9,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 29.1094
+  },
+  {
+    "round": 9,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.8793
+  },
+  {
+    "round": 9,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 33.7652
+  },
+  {
+    "round": 9,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 27.8963
+  },
+  {
+    "round": 9,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 16.2326
+  },
+  {
+    "round": 9,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 615.9382
+  },
+  {
+    "round": 9,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 791.5369
+  },
+  {
+    "round": 9,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10115.13
+  },
+  {
+    "round": 9,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 8.7994
+  },
+  {
+    "round": 9,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 25.5969
+  },
+  {
+    "round": 9,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6475.3521
+  },
+  {
+    "round": 9,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 3.1059
+  },
+  {
+    "round": 9,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 3.1585
+  },
+  {
+    "round": 9,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.431
+  },
+  {
+    "round": 9,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 25.6021
+  },
+  {
+    "round": 9,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6453.9552
+  },
+  {
+    "round": 9,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 14.1894
+  },
+  {
+    "round": 9,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.5406
+  },
+  {
+    "round": 9,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 34.6508
+  },
+  {
+    "round": 9,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6313.4741
+  },
+  {
+    "round": 9,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 6.5393
+  },
+  {
+    "round": 9,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.3619
+  },
+  {
+    "round": 9,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6234.2545
+  },
+  {
+    "round": 9,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6199.3291
+  },
+  {
+    "round": 9,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6249.837
+  },
+  {
+    "round": 9,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5910.9105
+  },
+  {
+    "round": 9,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.1729
+  },
+  {
+    "round": 9,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5964.2111
+  },
+  {
+    "round": 9,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 5938.0564
+  },
+  {
+    "round": 9,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.0899
+  },
+  {
+    "round": 9,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 6.3759
+  },
+  {
+    "round": 9,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6171.5036
+  },
+  {
+    "round": 9,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6115.1819
+  },
+  {
+    "round": 9,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.5777
+  },
+  {
+    "round": 9,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6096.145
+  },
+  {
+    "round": 9,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6217.587
+  },
+  {
+    "round": 9,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6307.9192
+  },
+  {
+    "round": 9,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 22.1655
+  },
+  {
+    "round": 9,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6323.7092
+  },
+  {
+    "round": 9,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 42.9916
+  },
+  {
+    "round": 9,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6077.5824
+  },
+  {
+    "round": 9,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6373.1658
+  },
+  {
+    "round": 9,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6068.6444
+  },
+  {
+    "round": 9,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6040.4474
+  },
+  {
+    "round": 9,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6008.4688
+  },
+  {
+    "round": 9,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.7377
+  },
+  {
+    "round": 9,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 5994.1165
+  },
+  {
+    "round": 9,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.4846
+  },
+  {
+    "round": 9,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 20.081
+  },
+  {
+    "round": 9,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 1.8928
+  },
+  {
+    "round": 10,
+    "query": "lang_eq",
+    "config": "J0",
+    "ms": 5950.7518
+  },
+  {
+    "round": 10,
+    "query": "lang_eq",
+    "config": "MGT",
+    "ms": 1.1875
+  },
+  {
+    "round": 10,
+    "query": "lang_eq",
+    "config": "JET",
+    "ms": 1.0496
+  },
+  {
+    "round": 10,
+    "query": "lang_eq",
+    "config": "JE",
+    "ms": 5986.3303
+  },
+  {
+    "round": 10,
+    "query": "lang_eq",
+    "config": "MG",
+    "ms": 5950.8236
+  },
+  {
+    "round": 10,
+    "query": "status_eq",
+    "config": "MGT",
+    "ms": 6.1077
+  },
+  {
+    "round": 10,
+    "query": "status_eq",
+    "config": "JE",
+    "ms": 6128.7161
+  },
+  {
+    "round": 10,
+    "query": "status_eq",
+    "config": "MG",
+    "ms": 6102.821
+  },
+  {
+    "round": 10,
+    "query": "status_eq",
+    "config": "J0",
+    "ms": 6113.9133
+  },
+  {
+    "round": 10,
+    "query": "status_eq",
+    "config": "JET",
+    "ms": 4.8498
+  },
+  {
+    "round": 10,
+    "query": "mixed",
+    "config": "JE",
+    "ms": 564.4438
+  },
+  {
+    "round": 10,
+    "query": "mixed",
+    "config": "JET",
+    "ms": 603.6959
+  },
+  {
+    "round": 10,
+    "query": "mixed",
+    "config": "MG",
+    "ms": 27.7906
+  },
+  {
+    "round": 10,
+    "query": "mixed",
+    "config": "MGT",
+    "ms": 10.1274
+  },
+  {
+    "round": 10,
+    "query": "mixed",
+    "config": "J0",
+    "ms": 10166.1821
+  },
+  {
+    "round": 10,
+    "query": "source_group",
+    "config": "MG",
+    "ms": 6039.9647
+  },
+  {
+    "round": 10,
+    "query": "source_group",
+    "config": "JE",
+    "ms": 6056.9985
+  },
+  {
+    "round": 10,
+    "query": "source_group",
+    "config": "JET",
+    "ms": 6062.617
+  },
+  {
+    "round": 10,
+    "query": "source_group",
+    "config": "MGT",
+    "ms": 6346.501
+  },
+  {
+    "round": 10,
+    "query": "source_group",
+    "config": "J0",
+    "ms": 6131.3132
+  },
+  {
+    "round": 10,
+    "query": "topic_eq",
+    "config": "MG",
+    "ms": 18.183
+  },
+  {
+    "round": 10,
+    "query": "topic_eq",
+    "config": "MGT",
+    "ms": 1.8915
+  },
+  {
+    "round": 10,
+    "query": "topic_eq",
+    "config": "JET",
+    "ms": 2.4301
+  },
+  {
+    "round": 10,
+    "query": "topic_eq",
+    "config": "JE",
+    "ms": 2.1246
+  },
+  {
+    "round": 10,
+    "query": "topic_eq",
+    "config": "J0",
+    "ms": 5970.797
+  },
+  {
+    "round": 10,
+    "query": "oa_eq",
+    "config": "J0",
+    "ms": 6268.52
+  },
+  {
+    "round": 10,
+    "query": "oa_eq",
+    "config": "JE",
+    "ms": 6138.3758
+  },
+  {
+    "round": 10,
+    "query": "oa_eq",
+    "config": "MGT",
+    "ms": 6.6137
+  },
+  {
+    "round": 10,
+    "query": "oa_eq",
+    "config": "MG",
+    "ms": 6152.2657
+  },
+  {
+    "round": 10,
+    "query": "oa_eq",
+    "config": "JET",
+    "ms": 6.3113
+  },
+  {
+    "round": 10,
+    "query": "citation_top",
+    "config": "MGT",
+    "ms": 0.4898
+  },
+  {
+    "round": 10,
+    "query": "citation_top",
+    "config": "J0",
+    "ms": 6167.858
+  },
+  {
+    "round": 10,
+    "query": "citation_top",
+    "config": "MG",
+    "ms": 33.2806
+  },
+  {
+    "round": 10,
+    "query": "citation_top",
+    "config": "JET",
+    "ms": 13.8245
+  },
+  {
+    "round": 10,
+    "query": "citation_top",
+    "config": "JE",
+    "ms": 6246.4141
+  },
+  {
+    "round": 10,
+    "query": "year_group",
+    "config": "J0",
+    "ms": 6187.5288
+  },
+  {
+    "round": 10,
+    "query": "year_group",
+    "config": "JE",
+    "ms": 6245.2546
+  },
+  {
+    "round": 10,
+    "query": "year_group",
+    "config": "MG",
+    "ms": 43.3631
+  },
+  {
+    "round": 10,
+    "query": "year_group",
+    "config": "MGT",
+    "ms": 22.0081
+  },
+  {
+    "round": 10,
+    "query": "year_group",
+    "config": "JET",
+    "ms": 6286.3156
+  },
+  {
+    "round": 10,
+    "query": "type_eq",
+    "config": "JE",
+    "ms": 6193.5535
+  },
+  {
+    "round": 10,
+    "query": "type_eq",
+    "config": "J0",
+    "ms": 6066.7075
+  },
+  {
+    "round": 10,
+    "query": "type_eq",
+    "config": "MG",
+    "ms": 6123.3469
+  },
+  {
+    "round": 10,
+    "query": "type_eq",
+    "config": "MGT",
+    "ms": 6.0179
+  },
+  {
+    "round": 10,
+    "query": "type_eq",
+    "config": "JET",
+    "ms": 5.7509
+  },
+  {
+    "round": 10,
+    "query": "year_eq",
+    "config": "J0",
+    "ms": 6152.1473
+  },
+  {
+    "round": 10,
+    "query": "year_eq",
+    "config": "MGT",
+    "ms": 2.0748
+  },
+  {
+    "round": 10,
+    "query": "year_eq",
+    "config": "JE",
+    "ms": 2.4543
+  },
+  {
+    "round": 10,
+    "query": "year_eq",
+    "config": "MG",
+    "ms": 22.765
+  },
+  {
+    "round": 10,
+    "query": "year_eq",
+    "config": "JET",
+    "ms": 2.5253
+  },
+  {
+    "round": 10,
+    "query": "document_read",
+    "config": "MG",
+    "ms": 14.8387
+  },
+  {
+    "round": 10,
+    "query": "document_read",
+    "config": "MGT",
+    "ms": 14.8695
+  },
+  {
+    "round": 10,
+    "query": "document_read",
+    "config": "J0",
+    "ms": 28.432
+  },
+  {
+    "round": 10,
+    "query": "document_read",
+    "config": "JE",
+    "ms": 28.0241
+  },
+  {
+    "round": 10,
+    "query": "document_read",
+    "config": "JET",
+    "ms": 28.8359
+  }
+]

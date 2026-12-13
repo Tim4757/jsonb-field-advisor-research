@@ -1,0 +1,99 @@
+{
+  "year": {
+    "path": [
+      "publication_year"
+    ],
+    "kind": "number",
+    "type_counts": {
+      "int": 10000
+    },
+    "present_nonnull": 10000,
+    "n": 10000
+  },
+  "citations": {
+    "path": [
+      "cited_by_count"
+    ],
+    "kind": "number",
+    "type_counts": {
+      "int": 10000
+    },
+    "present_nonnull": 10000,
+    "n": 10000
+  },
+  "kind": {
+    "path": [
+      "type"
+    ],
+    "kind": "string",
+    "type_counts": {
+      "str": 10000
+    },
+    "present_nonnull": 10000,
+    "n": 10000
+  },
+  "language": {
+    "path": [
+      "language"
+    ],
+    "kind": "string",
+    "type_counts": {
+      "str": 9075,
+      "NoneType": 925
+    },
+    "present_nonnull": 9075,
+    "n": 10000
+  },
+  "oa": {
+    "path": [
+      "open_access",
+      "is_oa"
+    ],
+    "kind": "boolean",
+    "type_counts": {
+      "bool": 10000
+    },
+    "present_nonnull": 10000,
+    "n": 10000
+  },
+  "status": {
+    "path": [
+      "open_access",
+      "oa_status"
+    ],
+    "kind": "string",
+    "type_counts": {
+      "str": 10000
+    },
+    "present_nonnull": 10000,
+    "n": 10000
+  },
+  "field": {
+    "path": [
+      "primary_topic",
+      "field",
+      "display_name"
+    ],
+    "kind": "string",
+    "type_counts": {
+      "str": 9260,
+      "NoneType": 740
+    },
+    "present_nonnull": 9260,
+    "n": 10000
+  },
+  "source": {
+    "path": [
+      "primary_location",
+      "source",
+      "display_name"
+    ],
+    "kind": "string",
+    "type_counts": {
+      "str": 9062,
+      "NoneType": 938
+    },
+    "present_nonnull": 9062,
+    "n": 10000
+  }
+}

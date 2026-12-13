@@ -1,0 +1,1857 @@
+[
+  {
+    "profile": "balanced",
+    "title": "Исходная смешанная нагрузка",
+    "budget": {
+      "name": "K1",
+      "k": 1,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 30,
+      "language": 8,
+      "kind": 7,
+      "status": 9,
+      "field": 14,
+      "source": 5,
+      "citations": 27,
+      "oa": 5
+    },
+    "greedy_path": [
+      [
+        "citations"
+      ]
+    ],
+    "greedy_evaluations": 8,
+    "exhaustive_evaluations": 9,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 15331.4872,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.484218099859223,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 14985.47875,
+        "test_speedup": 1.5094726786756814,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 16206.0359,
+        "train_gap_to_oracle_pct": 5.704265271799591,
+        "train_speedup": 1.4041231884473362,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 15750.8936,
+        "test_speedup": 1.4361198370357857,
+        "test_gap_to_training_oracle_pct": 5.107710355933737
+      },
+      "manual": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 15331.4872,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.484218099859223,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 14985.47875,
+        "test_speedup": 1.5094726786756814,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "oracle": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 15331.4872,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.484218099859223,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 14985.47875,
+        "test_speedup": 1.5094726786756814,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "balanced",
+    "title": "Исходная смешанная нагрузка",
+    "budget": {
+      "name": "K2",
+      "k": 2,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 30,
+      "language": 8,
+      "kind": 7,
+      "status": 9,
+      "field": 14,
+      "source": 5,
+      "citations": 27,
+      "oa": 5
+    },
+    "greedy_path": [
+      [
+        "citations"
+      ],
+      [
+        "citations",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 37,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 10470.3166,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.1733125815889847,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 10502.21635,
+        "test_speedup": 2.153847340042657,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 10470.3166,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.1733125815889847,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 10502.21635,
+        "test_speedup": 2.153847340042657,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 10470.3166,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.1733125815889847,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 10502.21635,
+        "test_speedup": 2.153847340042657,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 10470.3166,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.1733125815889847,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 10502.21635,
+        "test_speedup": 2.153847340042657,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "balanced",
+    "title": "Исходная смешанная нагрузка",
+    "budget": {
+      "name": "K3",
+      "k": 3,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 30,
+      "language": 8,
+      "kind": 7,
+      "status": 9,
+      "field": 14,
+      "source": 5,
+      "citations": 27,
+      "oa": 5
+    },
+    "greedy_path": [
+      [
+        "citations"
+      ],
+      [
+        "citations",
+        "year"
+      ],
+      [
+        "citations",
+        "field",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 7504.272,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.0323089035152244,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 7502.34955,
+        "test_speedup": 3.0150782230614674,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 7504.272,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.0323089035152244,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 7502.34955,
+        "test_speedup": 3.0150782230614674,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 7504.272,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.0323089035152244,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 7502.34955,
+        "test_speedup": 3.0150782230614674,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 7504.272,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.0323089035152244,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 7502.34955,
+        "test_speedup": 3.0150782230614674,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "balanced",
+    "title": "Исходная смешанная нагрузка",
+    "budget": {
+      "name": "storage_tight",
+      "k": 3,
+      "storage": 1.002,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 30,
+      "language": 8,
+      "kind": 7,
+      "status": 9,
+      "field": 14,
+      "source": 5,
+      "citations": 27,
+      "oa": 5
+    },
+    "greedy_path": [
+      [
+        "citations"
+      ],
+      [
+        "citations",
+        "year"
+      ],
+      [
+        "citations",
+        "status",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "status",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8703.203,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.61458577951129,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.3575913433195776,
+        "test_weighted_ms": 8560.86835,
+        "test_speedup": 2.6422752722274954,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "status",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8703.203,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.61458577951129,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.3575913433195776,
+        "test_weighted_ms": 8560.86835,
+        "test_speedup": 2.6422752722274954,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 7504.272,
+        "train_gap_to_oracle_pct": -13.775744401227907,
+        "train_speedup": 3.0323089035152244,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 7502.34955,
+        "test_speedup": 3.0150782230614674,
+        "test_gap_to_training_oracle_pct": -12.364619530681143
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "status",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8703.203,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.61458577951129,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.3575913433195776,
+        "test_weighted_ms": 8560.86835,
+        "test_speedup": 2.6422752722274954,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "balanced",
+    "title": "Исходная смешанная нагрузка",
+    "budget": {
+      "name": "write_tight",
+      "k": 3,
+      "storage": 1.5,
+      "write": 1.1
+    },
+    "frequency_weights": {
+      "year": 30,
+      "language": 8,
+      "kind": 7,
+      "status": 9,
+      "field": 14,
+      "source": 5,
+      "citations": 27,
+      "oa": 5
+    },
+    "greedy_path": [
+      [
+        "citations"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 15331.4872,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.484218099859223,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 14985.47875,
+        "test_speedup": 1.5094726786756814,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 16206.0359,
+        "train_gap_to_oracle_pct": 5.704265271799591,
+        "train_speedup": 1.4041231884473362,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 15750.8936,
+        "test_speedup": 1.4361198370357857,
+        "test_gap_to_training_oracle_pct": 5.107710355933737
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 7504.272,
+        "train_gap_to_oracle_pct": -51.053202457749826,
+        "train_speedup": 3.0323089035152244,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 7502.34955,
+        "test_speedup": 3.0150782230614674,
+        "test_gap_to_training_oracle_pct": -49.935870083563394
+      },
+      "oracle": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 15331.4872,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.484218099859223,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 14985.47875,
+        "test_speedup": 1.5094726786756814,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "filters",
+    "title": "Преобладание фильтров",
+    "budget": {
+      "name": "K1",
+      "k": 1,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 23,
+      "language": 20,
+      "kind": 20,
+      "status": 20,
+      "field": 21,
+      "source": 1,
+      "citations": 3,
+      "oa": 20
+    },
+    "greedy_path": [
+      [
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 8,
+    "exhaustive_evaluations": 9,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22968.2439,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.212131698932368,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 22656.0266,
+        "test_speedup": 1.2489287287471669,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22968.2439,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.212131698932368,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 22656.0266,
+        "test_speedup": 1.2489287287471669,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 26715.5458,
+        "train_gap_to_oracle_pct": 16.315143274841315,
+        "train_speedup": 1.0421099650526324,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 26696.16945,
+        "test_speedup": 1.0599184483375386,
+        "test_gap_to_training_oracle_pct": 17.832530484405407
+      },
+      "oracle": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22968.2439,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.212131698932368,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 22656.0266,
+        "test_speedup": 1.2489287287471669,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "filters",
+    "title": "Преобладание фильтров",
+    "budget": {
+      "name": "K2",
+      "k": 2,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 23,
+      "language": 20,
+      "kind": 20,
+      "status": 20,
+      "field": 21,
+      "source": 1,
+      "citations": 3,
+      "oa": 20
+    },
+    "greedy_path": [
+      [
+        "year"
+      ],
+      [
+        "field",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 37,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 18354.6103,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.5168143613487668,
+        "storage_ratio": 1.0024539877300613,
+        "write_ratio": 1.2241742423227397,
+        "test_weighted_ms": 18222.770950000002,
+        "test_speedup": 1.5527694760384396,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 18354.6103,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.5168143613487668,
+        "storage_ratio": 1.0024539877300613,
+        "write_ratio": 1.2241742423227397,
+        "test_weighted_ms": 18222.770950000002,
+        "test_speedup": 1.5527694760384396,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22096.1371,
+        "train_gap_to_oracle_pct": 20.38467032993885,
+        "train_speedup": 1.2599730158263727,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 22253.4339,
+        "test_speedup": 1.271523425425143,
+        "test_gap_to_training_oracle_pct": 22.118825732153535
+      },
+      "oracle": {
+        "fields": [
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 18354.6103,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.5168143613487668,
+        "storage_ratio": 1.0024539877300613,
+        "write_ratio": 1.2241742423227397,
+        "test_weighted_ms": 18222.770950000002,
+        "test_speedup": 1.5527694760384396,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "filters",
+    "title": "Преобладание фильтров",
+    "budget": {
+      "name": "K3",
+      "k": 3,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 23,
+      "language": 20,
+      "kind": 20,
+      "status": 20,
+      "field": 21,
+      "source": 1,
+      "citations": 3,
+      "oa": 20
+    },
+    "greedy_path": [
+      [
+        "year"
+      ],
+      [
+        "field",
+        "year"
+      ],
+      [
+        "field",
+        "kind",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "field",
+          "kind",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 13855.9368,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.0092857597329687,
+        "storage_ratio": 1.0042944785276073,
+        "write_ratio": 1.2962691429069082,
+        "test_weighted_ms": 13992.79005,
+        "test_speedup": 2.0221673017955415,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "field",
+          "kind",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 13855.9368,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.0092857597329687,
+        "storage_ratio": 1.0042944785276073,
+        "write_ratio": 1.2962691429069082,
+        "test_weighted_ms": 13992.79005,
+        "test_speedup": 2.0221673017955415,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 17629.8908,
+        "train_gap_to_oracle_pct": 27.237090169175726,
+        "train_speedup": 1.5791667013615307,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 17702.92955,
+        "test_speedup": 1.5983661020669881,
+        "test_gap_to_training_oracle_pct": 26.51465137933662
+      },
+      "oracle": {
+        "fields": [
+          "field",
+          "kind",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 13855.9368,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.0092857597329687,
+        "storage_ratio": 1.0042944785276073,
+        "write_ratio": 1.2962691429069082,
+        "test_weighted_ms": 13992.79005,
+        "test_speedup": 2.0221673017955415,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "filters",
+    "title": "Преобладание фильтров",
+    "budget": {
+      "name": "storage_tight",
+      "k": 3,
+      "storage": 1.002,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 23,
+      "language": 20,
+      "kind": 20,
+      "status": 20,
+      "field": 21,
+      "source": 1,
+      "citations": 3,
+      "oa": 20
+    },
+    "greedy_path": [
+      [
+        "year"
+      ],
+      [
+        "kind",
+        "year"
+      ],
+      [
+        "kind",
+        "oa",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "kind",
+          "oa",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 13996.2076,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.9891485819344377,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.3489179986869608,
+        "test_weighted_ms": 14162.43895,
+        "test_speedup": 1.9979441817823336,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "kind",
+          "oa",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 13996.2076,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.9891485819344377,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.3489179986869608,
+        "test_weighted_ms": 14162.43895,
+        "test_speedup": 1.9979441817823336,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 17629.8908,
+        "train_gap_to_oracle_pct": 25.96191271126902,
+        "train_speedup": 1.5791667013615307,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 17702.92955,
+        "test_speedup": 1.5983661020669881,
+        "test_gap_to_training_oracle_pct": 24.999158778368468
+      },
+      "oracle": {
+        "fields": [
+          "kind",
+          "oa",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 13996.2076,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.9891485819344377,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.3489179986869608,
+        "test_weighted_ms": 14162.43895,
+        "test_speedup": 1.9979441817823336,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "filters",
+    "title": "Преобладание фильтров",
+    "budget": {
+      "name": "write_tight",
+      "k": 3,
+      "storage": 1.5,
+      "write": 1.1
+    },
+    "frequency_weights": {
+      "year": 23,
+      "language": 20,
+      "kind": 20,
+      "status": 20,
+      "field": 21,
+      "source": 1,
+      "citations": 3,
+      "oa": 20
+    },
+    "greedy_path": [
+      [
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22968.2439,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.212131698932368,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 22656.0266,
+        "test_speedup": 1.2489287287471669,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22968.2439,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.212131698932368,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 22656.0266,
+        "test_speedup": 1.2489287287471669,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 17629.8908,
+        "train_gap_to_oracle_pct": -23.24232154291953,
+        "train_speedup": 1.5791667013615307,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 17702.92955,
+        "test_speedup": 1.5983661020669881,
+        "test_gap_to_training_oracle_pct": -21.862161169955552
+      },
+      "oracle": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 22968.2439,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.212131698932368,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 22656.0266,
+        "test_speedup": 1.2489287287471669,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "analytics",
+    "title": "Группировки и сортировка",
+    "budget": {
+      "name": "K1",
+      "k": 1,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 27,
+      "language": 1,
+      "kind": 1,
+      "status": 1,
+      "field": 2,
+      "source": 25,
+      "citations": 26,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 8,
+    "exhaustive_evaluations": 9,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12512.957199999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.478442234262577,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 12377.2169,
+        "test_speedup": 1.4982391558477093,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12512.957199999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.478442234262577,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 12377.2169,
+        "test_speedup": 1.4982391558477093,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12564.1132,
+        "train_gap_to_oracle_pct": 0.40882422262262796,
+        "train_speedup": 1.4724226139573462,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 12460.9194,
+        "test_speedup": 1.4881751823224214,
+        "test_gap_to_training_oracle_pct": 0.6762626903629831
+      },
+      "oracle": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12512.957199999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.478442234262577,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 12377.2169,
+        "test_speedup": 1.4982391558477093,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "analytics",
+    "title": "Группировки и сортировка",
+    "budget": {
+      "name": "K2",
+      "k": 2,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 27,
+      "language": 1,
+      "kind": 1,
+      "status": 1,
+      "field": 2,
+      "source": 25,
+      "citations": 26,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "year"
+      ],
+      [
+        "citations",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 37,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6817.912899999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.7133940652131243,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 6792.4304,
+        "test_speedup": 2.730102468182817,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6817.912899999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.7133940652131243,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 6792.4304,
+        "test_speedup": 2.730102468182817,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6817.912899999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.7133940652131243,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 6792.4304,
+        "test_speedup": 2.730102468182817,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6817.912899999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.7133940652131243,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 6792.4304,
+        "test_speedup": 2.730102468182817,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "analytics",
+    "title": "Группировки и сортировка",
+    "budget": {
+      "name": "K3",
+      "k": 3,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 27,
+      "language": 1,
+      "kind": 1,
+      "status": 1,
+      "field": 2,
+      "source": 25,
+      "citations": 26,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "year"
+      ],
+      [
+        "citations",
+        "year"
+      ],
+      [
+        "citations",
+        "source",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "source",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 1522.9309,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 12.147422053095118,
+        "storage_ratio": 1.0049079754601227,
+        "write_ratio": 1.3290080356664347,
+        "test_weighted_ms": 1568.9437,
+        "test_speedup": 11.819436860608828,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "source",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 1522.9309,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 12.147422053095118,
+        "storage_ratio": 1.0049079754601227,
+        "write_ratio": 1.3290080356664347,
+        "test_weighted_ms": 1568.9437,
+        "test_speedup": 11.819436860608828,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6410.4056,
+        "train_gap_to_oracle_pct": 320.92557186934744,
+        "train_speedup": 2.885883601499412,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 6397.489500000001,
+        "test_speedup": 2.8986418813192265,
+        "test_gap_to_training_oracle_pct": 307.7577480951038
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "source",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 1522.9309,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 12.147422053095118,
+        "storage_ratio": 1.0049079754601227,
+        "write_ratio": 1.3290080356664347,
+        "test_weighted_ms": 1568.9437,
+        "test_speedup": 11.819436860608828,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "analytics",
+    "title": "Группировки и сортировка",
+    "budget": {
+      "name": "storage_tight",
+      "k": 3,
+      "storage": 1.002,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 27,
+      "language": 1,
+      "kind": 1,
+      "status": 1,
+      "field": 2,
+      "source": 25,
+      "citations": 26,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "year"
+      ],
+      [
+        "citations",
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6817.912899999999,
+        "train_gap_to_oracle_pct": 3.935542615328802,
+        "train_speedup": 2.7133940652131243,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 6792.4304,
+        "test_speedup": 2.730102468182817,
+        "test_gap_to_training_oracle_pct": 4.063309809575366
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "language",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6559.7510999999995,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.820180844971389,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.2904576042392413,
+        "test_weighted_ms": 6527.20965,
+        "test_speedup": 2.8410349895839486,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 6410.4056,
+        "train_gap_to_oracle_pct": -2.276694614220953,
+        "train_speedup": 2.885883601499412,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 6397.489500000001,
+        "test_speedup": 2.8986418813192265,
+        "test_gap_to_training_oracle_pct": -1.9873752637928344
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "language",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6559.7510999999995,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 2.820180844971389,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.2904576042392413,
+        "test_weighted_ms": 6527.20965,
+        "test_speedup": 2.8410349895839486,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "analytics",
+    "title": "Группировки и сортировка",
+    "budget": {
+      "name": "write_tight",
+      "k": 3,
+      "storage": 1.5,
+      "write": 1.1
+    },
+    "frequency_weights": {
+      "year": 27,
+      "language": 1,
+      "kind": 1,
+      "status": 1,
+      "field": 2,
+      "source": 25,
+      "citations": 26,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "year"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12512.957199999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.478442234262577,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 12377.2169,
+        "test_speedup": 1.4982391558477093,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12512.957199999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.478442234262577,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 12377.2169,
+        "test_speedup": 1.4982391558477093,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 6410.4056,
+        "train_gap_to_oracle_pct": -48.76985913449779,
+        "train_speedup": 2.885883601499412,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 6397.489500000001,
+        "test_speedup": 2.8986418813192265,
+        "test_gap_to_training_oracle_pct": -48.31237465023336
+      },
+      "oracle": {
+        "fields": [
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 12512.957199999999,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 1.478442234262577,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0792944256123052,
+        "test_weighted_ms": 12377.2169,
+        "test_speedup": 1.4982391558477093,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "limited",
+    "title": "Частый LIMIT и редкие полные проходы",
+    "budget": {
+      "name": "K1",
+      "k": 1,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 3,
+      "language": 1,
+      "kind": 10,
+      "status": 1,
+      "field": 101,
+      "source": 5,
+      "citations": 6,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "field"
+      ]
+    ],
+    "greedy_evaluations": 8,
+    "exhaustive_evaluations": 9,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 28542.4526,
+        "train_gap_to_oracle_pct": 256.2180200427929,
+        "train_speedup": 1.0664409336708507,
+        "storage_ratio": 1.0,
+        "write_ratio": 1.0850728870786215,
+        "test_weighted_ms": 27643.613800000003,
+        "test_speedup": 1.066137318847943,
+        "test_gap_to_training_oracle_pct": 277.8035663793699
+      },
+      "oracle": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "limited",
+    "title": "Частый LIMIT и редкие полные проходы",
+    "budget": {
+      "name": "K2",
+      "k": 2,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 3,
+      "language": 1,
+      "kind": 10,
+      "status": 1,
+      "field": 101,
+      "source": 5,
+      "citations": 6,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "field"
+      ],
+      [
+        "field",
+        "kind"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 37,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "field",
+          "kind"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 5818.8053,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 5.231115019435347,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.198102289779731,
+        "test_weighted_ms": 5097.9191,
+        "test_speedup": 5.7811604542724115,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "field",
+          "kind"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 5818.8053,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 5.231115019435347,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.198102289779731,
+        "test_weighted_ms": 5097.9191,
+        "test_speedup": 5.7811604542724115,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 27767.4812,
+        "train_gap_to_oracle_pct": 377.2024456635454,
+        "train_speedup": 1.096204570402302,
+        "storage_ratio": 1.0012269938650307,
+        "write_ratio": 1.1949674922289513,
+        "test_weighted_ms": 26976.6459,
+        "test_speedup": 1.092496391480603,
+        "test_gap_to_training_oracle_pct": 429.1697528114952
+      },
+      "oracle": {
+        "fields": [
+          "field",
+          "kind"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 5818.8053,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 5.231115019435347,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.198102289779731,
+        "test_weighted_ms": 5097.9191,
+        "test_speedup": 5.7811604542724115,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "limited",
+    "title": "Частый LIMIT и редкие полные проходы",
+    "budget": {
+      "name": "K3",
+      "k": 3,
+      "storage": 1.5,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 3,
+      "language": 1,
+      "kind": 10,
+      "status": 1,
+      "field": 101,
+      "source": 5,
+      "citations": 6,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "field"
+      ],
+      [
+        "field",
+        "kind"
+      ],
+      [
+        "citations",
+        "field",
+        "kind"
+      ]
+    ],
+    "greedy_evaluations": 21,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "citations",
+          "field",
+          "kind"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 4517.590200000001,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 6.737848820373303,
+        "storage_ratio": 1.003680981595092,
+        "write_ratio": 1.3270254970791577,
+        "test_weighted_ms": 3657.72445,
+        "test_speedup": 8.05743808831745,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "citations",
+          "field",
+          "kind"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 4517.590200000001,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 6.737848820373303,
+        "storage_ratio": 1.003680981595092,
+        "write_ratio": 1.3270254970791577,
+        "test_weighted_ms": 3657.72445,
+        "test_speedup": 8.05743808831745,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 6087.5038,
+        "train_gap_to_oracle_pct": 34.75112904220483,
+        "train_speedup": 5.0002169690637395,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 5409.62475,
+        "test_speedup": 5.4480467060122795,
+        "test_gap_to_training_oracle_pct": 47.89590697571546
+      },
+      "oracle": {
+        "fields": [
+          "citations",
+          "field",
+          "kind"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 4517.590200000001,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 6.737848820373303,
+        "storage_ratio": 1.003680981595092,
+        "write_ratio": 1.3270254970791577,
+        "test_weighted_ms": 3657.72445,
+        "test_speedup": 8.05743808831745,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "limited",
+    "title": "Частый LIMIT и редкие полные проходы",
+    "budget": {
+      "name": "storage_tight",
+      "k": 3,
+      "storage": 1.002,
+      "write": 2.0
+    },
+    "frequency_weights": {
+      "year": 3,
+      "language": 1,
+      "kind": 10,
+      "status": 1,
+      "field": 101,
+      "source": 5,
+      "citations": 6,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "field"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 6087.5038,
+        "train_gap_to_oracle_pct": -24.026201215834618,
+        "train_speedup": 5.0002169690637395,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 5409.62475,
+        "test_speedup": 5.4480467060122795,
+        "test_gap_to_training_oracle_pct": -26.06699188786572
+      },
+      "oracle": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  },
+  {
+    "profile": "limited",
+    "title": "Частый LIMIT и редкие полные проходы",
+    "budget": {
+      "name": "write_tight",
+      "k": 3,
+      "storage": 1.5,
+      "write": 1.1
+    },
+    "frequency_weights": {
+      "year": 3,
+      "language": 1,
+      "kind": 10,
+      "status": 1,
+      "field": 101,
+      "source": 5,
+      "citations": 6,
+      "oa": 1
+    },
+    "greedy_path": [
+      [
+        "field"
+      ]
+    ],
+    "greedy_evaluations": 15,
+    "exhaustive_evaluations": 93,
+    "methods": {
+      "greedy": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "frequency": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      },
+      "manual": {
+        "fields": [
+          "citations",
+          "field",
+          "year"
+        ],
+        "feasible": false,
+        "train_weighted_ms": 6087.5038,
+        "train_gap_to_oracle_pct": -24.026201215834618,
+        "train_speedup": 5.0002169690637395,
+        "storage_ratio": 1.0030674846625767,
+        "write_ratio": 1.3098148849080873,
+        "test_weighted_ms": 5409.62475,
+        "test_speedup": 5.4480467060122795,
+        "test_gap_to_training_oracle_pct": -26.06699188786572
+      },
+      "oracle": {
+        "fields": [
+          "field"
+        ],
+        "feasible": true,
+        "train_weighted_ms": 8012.6358,
+        "train_gap_to_oracle_pct": 0.0,
+        "train_speedup": 3.7988547788481783,
+        "storage_ratio": 1.001840490797546,
+        "write_ratio": 1.097429943324937,
+        "test_weighted_ms": 7316.9277,
+        "test_speedup": 4.027904813108923,
+        "test_gap_to_training_oracle_pct": 0.0
+      }
+    }
+  }
+]

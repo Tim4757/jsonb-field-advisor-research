@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "sha256": "78c061b50da693e239d0c607d2e556de22c23feeac27d5031d4622f1af12e2c1",
+  "dataset_count": 49987,
+  "median_checks": 1320,
+  "tests": 20,
+  "index_samples": 550,
+  "extended_samples": 5489,
+  "completed_at": "2026-12-13T11:00:00.215904+00:00",
+  "scope": "Checks arithmetic and saved artifacts; not a new performance run or a claim of statistical significance."
+}

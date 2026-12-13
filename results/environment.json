@@ -1,0 +1,48 @@
+{
+  "settings": {
+    "server_version": "17.2",
+    "shared_buffers": "128MB",
+    "work_mem": "32MB",
+    "jit": "off",
+    "max_parallel_workers_per_gather": "0",
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "timezone": "Europe/Moscow"
+  },
+  "platform": "Windows-11-10.0.22000-SP0",
+  "processor": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+  "cpu_count": 8,
+  "python": "3.12.14",
+  "started_at": "2026-10-07T09:37:06.003424+00:00",
+  "dataset": {
+    "source": "OpenAlex works API",
+    "source_url": "https://api.openalex.org/works",
+    "license": "CC0",
+    "filter": "publication_year:2020-2025",
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "sample_per_seed": 10000,
+    "collected_at_utc": "2026-10-07T09:32:47.433500+00:00",
+    "count": 49987,
+    "uncompressed_bytes": 695075462,
+    "compressed_bytes": 116162694,
+    "sha256": "78c061b50da693e239d0c607d2e556de22c23feeac27d5031d4622f1af12e2c1",
+    "format": "gzip JSON Lines",
+    "full_documents": true,
+    "deduplicated_by": "OpenAlex id",
+    "ordering": "seed, then API sample page",
+    "sql_workload": "Designed by researcher; not a production SQL log"
+  },
+  "repeats": 30,
+  "warmup": 3,
+  "selection_rows": 2000,
+  "used_documents": 10000,
+  "loaded_documents": 10000,
+  "measured_time": "client execution and fetch, not EXPLAIN instrumentation",
+  "cache": "warm, not guaranteed OS cold cache"
+}

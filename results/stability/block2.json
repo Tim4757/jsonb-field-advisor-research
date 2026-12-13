@@ -1,0 +1,235 @@
+{
+  "version": "17.2",
+  "rounds": [
+    {
+      "MG": {
+        "insert": 63.4013,
+        "update_citations": 180.8017,
+        "update_other": 162.1786,
+        "replace": 62.3573
+      },
+      "MGT": {
+        "insert": 179.698,
+        "update_citations": 239.7503,
+        "update_other": 162.3846,
+        "replace": 153.1102
+      },
+      "J0": {
+        "insert": 17.8771,
+        "update_citations": 136.319,
+        "update_other": 131.1842,
+        "replace": 16.5716
+      }
+    },
+    {
+      "MG": {
+        "insert": 71.5655,
+        "update_citations": 147.2677,
+        "update_other": 172.5915,
+        "replace": 81.6059
+      },
+      "MGT": {
+        "insert": 137.0546,
+        "update_citations": 145.4925,
+        "update_other": 148.5254,
+        "replace": 147.1433
+      },
+      "J0": {
+        "insert": 15.3827,
+        "update_citations": 175.9191,
+        "update_other": 169.404,
+        "replace": 18.1595
+      }
+    },
+    {
+      "MG": {
+        "insert": 67.1136,
+        "update_citations": 208.854,
+        "update_other": 153.0023,
+        "replace": 66.8354
+      },
+      "MGT": {
+        "insert": 169.442,
+        "update_citations": 171.9978,
+        "update_other": 185.7512,
+        "replace": 169.755
+      },
+      "J0": {
+        "insert": 12.8241,
+        "update_citations": 138.2061,
+        "update_other": 135.845,
+        "replace": 18.6709
+      }
+    },
+    {
+      "MGT": {
+        "insert": 186.9859,
+        "update_citations": 156.9475,
+        "update_other": 165.4367,
+        "replace": 190.4547
+      },
+      "J0": {
+        "insert": 12.4922,
+        "update_citations": 145.8986,
+        "update_other": 205.3227,
+        "replace": 17.9189
+      },
+      "MG": {
+        "insert": 61.0367,
+        "update_citations": 238.8943,
+        "update_other": 204.5266,
+        "replace": 107.5328
+      }
+    },
+    {
+      "MGT": {
+        "insert": 201.9804,
+        "update_citations": 194.4281,
+        "update_other": 223.0562,
+        "replace": 161.6302
+      },
+      "MG": {
+        "insert": 72.4225,
+        "update_citations": 159.7247,
+        "update_other": 172.1746,
+        "replace": 89.4515
+      },
+      "J0": {
+        "insert": 15.2554,
+        "update_citations": 131.575,
+        "update_other": 160.1169,
+        "replace": 20.1811
+      }
+    },
+    {
+      "MG": {
+        "insert": 54.9153,
+        "update_citations": 144.3084,
+        "update_other": 130.7388,
+        "replace": 63.2315
+      },
+      "MGT": {
+        "insert": 144.8029,
+        "update_citations": 132.5204,
+        "update_other": 148.4321,
+        "replace": 175.2965
+      },
+      "J0": {
+        "insert": 15.6766,
+        "update_citations": 146.3785,
+        "update_other": 179.1936,
+        "replace": 19.05
+      }
+    },
+    {
+      "J0": {
+        "insert": 16.2923,
+        "update_citations": 144.59,
+        "update_other": 117.9273,
+        "replace": 22.8901
+      },
+      "MG": {
+        "insert": 66.3156,
+        "update_citations": 127.6573,
+        "update_other": 151.4928,
+        "replace": 67.0902
+      },
+      "MGT": {
+        "insert": 144.3975,
+        "update_citations": 175.526,
+        "update_other": 142.4287,
+        "replace": 170.2103
+      }
+    },
+    {
+      "MG": {
+        "insert": 55.7648,
+        "update_citations": 168.023,
+        "update_other": 141.256,
+        "replace": 89.9993
+      },
+      "MGT": {
+        "insert": 154.056,
+        "update_citations": 155.4855,
+        "update_other": 139.8607,
+        "replace": 132.5852
+      },
+      "J0": {
+        "insert": 13.9705,
+        "update_citations": 132.4828,
+        "update_other": 145.1558,
+        "replace": 19.7324
+      }
+    },
+    {
+      "MGT": {
+        "insert": 165.6071,
+        "update_citations": 140.3283,
+        "update_other": 138.3591,
+        "replace": 140.1979
+      },
+      "J0": {
+        "insert": 12.2229,
+        "update_citations": 128.7069,
+        "update_other": 119.8646,
+        "replace": 13.7363
+      },
+      "MG": {
+        "insert": 59.2329,
+        "update_citations": 141.5999,
+        "update_other": 138.7837,
+        "replace": 58.8255
+      }
+    },
+    {
+      "MGT": {
+        "insert": 134.7495,
+        "update_citations": 146.7797,
+        "update_other": 158.6542,
+        "replace": 148.9833
+      },
+      "MG": {
+        "insert": 56.0583,
+        "update_citations": 128.2274,
+        "update_other": 117.8899,
+        "replace": 56.3172
+      },
+      "J0": {
+        "insert": 12.3561,
+        "update_citations": 134.8214,
+        "update_other": 142.5121,
+        "replace": 15.3991
+      }
+    },
+    {
+      "MG": {
+        "insert": 49.3033,
+        "update_citations": 153.8262,
+        "update_other": 169.2449,
+        "replace": 66.5751
+      },
+      "MGT": {
+        "insert": 141.0175,
+        "update_citations": 149.8772,
+        "update_other": 150.4313,
+        "replace": 139.1095
+      },
+      "J0": {
+        "insert": 12.7518,
+        "update_citations": 116.7641,
+        "update_other": 117.7224,
+        "replace": 15.0028
+      }
+    }
+  ],
+  "ms": {
+    "MG": 434.7006,
+    "MGT": 613.083,
+    "J0": 310.9611
+  },
+  "ratios": {
+    "MG": 1.3979259785227156,
+    "MGT": 1.971574579585678,
+    "J0": 1.0
+  }
+}
