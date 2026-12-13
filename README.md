@@ -21,13 +21,12 @@
 
 ## Проверка без базы
 
-В корне проекта выполните `python -m json_advisor.check_stability` на Python 3.12. Проверка пересчитывает 396 времён операций в суммы медиан и сверяет итоговую таблицу с LaTeX. В ZIP уже есть снимок. Для клона Git скачайте из [релиза](https://github.com/Tim4757/jsonb-field-advisor/releases/tag/openalex-20261007) файл openalex_works.jsonl.gz в data без распаковки. Метаданные OpenAlex распространяются по CC0. Точные параметры и SHA-256 находятся в [манифесте](data/manifest.json).
+В корне проекта выполните `python -m json_advisor.check_stability` на Python 3.12. Проверка пересчитывает 396 времён операций в суммы медиан и сверяет итоговую таблицу с LaTeX. Для полной проверки скачайте [снимок из открытого релиза](https://github.com/Tim4757/jsonb-field-advisor-research/releases/tag/openalex-20261007) в data без распаковки. В архиве исходников GitHub этого файла нет. Метаданные OpenAlex распространяются по CC0. Точные параметры и SHA-256 находятся в [манифесте](data/manifest.json).
 
 ~~~powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python -m json_advisor.verify_submission
 ~~~
 
 Перед проверкой скачайте файл openalex_works.jsonl.gz из указанного релиза и положите в data, не распаковывая. Через GitHub CLI это можно сделать из корня проекта.
@@ -36,7 +35,7 @@ python -m json_advisor.verify_submission
 gh release download openalex-20261007 --repo Tim4757/jsonb-field-advisor-research --pattern openalex_works.jsonl.gz --dir data
 ~~~
 
-Последняя команда проверяет снимок, октябрьские измерения и сохранённый результат тестов. Для запуска самих тестов требуется отдельная база.
+Теперь выполните `python -m json_advisor.verify_submission`. Команда проверяет снимок, октябрьские измерения и сохранённый результат тестов. Для запуска самих тестов требуется отдельная база.
 
 ## Новый эксперимент
 
