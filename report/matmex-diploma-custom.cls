@@ -140,18 +140,6 @@
                             {Отчёт по преддипломной практике}
                         }
                     }\\
-                    \ifthenelse{\equal{\my@title@kind@ru}{solution}}
-                    {в форме \enquote{Решение}}
-                    {\ifthenelse{\equal{\my@title@kind@ru}{experiment}}
-                        {в форме \enquote{Эксперимент}}
-                        {\ifthenelse{\equal{\my@title@kind@ru}{production}}
-                            {в форме \enquote{Производственное задание}}
-                            {\ifthenelse{\equal{\my@title@kind@ru}{comparison}}
-                                {в форме \enquote{Сравнение}}
-                                {в форме \enquote{Теоретическое исследование}}
-                            }
-                        }
-                    }
                 }\\
             {\normalsize \raggedleft
             \vskip 5em

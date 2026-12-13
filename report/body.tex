@@ -6,9 +6,7 @@
 
 На всех 49\,987 документах три столбца без дополнительных индексов ускорили смешанную нагрузку в 2,92 раза в серии сравнения индексов. Переход к аналитическим запросам изменил рекомендуемый набор. Вместо научной области в него вошёл источник публикации. При повторной проверке записи схема с тремя столбцами уложилась в двукратный предел во всех трёх сериях, а при добавлении десяти индексов — в двух.
 
-\medskip\noindent\textbf{Ключевые слова} \quad PostgreSQL, JSONB, вычисляемые столбцы, физическое проектирование, анализ нагрузки.
 
-\medskip\noindent\href{https://github.com/Tim4757/jsonb-field-advisor}{\underline{Код и результаты экспериментов на GitHub}} (доступ по приглашению).
 {\small\begin{spacing}{0.91}\tableofcontents\end{spacing}}
 \section*{Список сокращений и обозначений}
 \noindent\textbf{Данные и запросы}\par
@@ -597,29 +595,4 @@ MGT & 119,60 & 122,75 & 121,77 & 127,36\\\bottomrule\end{tabular}}\ifdim\wd0>\li
 
 [12] PostgreSQL Global Development Group. Index-Only Scans and Covering Indexes. PostgreSQL 17 Documentation. \url{https://www.postgresql.org/docs/17/indexes-index-only-scans.html} (дата обращения: 07.10.2026).\par\medskip
 
-\end{spacing}\section*{Приложение А. Воспроизведение эксперимента}
-
-Материалы включают два набора измерений. Каталоги extended и index\_control содержат октябрьские данные. В stability сохранены декабрьские серии записи. Для проверки чисел достаточно файлов результатов. Для повторного запуска нужен снимок OpenAlex из открытого репозитория исследования.
-
-\par\medskip\noindent\begin{minipage}{\linewidth}\small\setstretch{1.12}\centering\textbf{Основные файлы октябрьской серии}\par\smallskip\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.22}\sbox0{\begin{tabular}{@{}ll@{}}\toprule
-Материал & Назначение\\\midrule
-data/manifest.json & Происхождение и SHA-256 снимка\\
-results/extended/protocol.json & SQL, веса, ограничения и повторы\\
-results/extended/catalog.json & 93 измеренных набора\\
-results/extended/scenarios.json & Выбор методов и проверочные оценки\\
-results/extended/scaling.json & Перенос тройки на полный объём\\
-results/index\_control/protocol.json & Зафиксированные определения индексов\\
-results/index\_control/results.json & Новые медианы, размеры, запись и планы\\
-results/submission\_verification.json & Сверка снимка и агрегатов\\
-results/submission\_tests.xml & Результаты тестов\\\bottomrule\end{tabular}}\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi\end{minipage}\par\medskip
-
-После установки зависимостей и настройки отдельного кластера по инструкции README выполняются следующие команды.
-{\small\begin{verbatim}
-python -m json_advisor.verify_submission
-python -m json_advisor.bootstrap
-python -m pytest -q
-python -m json_advisor.stability
-python -m json_advisor.check_stability
-\end{verbatim}
-}
-При повторном запуске программа пропускает готовые серии. Чтобы провести новый опыт, следует сохранить каталог \texttt{results/stability} под другим именем до запуска модуля \texttt{stability}. Для каждого раунда сохраняются порядок схем и четыре времени в миллисекундах. Суммы медиан и отношения вычисляются отдельно для каждой серии.
+\end{spacing}
