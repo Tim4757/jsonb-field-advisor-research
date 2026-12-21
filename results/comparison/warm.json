@@ -1,0 +1,1010 @@
+[
+  {
+    "profile": "balanced",
+    "k": 1,
+    "method": "sinew",
+    "microseconds": [
+      19.066,
+      28.87,
+      27.918,
+      27.52,
+      27.304,
+      25.804,
+      17.476
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 1,
+    "method": "density",
+    "microseconds": [
+      14.66,
+      14.666,
+      15.86,
+      15.778,
+      17.676,
+      16.266,
+      14.696
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 1,
+    "method": "frequency",
+    "microseconds": [
+      39.132,
+      37.146,
+      37.296,
+      37.746,
+      37.41,
+      37.472,
+      39.622
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 1,
+    "method": "greedy",
+    "microseconds": [
+      122.712,
+      121.804,
+      128.98,
+      122.024,
+      121.916,
+      161.466,
+      121.684
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 1,
+    "method": "oracle",
+    "microseconds": [
+      170.122,
+      144.728,
+      130.096,
+      131.418,
+      129.694,
+      133.378,
+      134.52
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 1,
+    "method": "manual",
+    "microseconds": [
+      9.672,
+      9.432,
+      9.288,
+      9.384,
+      9.378,
+      9.402,
+      9.394
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 2,
+    "method": "sinew",
+    "microseconds": [
+      18.122,
+      17.802,
+      18.164,
+      17.804,
+      18.352,
+      17.584,
+      17.394
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 2,
+    "method": "density",
+    "microseconds": [
+      21.092,
+      23.042,
+      20.924,
+      20.972,
+      20.996,
+      21.0,
+      21.01
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 2,
+    "method": "frequency",
+    "microseconds": [
+      44.988,
+      44.678,
+      57.466,
+      70.09,
+      44.882,
+      44.652,
+      44.61
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 2,
+    "method": "greedy",
+    "microseconds": [
+      249.056,
+      254.172,
+      238.554,
+      243.898,
+      261.15,
+      245.818,
+      267.672
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 2,
+    "method": "oracle",
+    "microseconds": [
+      559.588,
+      513.7,
+      494.13,
+      531.896,
+      488.074,
+      515.098,
+      492.924
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 2,
+    "method": "manual",
+    "microseconds": [
+      16.82,
+      16.606,
+      16.636,
+      17.302,
+      17.236,
+      16.506,
+      16.548
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 3,
+    "method": "sinew",
+    "microseconds": [
+      18.104,
+      17.724,
+      17.592,
+      17.668,
+      17.752,
+      17.604,
+      17.75
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 3,
+    "method": "density",
+    "microseconds": [
+      28.224,
+      28.064,
+      28.038,
+      28.042,
+      27.972,
+      28.884,
+      34.934
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 3,
+    "method": "frequency",
+    "microseconds": [
+      52.616,
+      51.344,
+      51.39,
+      51.204,
+      51.566,
+      55.198,
+      51.336
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 3,
+    "method": "greedy",
+    "microseconds": [
+      347.344,
+      338.032,
+      355.356,
+      337.024,
+      351.592,
+      378.046,
+      372.824
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 3,
+    "method": "oracle",
+    "microseconds": [
+      1287.942,
+      1236.812,
+      1229.062,
+      1385.56,
+      1402.78,
+      1251.958,
+      1359.816
+    ]
+  },
+  {
+    "profile": "balanced",
+    "k": 3,
+    "method": "manual",
+    "microseconds": [
+      37.408,
+      25.462,
+      22.736,
+      22.67,
+      22.622,
+      22.634,
+      22.604
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 1,
+    "method": "sinew",
+    "microseconds": [
+      17.96,
+      17.554,
+      17.518,
+      17.516,
+      17.534,
+      17.552,
+      25.21
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 1,
+    "method": "density",
+    "microseconds": [
+      19.66,
+      21.786,
+      22.97,
+      22.432,
+      14.836,
+      13.95,
+      13.976
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 1,
+    "method": "frequency",
+    "microseconds": [
+      38.09,
+      37.404,
+      37.506,
+      37.71,
+      55.25,
+      60.652,
+      37.426
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 1,
+    "method": "greedy",
+    "microseconds": [
+      122.532,
+      131.816,
+      121.872,
+      122.602,
+      133.186,
+      121.186,
+      121.63
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 1,
+    "method": "oracle",
+    "microseconds": [
+      131.704,
+      129.734,
+      143.628,
+      262.388,
+      149.048,
+      147.296,
+      154.37
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 1,
+    "method": "manual",
+    "microseconds": [
+      10.976,
+      10.9,
+      10.698,
+      10.67,
+      10.674,
+      10.648,
+      10.646
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 2,
+    "method": "sinew",
+    "microseconds": [
+      20.17,
+      19.752,
+      19.82,
+      19.814,
+      19.78,
+      19.78,
+      19.962
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 2,
+    "method": "density",
+    "microseconds": [
+      25.424,
+      23.88,
+      23.792,
+      23.834,
+      23.718,
+      23.764,
+      23.77
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 2,
+    "method": "frequency",
+    "microseconds": [
+      51.706,
+      51.066,
+      57.498,
+      54.976,
+      54.718,
+      45.562,
+      44.554
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 2,
+    "method": "greedy",
+    "microseconds": [
+      239.116,
+      239.088,
+      244.522,
+      240.414,
+      250.104,
+      238.26,
+      275.266
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 2,
+    "method": "oracle",
+    "microseconds": [
+      562.474,
+      512.424,
+      561.822,
+      807.852,
+      777.462,
+      517.86,
+      509.526
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 2,
+    "method": "manual",
+    "microseconds": [
+      16.412,
+      16.148,
+      16.07,
+      16.102,
+      16.076,
+      16.106,
+      16.22
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 3,
+    "method": "sinew",
+    "microseconds": [
+      17.9,
+      17.574,
+      19.664,
+      21.0,
+      19.328,
+      22.012,
+      18.326
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 3,
+    "method": "density",
+    "microseconds": [
+      27.916,
+      27.38,
+      27.474,
+      27.438,
+      27.406,
+      27.396,
+      27.426
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 3,
+    "method": "frequency",
+    "microseconds": [
+      53.122,
+      66.208,
+      52.89,
+      51.864,
+      51.95,
+      51.964,
+      51.864
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 3,
+    "method": "greedy",
+    "microseconds": [
+      361.174,
+      392.344,
+      362.066,
+      392.892,
+      387.37,
+      388.4,
+      468.206
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 3,
+    "method": "oracle",
+    "microseconds": [
+      1376.062,
+      1358.838,
+      1370.086,
+      1281.008,
+      1448.68,
+      1395.586,
+      1319.41
+    ]
+  },
+  {
+    "profile": "filters",
+    "k": 3,
+    "method": "manual",
+    "microseconds": [
+      26.474,
+      30.814,
+      35.964,
+      35.556,
+      31.476,
+      26.208,
+      26.278
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 1,
+    "method": "sinew",
+    "microseconds": [
+      20.404,
+      19.898,
+      19.83,
+      19.89,
+      19.824,
+      19.76,
+      19.81
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 1,
+    "method": "density",
+    "microseconds": [
+      16.352,
+      20.994,
+      17.002,
+      17.02,
+      16.066,
+      19.132,
+      16.282
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 1,
+    "method": "frequency",
+    "microseconds": [
+      43.276,
+      42.722,
+      42.618,
+      42.65,
+      42.688,
+      56.446,
+      52.816
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 1,
+    "method": "greedy",
+    "microseconds": [
+      133.304,
+      156.186,
+      174.578,
+      161.914,
+      127.396,
+      122.182,
+      136.258
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 1,
+    "method": "oracle",
+    "microseconds": [
+      130.746,
+      138.084,
+      137.278,
+      131.12,
+      166.2,
+      132.168,
+      177.372
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 1,
+    "method": "manual",
+    "microseconds": [
+      9.906,
+      9.68,
+      9.678,
+      9.658,
+      9.652,
+      9.682,
+      9.546
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 2,
+    "method": "sinew",
+    "microseconds": [
+      18.238,
+      17.902,
+      17.918,
+      18.018,
+      17.902,
+      22.382,
+      19.846
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 2,
+    "method": "density",
+    "microseconds": [
+      28.188,
+      34.354,
+      22.886,
+      20.776,
+      21.464,
+      20.604,
+      20.802
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 2,
+    "method": "frequency",
+    "microseconds": [
+      44.854,
+      44.454,
+      44.618,
+      50.294,
+      53.048,
+      48.672,
+      44.334
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 2,
+    "method": "greedy",
+    "microseconds": [
+      273.538,
+      238.86,
+      244.732,
+      240.632,
+      239.91,
+      248.3,
+      247.196
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 2,
+    "method": "oracle",
+    "microseconds": [
+      567.384,
+      538.426,
+      496.6,
+      485.446,
+      490.112,
+      495.818,
+      499.326
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 2,
+    "method": "manual",
+    "microseconds": [
+      16.462,
+      16.294,
+      16.256,
+      16.248,
+      16.27,
+      16.258,
+      16.562
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 3,
+    "method": "sinew",
+    "microseconds": [
+      20.568,
+      17.82,
+      18.072,
+      18.05,
+      25.866,
+      27.662,
+      26.978
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 3,
+    "method": "density",
+    "microseconds": [
+      43.36,
+      28.548,
+      27.96,
+      27.792,
+      27.824,
+      28.834,
+      28.028
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 3,
+    "method": "frequency",
+    "microseconds": [
+      73.496,
+      83.876,
+      91.25,
+      117.294,
+      87.378,
+      68.304,
+      51.084
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 3,
+    "method": "greedy",
+    "microseconds": [
+      526.392,
+      478.11,
+      457.94,
+      486.678,
+      498.304,
+      353.65,
+      351.474
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 3,
+    "method": "oracle",
+    "microseconds": [
+      1245.986,
+      1351.804,
+      1350.278,
+      1610.218,
+      1364.43,
+      1310.042,
+      1353.746
+    ]
+  },
+  {
+    "profile": "analytics",
+    "k": 3,
+    "method": "manual",
+    "microseconds": [
+      23.178,
+      22.816,
+      30.15,
+      35.43,
+      35.882,
+      24.258,
+      22.602
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 1,
+    "method": "sinew",
+    "microseconds": [
+      17.85,
+      17.484,
+      17.554,
+      17.566,
+      17.464,
+      17.506,
+      17.544
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 1,
+    "method": "density",
+    "microseconds": [
+      13.894,
+      13.916,
+      13.882,
+      13.854,
+      13.766,
+      13.87,
+      20.136
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 1,
+    "method": "frequency",
+    "microseconds": [
+      37.64,
+      37.08,
+      37.13,
+      37.228,
+      37.026,
+      37.048,
+      37.176
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 1,
+    "method": "greedy",
+    "microseconds": [
+      132.416,
+      122.65,
+      122.7,
+      125.538,
+      122.632,
+      125.098,
+      128.398
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 1,
+    "method": "oracle",
+    "microseconds": [
+      155.556,
+      182.098,
+      130.254,
+      157.694,
+      130.688,
+      160.252,
+      141.436
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 1,
+    "method": "manual",
+    "microseconds": [
+      9.506,
+      9.318,
+      9.256,
+      9.304,
+      9.266,
+      9.314,
+      9.262
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 2,
+    "method": "sinew",
+    "microseconds": [
+      17.912,
+      18.52,
+      27.384,
+      28.11,
+      29.9,
+      20.392,
+      17.474
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 2,
+    "method": "density",
+    "microseconds": [
+      21.108,
+      20.832,
+      20.858,
+      20.9,
+      20.948,
+      20.916,
+      21.03
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 2,
+    "method": "frequency",
+    "microseconds": [
+      44.974,
+      55.524,
+      80.818,
+      80.016,
+      75.348,
+      58.672,
+      68.03
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 2,
+    "method": "greedy",
+    "microseconds": [
+      386.972,
+      309.516,
+      259.472,
+      275.794,
+      253.014,
+      284.668,
+      257.054
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 2,
+    "method": "oracle",
+    "microseconds": [
+      581.156,
+      510.038,
+      593.008,
+      606.288,
+      777.844,
+      507.33,
+      540.848
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 2,
+    "method": "manual",
+    "microseconds": [
+      16.792,
+      16.712,
+      16.516,
+      16.386,
+      16.326,
+      19.998,
+      19.096
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 3,
+    "method": "sinew",
+    "microseconds": [
+      20.4,
+      29.518,
+      24.194,
+      17.688,
+      17.572,
+      17.518,
+      17.456
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 3,
+    "method": "density",
+    "microseconds": [
+      28.358,
+      30.09,
+      28.358,
+      28.45,
+      28.386,
+      31.202,
+      43.948
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 3,
+    "method": "frequency",
+    "microseconds": [
+      72.864,
+      51.964,
+      51.176,
+      50.976,
+      57.138,
+      61.67,
+      79.648
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 3,
+    "method": "greedy",
+    "microseconds": [
+      347.212,
+      355.158,
+      397.232,
+      442.93,
+      409.762,
+      391.172,
+      386.484
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 3,
+    "method": "oracle",
+    "microseconds": [
+      1355.672,
+      1366.03,
+      1294.828,
+      1303.072,
+      1245.222,
+      1250.6,
+      1363.462
+    ]
+  },
+  {
+    "profile": "limited",
+    "k": 3,
+    "method": "manual",
+    "microseconds": [
+      28.154,
+      35.092,
+      25.218,
+      23.304,
+      22.29,
+      22.336,
+      22.374
+    ]
+  }
+]

@@ -1,0 +1,561 @@
+{
+  "citations,field,kind": {
+    "seconds": 2.3442927000578493,
+    "migration_ms": 1137.8610000247136,
+    "size": {
+      "table_bytes": 13336576,
+      "index_bytes": 65536,
+      "total_bytes": 13402112
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 52.5294,
+        "samples_ms": [
+          52.5294,
+          77.0581,
+          49.1571
+        ]
+      },
+      "update_citations": {
+        "median_ms": 118.6674,
+        "samples_ms": [
+          121.043,
+          118.6674,
+          115.7068
+        ]
+      },
+      "update_other": {
+        "median_ms": 121.3839,
+        "samples_ms": [
+          118.1258,
+          133.9258,
+          121.3839
+        ]
+      },
+      "replace": {
+        "median_ms": 52.1619,
+        "samples_ms": [
+          52.1619,
+          55.2188,
+          50.9513
+        ]
+      }
+    }
+  },
+  "citations": {
+    "seconds": 1.7063045999966562,
+    "migration_ms": 556.6793000325561,
+    "size": {
+      "table_bytes": 13287424,
+      "index_bytes": 65536,
+      "total_bytes": 13352960
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 25.5916,
+        "samples_ms": [
+          26.0091,
+          25.5084,
+          25.5916
+        ]
+      },
+      "update_citations": {
+        "median_ms": 128.1831,
+        "samples_ms": [
+          127.587,
+          128.1831,
+          146.3038
+        ]
+      },
+      "update_other": {
+        "median_ms": 142.7483,
+        "samples_ms": [
+          163.3558,
+          142.7483,
+          138.8475
+        ]
+      },
+      "replace": {
+        "median_ms": 33.1797,
+        "samples_ms": [
+          29.201,
+          33.1797,
+          39.5997
+        ]
+      }
+    }
+  },
+  "source": {
+    "seconds": 1.7790517000248656,
+    "migration_ms": 617.4476000014693,
+    "size": {
+      "table_bytes": 13344768,
+      "index_bytes": 65536,
+      "total_bytes": 13410304
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 28.4235,
+        "samples_ms": [
+          30.72,
+          26.6509,
+          28.4235
+        ]
+      },
+      "update_citations": {
+        "median_ms": 155.7855,
+        "samples_ms": [
+          155.7855,
+          161.3388,
+          145.5374
+        ]
+      },
+      "update_other": {
+        "median_ms": 138.6597,
+        "samples_ms": [
+          131.1034,
+          143.1289,
+          138.6597
+        ]
+      },
+      "replace": {
+        "median_ms": 26.7005,
+        "samples_ms": [
+          27.8795,
+          25.0266,
+          26.7005
+        ]
+      }
+    }
+  },
+  "citations,year": {
+    "seconds": 1.831473600002937,
+    "migration_ms": 790.9426999976858,
+    "size": {
+      "table_bytes": 13303808,
+      "index_bytes": 65536,
+      "total_bytes": 13369344
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 38.5505,
+        "samples_ms": [
+          38.8592,
+          38.5505,
+          35.0441
+        ]
+      },
+      "update_citations": {
+        "median_ms": 112.8004,
+        "samples_ms": [
+          109.8469,
+          114.5594,
+          112.8004
+        ]
+      },
+      "update_other": {
+        "median_ms": 114.8198,
+        "samples_ms": [
+          114.8198,
+          124.2226,
+          112.3956
+        ]
+      },
+      "replace": {
+        "median_ms": 40.3796,
+        "samples_ms": [
+          40.3796,
+          43.2263,
+          38.1204
+        ]
+      }
+    }
+  },
+  "citations,kind,oa": {
+    "seconds": 2.292559100082144,
+    "migration_ms": 1051.704499986954,
+    "size": {
+      "table_bytes": 13303808,
+      "index_bytes": 65536,
+      "total_bytes": 13369344
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 56.0592,
+        "samples_ms": [
+          55.3696,
+          68.0632,
+          56.0592
+        ]
+      },
+      "update_citations": {
+        "median_ms": 129.418,
+        "samples_ms": [
+          138.8663,
+          129.418,
+          116.126
+        ]
+      },
+      "update_other": {
+        "median_ms": 122.5748,
+        "samples_ms": [
+          128.8372,
+          122.5748,
+          111.7515
+        ]
+      },
+      "replace": {
+        "median_ms": 51.6992,
+        "samples_ms": [
+          49.9524,
+          58.7404,
+          51.6992
+        ]
+      }
+    }
+  },
+  "field": {
+    "seconds": 1.5836842000717297,
+    "migration_ms": 580.5608000373468,
+    "size": {
+      "table_bytes": 13312000,
+      "index_bytes": 65536,
+      "total_bytes": 13377536
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 24.5039,
+        "samples_ms": [
+          27.5401,
+          23.9608,
+          24.5039
+        ]
+      },
+      "update_citations": {
+        "median_ms": 120.4931,
+        "samples_ms": [
+          120.4931,
+          111.1411,
+          124.0069
+        ]
+      },
+      "update_other": {
+        "median_ms": 115.7476,
+        "samples_ms": [
+          111.1445,
+          115.7476,
+          121.5191
+        ]
+      },
+      "replace": {
+        "median_ms": 27.8156,
+        "samples_ms": [
+          27.8156,
+          28.9684,
+          26.7776
+        ]
+      }
+    }
+  },
+  "citations,kind": {
+    "seconds": 1.842980199959129,
+    "migration_ms": 774.023300036788,
+    "size": {
+      "table_bytes": 13303808,
+      "index_bytes": 65536,
+      "total_bytes": 13369344
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 36.2078,
+        "samples_ms": [
+          36.2078,
+          36.8029,
+          36.034
+        ]
+      },
+      "update_citations": {
+        "median_ms": 114.7382,
+        "samples_ms": [
+          114.7382,
+          118.3426,
+          110.0509
+        ]
+      },
+      "update_other": {
+        "median_ms": 119.7542,
+        "samples_ms": [
+          114.8204,
+          119.7542,
+          128.4376
+        ]
+      },
+      "replace": {
+        "median_ms": 38.0687,
+        "samples_ms": [
+          38.0687,
+          37.2014,
+          38.1744
+        ]
+      }
+    }
+  },
+  "field,kind": {
+    "seconds": 1.8384239999577403,
+    "migration_ms": 715.3584000188857,
+    "size": {
+      "table_bytes": 13328384,
+      "index_bytes": 65536,
+      "total_bytes": 13393920
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 40.9144,
+        "samples_ms": [
+          36.7017,
+          40.9144,
+          53.4807
+        ]
+      },
+      "update_citations": {
+        "median_ms": 121.0578,
+        "samples_ms": [
+          137.7798,
+          115.1614,
+          121.0578
+        ]
+      },
+      "update_other": {
+        "median_ms": 116.8681,
+        "samples_ms": [
+          116.8212,
+          116.8681,
+          121.3925
+        ]
+      },
+      "replace": {
+        "median_ms": 39.4184,
+        "samples_ms": [
+          39.4184,
+          37.1805,
+          41.9666
+        ]
+      }
+    }
+  },
+  "year": {
+    "seconds": 1.4377789999125525,
+    "migration_ms": 508.97570000961423,
+    "size": {
+      "table_bytes": 13287424,
+      "index_bytes": 65536,
+      "total_bytes": 13352960
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 23.5583,
+        "samples_ms": [
+          23.5583,
+          24.4533,
+          22.3571
+        ]
+      },
+      "update_citations": {
+        "median_ms": 111.5252,
+        "samples_ms": [
+          118.7258,
+          110.2308,
+          111.5252
+        ]
+      },
+      "update_other": {
+        "median_ms": 109.393,
+        "samples_ms": [
+          109.393,
+          106.5055,
+          111.5554
+        ]
+      },
+      "replace": {
+        "median_ms": 26.2046,
+        "samples_ms": [
+          27.1735,
+          26.2046,
+          25.1969
+        ]
+      }
+    }
+  },
+  "citations,source,year": {
+    "seconds": 2.119478899985552,
+    "migration_ms": 956.0975999338552,
+    "size": {
+      "table_bytes": 13352960,
+      "index_bytes": 65536,
+      "total_bytes": 13418496
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 51.3303,
+        "samples_ms": [
+          51.3702,
+          48.3568,
+          51.3303
+        ]
+      },
+      "update_citations": {
+        "median_ms": 124.6071,
+        "samples_ms": [
+          131.0984,
+          124.6071,
+          116.4675
+        ]
+      },
+      "update_other": {
+        "median_ms": 113.1755,
+        "samples_ms": [
+          122.4328,
+          113.1755,
+          112.9755
+        ]
+      },
+      "replace": {
+        "median_ms": 51.0881,
+        "samples_ms": [
+          50.2122,
+          51.0881,
+          51.845
+        ]
+      }
+    }
+  },
+  "field,kind,year": {
+    "seconds": 2.0979838999919593,
+    "migration_ms": 987.2246999293566,
+    "size": {
+      "table_bytes": 13344768,
+      "index_bytes": 65536,
+      "total_bytes": 13410304
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 47.1914,
+        "samples_ms": [
+          47.1914,
+          46.1096,
+          47.8287
+        ]
+      },
+      "update_citations": {
+        "median_ms": 119.0813,
+        "samples_ms": [
+          114.3839,
+          119.5719,
+          119.0813
+        ]
+      },
+      "update_other": {
+        "median_ms": 111.1906,
+        "samples_ms": [
+          110.9708,
+          111.1906,
+          117.3612
+        ]
+      },
+      "replace": {
+        "median_ms": 49.7179,
+        "samples_ms": [
+          54.8104,
+          49.7179,
+          48.3855
+        ]
+      }
+    }
+  },
+  "field,year": {
+    "seconds": 1.8287852000212297,
+    "migration_ms": 755.6182999396697,
+    "size": {
+      "table_bytes": 13320192,
+      "index_bytes": 65536,
+      "total_bytes": 13385728
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 36.6173,
+        "samples_ms": [
+          37.2056,
+          36.6173,
+          34.7035
+        ]
+      },
+      "update_citations": {
+        "median_ms": 108.7357,
+        "samples_ms": [
+          108.7357,
+          123.5684,
+          108.0355
+        ]
+      },
+      "update_other": {
+        "median_ms": 117.4006,
+        "samples_ms": [
+          117.4006,
+          112.7456,
+          134.9381
+        ]
+      },
+      "replace": {
+        "median_ms": 38.9294,
+        "samples_ms": [
+          41.4634,
+          38.5233,
+          38.9294
+        ]
+      }
+    }
+  },
+  "citations,field,year": {
+    "seconds": 2.087294299970381,
+    "migration_ms": 944.841800024733,
+    "size": {
+      "table_bytes": 13328384,
+      "index_bytes": 65536,
+      "total_bytes": 13393920
+    },
+    "writes": {
+      "insert": {
+        "median_ms": 48.2547,
+        "samples_ms": [
+          48.5232,
+          48.2547,
+          47.6003
+        ]
+      },
+      "update_citations": {
+        "median_ms": 120.4471,
+        "samples_ms": [
+          120.4471,
+          123.3511,
+          111.562
+        ]
+      },
+      "update_other": {
+        "median_ms": 116.585,
+        "samples_ms": [
+          117.9893,
+          116.585,
+          113.403
+        ]
+      },
+      "replace": {
+        "median_ms": 52.1603,
+        "samples_ms": [
+          53.0979,
+          52.1603,
+          50.0443
+        ]
+      }
+    }
+  }
+}

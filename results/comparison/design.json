@@ -1,0 +1,98 @@
+{
+  "profiles": {
+    "sinew": {
+      "year": [
+        2000,
+        6
+      ],
+      "citations": [
+        2000,
+        72
+      ],
+      "kind": [
+        2000,
+        22
+      ],
+      "language": [
+        1810,
+        36
+      ],
+      "oa": [
+        2000,
+        2
+      ],
+      "status": [
+        2000,
+        6
+      ],
+      "field": [
+        1840,
+        26
+      ],
+      "source": [
+        1801,
+        1289
+      ]
+    },
+    "density": {
+      "year": [
+        2000
+      ],
+      "citations": [
+        2000
+      ],
+      "kind": [
+        2000
+      ],
+      "language": [
+        1810
+      ],
+      "oa": [
+        2000
+      ],
+      "status": [
+        2000
+      ],
+      "field": [
+        1840
+      ],
+      "source": [
+        1801
+      ]
+    }
+  },
+  "seconds": {
+    "density": [
+      1.944415899924934,
+      2.028042700025253,
+      2.119017399963923
+    ],
+    "sinew": [
+      4.677704000030644,
+      4.2142175999470055,
+      4.362769999890588
+    ]
+  },
+  "order": [
+    "citations,year",
+    "citations,source,year",
+    "source",
+    "citations,kind",
+    "field,year",
+    "status",
+    "year",
+    "",
+    "citations",
+    "field,kind,year",
+    "oa",
+    "citations,field,year",
+    "citations,field,kind",
+    "field,kind",
+    "kind",
+    "citations,kind,oa",
+    "field"
+  ],
+  "server": "17.2",
+  "n": 2000,
+  "repeats": 10
+}

@@ -1,0 +1,10117 @@
+{
+  "citations,year": {
+    "medians": {
+      "year_eq": 1.08925,
+      "lang_eq": 241.8125,
+      "type_eq": 257.23305000000005,
+      "status_eq": 257.83415,
+      "topic_eq": 256.84575,
+      "source_group": 249.5847,
+      "citation_top": 1.9579,
+      "year_group": 2.2685,
+      "oa_eq": 251.88085,
+      "mixed": 1.46975,
+      "document_read": 278.8175
+    },
+    "samples": {
+      "year_eq": [
+        1.0496,
+        1.4195,
+        1.3809,
+        1.4888,
+        1.6488,
+        1.0001,
+        0.9288,
+        1.0645,
+        1.114,
+        0.9663
+      ],
+      "lang_eq": [
+        241.2678,
+        232.3028,
+        226.3606,
+        242.3572,
+        284.7527,
+        258.6628,
+        227.8602,
+        221.1081,
+        265.236,
+        281.7789
+      ],
+      "type_eq": [
+        257.6528,
+        227.9571,
+        251.9697,
+        265.8073,
+        233.3927,
+        246.5636,
+        256.8133,
+        293.1506,
+        262.7423,
+        318.3487
+      ],
+      "status_eq": [
+        238.8912,
+        240.3454,
+        231.3249,
+        279.9435,
+        231.7807,
+        260.1185,
+        294.3859,
+        303.4859,
+        267.4029,
+        255.5498
+      ],
+      "topic_eq": [
+        244.1025,
+        242.7065,
+        240.8305,
+        246.7336,
+        280.4217,
+        265.4732,
+        272.6065,
+        258.0178,
+        269.6901,
+        255.6737
+      ],
+      "source_group": [
+        222.2472,
+        246.3482,
+        252.8212,
+        271.4318,
+        227.4303,
+        235.5766,
+        259.7545,
+        231.2063,
+        270.4979,
+        270.6072
+      ],
+      "citation_top": [
+        2.1678,
+        1.86,
+        1.7434,
+        2.7945,
+        3.7679,
+        1.7592,
+        2.0744,
+        1.7348,
+        2.0558,
+        1.7129
+      ],
+      "year_group": [
+        2.2449,
+        2.2612,
+        2.5493,
+        2.2849,
+        2.2758,
+        3.0254,
+        2.6656,
+        2.0526,
+        1.9921,
+        1.8989
+      ],
+      "oa_eq": [
+        234.4586,
+        241.6369,
+        233.9116,
+        236.2897,
+        236.3445,
+        262.1248,
+        319.2995,
+        267.3173,
+        263.8788,
+        422.908
+      ],
+      "mixed": [
+        1.3378,
+        1.5233,
+        1.4455,
+        1.4336,
+        1.5181,
+        1.494,
+        1.8428,
+        1.5113,
+        1.077,
+        1.3774
+      ],
+      "document_read": [
+        244.5121,
+        259.8618,
+        248.0876,
+        290.862,
+        241.5254,
+        268.722,
+        573.5581,
+        288.913,
+        343.7807,
+        315.9701
+      ]
+    },
+    "raw": [
+      {
+        "query": "type_eq",
+        "ms": 257.6528
+      },
+      {
+        "query": "document_read",
+        "ms": 244.5121
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.1678
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.86
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7434
+      },
+      {
+        "query": "status_eq",
+        "ms": 238.8912
+      },
+      {
+        "query": "type_eq",
+        "ms": 227.9571
+      },
+      {
+        "query": "source_group",
+        "ms": 222.2472
+      },
+      {
+        "query": "mixed",
+        "ms": 1.3378
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0496
+      },
+      {
+        "query": "type_eq",
+        "ms": 251.9697
+      },
+      {
+        "query": "year_group",
+        "ms": 2.2449
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.4195
+      },
+      {
+        "query": "oa_eq",
+        "ms": 234.4586
+      },
+      {
+        "query": "document_read",
+        "ms": 259.8618
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.7945
+      },
+      {
+        "query": "source_group",
+        "ms": 246.3482
+      },
+      {
+        "query": "lang_eq",
+        "ms": 241.2678
+      },
+      {
+        "query": "status_eq",
+        "ms": 240.3454
+      },
+      {
+        "query": "topic_eq",
+        "ms": 244.1025
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3809
+      },
+      {
+        "query": "lang_eq",
+        "ms": 232.3028
+      },
+      {
+        "query": "source_group",
+        "ms": 252.8212
+      },
+      {
+        "query": "lang_eq",
+        "ms": 226.3606
+      },
+      {
+        "query": "document_read",
+        "ms": 248.0876
+      },
+      {
+        "query": "citation_top",
+        "ms": 3.7679
+      },
+      {
+        "query": "lang_eq",
+        "ms": 242.3572
+      },
+      {
+        "query": "source_group",
+        "ms": 271.4318
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.4888
+      },
+      {
+        "query": "type_eq",
+        "ms": 265.8073
+      },
+      {
+        "query": "document_read",
+        "ms": 290.862
+      },
+      {
+        "query": "lang_eq",
+        "ms": 284.7527
+      },
+      {
+        "query": "year_group",
+        "ms": 2.2612
+      },
+      {
+        "query": "topic_eq",
+        "ms": 242.7065
+      },
+      {
+        "query": "oa_eq",
+        "ms": 241.6369
+      },
+      {
+        "query": "type_eq",
+        "ms": 233.3927
+      },
+      {
+        "query": "source_group",
+        "ms": 227.4303
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7592
+      },
+      {
+        "query": "source_group",
+        "ms": 235.5766
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.6488
+      },
+      {
+        "query": "source_group",
+        "ms": 259.7545
+      },
+      {
+        "query": "year_group",
+        "ms": 2.5493
+      },
+      {
+        "query": "mixed",
+        "ms": 1.5233
+      },
+      {
+        "query": "lang_eq",
+        "ms": 258.6628
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0744
+      },
+      {
+        "query": "lang_eq",
+        "ms": 227.8602
+      },
+      {
+        "query": "lang_eq",
+        "ms": 221.1081
+      },
+      {
+        "query": "mixed",
+        "ms": 1.4455
+      },
+      {
+        "query": "status_eq",
+        "ms": 231.3249
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.9116
+      },
+      {
+        "query": "source_group",
+        "ms": 231.2063
+      },
+      {
+        "query": "document_read",
+        "ms": 241.5254
+      },
+      {
+        "query": "oa_eq",
+        "ms": 236.2897
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7348
+      },
+      {
+        "query": "type_eq",
+        "ms": 246.5636
+      },
+      {
+        "query": "mixed",
+        "ms": 1.4336
+      },
+      {
+        "query": "mixed",
+        "ms": 1.5181
+      },
+      {
+        "query": "document_read",
+        "ms": 268.722
+      },
+      {
+        "query": "source_group",
+        "ms": 270.4979
+      },
+      {
+        "query": "status_eq",
+        "ms": 279.9435
+      },
+      {
+        "query": "type_eq",
+        "ms": 256.8133
+      },
+      {
+        "query": "oa_eq",
+        "ms": 236.3445
+      },
+      {
+        "query": "status_eq",
+        "ms": 231.7807
+      },
+      {
+        "query": "oa_eq",
+        "ms": 262.1248
+      },
+      {
+        "query": "topic_eq",
+        "ms": 240.8305
+      },
+      {
+        "query": "topic_eq",
+        "ms": 246.7336
+      },
+      {
+        "query": "status_eq",
+        "ms": 260.1185
+      },
+      {
+        "query": "year_group",
+        "ms": 2.2849
+      },
+      {
+        "query": "year_group",
+        "ms": 2.2758
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0001
+      },
+      {
+        "query": "year_eq",
+        "ms": 0.9288
+      },
+      {
+        "query": "topic_eq",
+        "ms": 280.4217
+      },
+      {
+        "query": "type_eq",
+        "ms": 293.1506
+      },
+      {
+        "query": "topic_eq",
+        "ms": 265.4732
+      },
+      {
+        "query": "mixed",
+        "ms": 1.494
+      },
+      {
+        "query": "document_read",
+        "ms": 573.5581
+      },
+      {
+        "query": "oa_eq",
+        "ms": 319.2995
+      },
+      {
+        "query": "status_eq",
+        "ms": 294.3859
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0558
+      },
+      {
+        "query": "year_group",
+        "ms": 3.0254
+      },
+      {
+        "query": "mixed",
+        "ms": 1.8428
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6656
+      },
+      {
+        "query": "document_read",
+        "ms": 288.913
+      },
+      {
+        "query": "lang_eq",
+        "ms": 265.236
+      },
+      {
+        "query": "source_group",
+        "ms": 270.6072
+      },
+      {
+        "query": "type_eq",
+        "ms": 262.7423
+      },
+      {
+        "query": "oa_eq",
+        "ms": 267.3173
+      },
+      {
+        "query": "topic_eq",
+        "ms": 272.6065
+      },
+      {
+        "query": "year_group",
+        "ms": 2.0526
+      },
+      {
+        "query": "status_eq",
+        "ms": 303.4859
+      },
+      {
+        "query": "topic_eq",
+        "ms": 258.0178
+      },
+      {
+        "query": "year_group",
+        "ms": 1.9921
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7129
+      },
+      {
+        "query": "lang_eq",
+        "ms": 281.7789
+      },
+      {
+        "query": "oa_eq",
+        "ms": 263.8788
+      },
+      {
+        "query": "mixed",
+        "ms": 1.5113
+      },
+      {
+        "query": "document_read",
+        "ms": 343.7807
+      },
+      {
+        "query": "oa_eq",
+        "ms": 422.908
+      },
+      {
+        "query": "type_eq",
+        "ms": 318.3487
+      },
+      {
+        "query": "status_eq",
+        "ms": 267.4029
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0645
+      },
+      {
+        "query": "mixed",
+        "ms": 1.077
+      },
+      {
+        "query": "topic_eq",
+        "ms": 269.6901
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.114
+      },
+      {
+        "query": "year_group",
+        "ms": 1.8989
+      },
+      {
+        "query": "status_eq",
+        "ms": 255.5498
+      },
+      {
+        "query": "topic_eq",
+        "ms": 255.6737
+      },
+      {
+        "query": "document_read",
+        "ms": 315.9701
+      },
+      {
+        "query": "mixed",
+        "ms": 1.3774
+      },
+      {
+        "query": "year_eq",
+        "ms": 0.9663
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 1446.6930000344291
+  },
+  "citations,source,year": {
+    "medians": {
+      "year_eq": 1.3691499999999999,
+      "lang_eq": 293.9634,
+      "type_eq": 266.865,
+      "status_eq": 277.6056,
+      "topic_eq": 281.91725,
+      "source_group": 5.806900000000001,
+      "citation_top": 2.4743,
+      "year_group": 2.5748499999999996,
+      "oa_eq": 270.70635000000004,
+      "mixed": 1.4753500000000002,
+      "document_read": 287.5903
+    },
+    "samples": {
+      "year_eq": [
+        1.8809,
+        1.5658,
+        1.7361,
+        1.2174,
+        1.2747,
+        1.1755,
+        1.3692,
+        1.2063,
+        1.3691,
+        1.8692
+      ],
+      "lang_eq": [
+        278.1279,
+        302.3937,
+        250.2539,
+        257.0186,
+        308.2925,
+        298.4291,
+        295.8253,
+        272.7684,
+        292.1015,
+        340.6015
+      ],
+      "type_eq": [
+        307.9754,
+        233.0269,
+        259.0145,
+        251.0503,
+        272.8314,
+        297.6629,
+        309.874,
+        280.3063,
+        260.8986,
+        239.3099
+      ],
+      "status_eq": [
+        308.9885,
+        269.2977,
+        274.3112,
+        273.4416,
+        280.9,
+        265.0872,
+        239.834,
+        291.2815,
+        311.094,
+        305.1849
+      ],
+      "topic_eq": [
+        247.3566,
+        284.9931,
+        279.5187,
+        293.9337,
+        292.051,
+        276.2998,
+        284.3158,
+        260.4537,
+        275.1964,
+        348.5375
+      ],
+      "source_group": [
+        5.6393,
+        6.2677,
+        5.3912,
+        5.9745,
+        7.2898,
+        6.7345,
+        4.9672,
+        5.1513,
+        4.7833,
+        6.3714
+      ],
+      "citation_top": [
+        2.4901,
+        2.3256,
+        2.4958,
+        2.7804,
+        2.4585,
+        2.4272,
+        2.1709,
+        2.7109,
+        2.8249,
+        2.0897
+      ],
+      "year_group": [
+        2.6079,
+        2.4885,
+        1.7706,
+        2.9923,
+        2.5418,
+        1.9577,
+        3.4914,
+        3.026,
+        2.0703,
+        3.0351
+      ],
+      "oa_eq": [
+        288.2269,
+        267.3437,
+        284.161,
+        260.256,
+        259.854,
+        289.7334,
+        274.069,
+        294.5481,
+        261.3606,
+        245.7668
+      ],
+      "mixed": [
+        1.5518,
+        1.5096,
+        1.4411,
+        1.6996,
+        2.123,
+        1.5178,
+        1.1925,
+        1.2116,
+        1.3933,
+        1.4177
+      ],
+      "document_read": [
+        258.7199,
+        281.788,
+        307.7548,
+        278.8108,
+        258.6385,
+        337.6629,
+        293.3926,
+        321.1846,
+        354.5859,
+        280.3219
+      ]
+    },
+    "raw": [
+      {
+        "query": "type_eq",
+        "ms": 307.9754
+      },
+      {
+        "query": "oa_eq",
+        "ms": 288.2269
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4901
+      },
+      {
+        "query": "mixed",
+        "ms": 1.5518
+      },
+      {
+        "query": "mixed",
+        "ms": 1.5096
+      },
+      {
+        "query": "source_group",
+        "ms": 5.6393
+      },
+      {
+        "query": "status_eq",
+        "ms": 308.9885
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6079
+      },
+      {
+        "query": "source_group",
+        "ms": 6.2677
+      },
+      {
+        "query": "lang_eq",
+        "ms": 278.1279
+      },
+      {
+        "query": "lang_eq",
+        "ms": 302.3937
+      },
+      {
+        "query": "oa_eq",
+        "ms": 267.3437
+      },
+      {
+        "query": "oa_eq",
+        "ms": 284.161
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.8809
+      },
+      {
+        "query": "mixed",
+        "ms": 1.4411
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.5658
+      },
+      {
+        "query": "year_group",
+        "ms": 2.4885
+      },
+      {
+        "query": "topic_eq",
+        "ms": 247.3566
+      },
+      {
+        "query": "source_group",
+        "ms": 5.3912
+      },
+      {
+        "query": "document_read",
+        "ms": 258.7199
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.7361
+      },
+      {
+        "query": "document_read",
+        "ms": 281.788
+      },
+      {
+        "query": "document_read",
+        "ms": 307.7548
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.2174
+      },
+      {
+        "query": "oa_eq",
+        "ms": 260.256
+      },
+      {
+        "query": "type_eq",
+        "ms": 233.0269
+      },
+      {
+        "query": "lang_eq",
+        "ms": 250.2539
+      },
+      {
+        "query": "type_eq",
+        "ms": 259.0145
+      },
+      {
+        "query": "status_eq",
+        "ms": 269.2977
+      },
+      {
+        "query": "type_eq",
+        "ms": 251.0503
+      },
+      {
+        "query": "status_eq",
+        "ms": 274.3112
+      },
+      {
+        "query": "lang_eq",
+        "ms": 257.0186
+      },
+      {
+        "query": "year_group",
+        "ms": 1.7706
+      },
+      {
+        "query": "document_read",
+        "ms": 278.8108
+      },
+      {
+        "query": "topic_eq",
+        "ms": 284.9931
+      },
+      {
+        "query": "oa_eq",
+        "ms": 259.854
+      },
+      {
+        "query": "status_eq",
+        "ms": 273.4416
+      },
+      {
+        "query": "document_read",
+        "ms": 258.6385
+      },
+      {
+        "query": "mixed",
+        "ms": 1.6996
+      },
+      {
+        "query": "type_eq",
+        "ms": 272.8314
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3256
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4958
+      },
+      {
+        "query": "year_group",
+        "ms": 2.9923
+      },
+      {
+        "query": "year_group",
+        "ms": 2.5418
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.2747
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1755
+      },
+      {
+        "query": "lang_eq",
+        "ms": 308.2925
+      },
+      {
+        "query": "source_group",
+        "ms": 5.9745
+      },
+      {
+        "query": "document_read",
+        "ms": 337.6629
+      },
+      {
+        "query": "topic_eq",
+        "ms": 279.5187
+      },
+      {
+        "query": "status_eq",
+        "ms": 280.9
+      },
+      {
+        "query": "year_group",
+        "ms": 1.9577
+      },
+      {
+        "query": "document_read",
+        "ms": 293.3926
+      },
+      {
+        "query": "topic_eq",
+        "ms": 293.9337
+      },
+      {
+        "query": "topic_eq",
+        "ms": 292.051
+      },
+      {
+        "query": "type_eq",
+        "ms": 297.6629
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.7804
+      },
+      {
+        "query": "source_group",
+        "ms": 7.2898
+      },
+      {
+        "query": "type_eq",
+        "ms": 309.874
+      },
+      {
+        "query": "document_read",
+        "ms": 321.1846
+      },
+      {
+        "query": "year_group",
+        "ms": 3.4914
+      },
+      {
+        "query": "mixed",
+        "ms": 2.123
+      },
+      {
+        "query": "year_group",
+        "ms": 3.026
+      },
+      {
+        "query": "source_group",
+        "ms": 6.7345
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3692
+      },
+      {
+        "query": "oa_eq",
+        "ms": 289.7334
+      },
+      {
+        "query": "topic_eq",
+        "ms": 276.2998
+      },
+      {
+        "query": "oa_eq",
+        "ms": 274.069
+      },
+      {
+        "query": "mixed",
+        "ms": 1.5178
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.2063
+      },
+      {
+        "query": "type_eq",
+        "ms": 280.3063
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3691
+      },
+      {
+        "query": "lang_eq",
+        "ms": 298.4291
+      },
+      {
+        "query": "topic_eq",
+        "ms": 284.3158
+      },
+      {
+        "query": "source_group",
+        "ms": 4.9672
+      },
+      {
+        "query": "mixed",
+        "ms": 1.1925
+      },
+      {
+        "query": "source_group",
+        "ms": 5.1513
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4585
+      },
+      {
+        "query": "source_group",
+        "ms": 4.7833
+      },
+      {
+        "query": "year_group",
+        "ms": 2.0703
+      },
+      {
+        "query": "mixed",
+        "ms": 1.2116
+      },
+      {
+        "query": "oa_eq",
+        "ms": 294.5481
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4272
+      },
+      {
+        "query": "status_eq",
+        "ms": 265.0872
+      },
+      {
+        "query": "status_eq",
+        "ms": 239.834
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.1709
+      },
+      {
+        "query": "lang_eq",
+        "ms": 295.8253
+      },
+      {
+        "query": "status_eq",
+        "ms": 291.2815
+      },
+      {
+        "query": "mixed",
+        "ms": 1.3933
+      },
+      {
+        "query": "type_eq",
+        "ms": 260.8986
+      },
+      {
+        "query": "mixed",
+        "ms": 1.4177
+      },
+      {
+        "query": "topic_eq",
+        "ms": 260.4537
+      },
+      {
+        "query": "lang_eq",
+        "ms": 272.7684
+      },
+      {
+        "query": "topic_eq",
+        "ms": 275.1964
+      },
+      {
+        "query": "type_eq",
+        "ms": 239.3099
+      },
+      {
+        "query": "status_eq",
+        "ms": 311.094
+      },
+      {
+        "query": "lang_eq",
+        "ms": 292.1015
+      },
+      {
+        "query": "lang_eq",
+        "ms": 340.6015
+      },
+      {
+        "query": "year_group",
+        "ms": 3.0351
+      },
+      {
+        "query": "status_eq",
+        "ms": 305.1849
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.7109
+      },
+      {
+        "query": "document_read",
+        "ms": 354.5859
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.8692
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.8249
+      },
+      {
+        "query": "oa_eq",
+        "ms": 261.3606
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0897
+      },
+      {
+        "query": "oa_eq",
+        "ms": 245.7668
+      },
+      {
+        "query": "document_read",
+        "ms": 280.3219
+      },
+      {
+        "query": "source_group",
+        "ms": 6.3714
+      },
+      {
+        "query": "topic_eq",
+        "ms": 348.5375
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 1113.8118000235409
+  },
+  "source": {
+    "medians": {
+      "year_eq": 262.19215,
+      "lang_eq": 239.36965,
+      "type_eq": 255.56380000000001,
+      "status_eq": 256.945,
+      "topic_eq": 250.64274999999998,
+      "source_group": 4.9638,
+      "citation_top": 254.62975,
+      "year_group": 263.88689999999997,
+      "oa_eq": 264.07585,
+      "mixed": 440.04855,
+      "document_read": 269.6368
+    },
+    "samples": {
+      "year_eq": [
+        246.5158,
+        239.0801,
+        243.8986,
+        270.5008,
+        251.3255,
+        286.4029,
+        277.4249,
+        253.8835,
+        279.5692,
+        293.7076
+      ],
+      "lang_eq": [
+        235.3966,
+        254.358,
+        225.5149,
+        238.0422,
+        239.5901,
+        228.7806,
+        240.3201,
+        245.5199,
+        239.1492,
+        260.331
+      ],
+      "type_eq": [
+        249.8688,
+        273.1698,
+        237.359,
+        234.4779,
+        250.5137,
+        242.272,
+        263.8887,
+        284.7519,
+        260.6139,
+        286.2237
+      ],
+      "status_eq": [
+        245.0465,
+        266.0808,
+        254.547,
+        252.6242,
+        273.5229,
+        267.8713,
+        265.3759,
+        244.7447,
+        240.9031,
+        259.343
+      ],
+      "topic_eq": [
+        267.3685,
+        238.3479,
+        250.6899,
+        250.5956,
+        237.3566,
+        236.8055,
+        269.8494,
+        256.7097,
+        256.0483,
+        234.1992
+      ],
+      "source_group": [
+        4.8014,
+        4.6608,
+        4.6538,
+        5.368,
+        5.1158,
+        5.043,
+        6.1131,
+        4.8846,
+        6.7674,
+        4.596
+      ],
+      "citation_top": [
+        257.9292,
+        298.7811,
+        286.8288,
+        244.6163,
+        232.7626,
+        255.9582,
+        253.3013,
+        264.7831,
+        239.0774,
+        251.6694
+      ],
+      "year_group": [
+        241.0075,
+        270.4785,
+        255.0147,
+        265.2873,
+        273.9081,
+        267.9403,
+        262.4865,
+        252.7181,
+        240.5808,
+        275.8677
+      ],
+      "oa_eq": [
+        260.8378,
+        242.5813,
+        260.3038,
+        267.3139,
+        268.8545,
+        250.6239,
+        277.2165,
+        249.3644,
+        298.376,
+        280.2202
+      ],
+      "mixed": [
+        474.4587,
+        445.8809,
+        434.4443,
+        445.6528,
+        453.554,
+        450.733,
+        414.7548,
+        426.9885,
+        429.9805,
+        432.8013
+      ],
+      "document_read": [
+        293.6258,
+        245.043,
+        256.5331,
+        249.4054,
+        254.0981,
+        270.0633,
+        279.1459,
+        269.2103,
+        292.8223,
+        288.7495
+      ]
+    },
+    "raw": [
+      {
+        "query": "topic_eq",
+        "ms": 267.3685
+      },
+      {
+        "query": "mixed",
+        "ms": 474.4587
+      },
+      {
+        "query": "lang_eq",
+        "ms": 235.3966
+      },
+      {
+        "query": "year_eq",
+        "ms": 246.5158
+      },
+      {
+        "query": "mixed",
+        "ms": 445.8809
+      },
+      {
+        "query": "citation_top",
+        "ms": 257.9292
+      },
+      {
+        "query": "mixed",
+        "ms": 434.4443
+      },
+      {
+        "query": "lang_eq",
+        "ms": 254.358
+      },
+      {
+        "query": "year_eq",
+        "ms": 239.0801
+      },
+      {
+        "query": "status_eq",
+        "ms": 245.0465
+      },
+      {
+        "query": "oa_eq",
+        "ms": 260.8378
+      },
+      {
+        "query": "type_eq",
+        "ms": 249.8688
+      },
+      {
+        "query": "oa_eq",
+        "ms": 242.5813
+      },
+      {
+        "query": "lang_eq",
+        "ms": 225.5149
+      },
+      {
+        "query": "oa_eq",
+        "ms": 260.3038
+      },
+      {
+        "query": "topic_eq",
+        "ms": 238.3479
+      },
+      {
+        "query": "mixed",
+        "ms": 445.6528
+      },
+      {
+        "query": "year_eq",
+        "ms": 243.8986
+      },
+      {
+        "query": "topic_eq",
+        "ms": 250.6899
+      },
+      {
+        "query": "document_read",
+        "ms": 293.6258
+      },
+      {
+        "query": "year_group",
+        "ms": 241.0075
+      },
+      {
+        "query": "citation_top",
+        "ms": 298.7811
+      },
+      {
+        "query": "mixed",
+        "ms": 453.554
+      },
+      {
+        "query": "type_eq",
+        "ms": 273.1698
+      },
+      {
+        "query": "citation_top",
+        "ms": 286.8288
+      },
+      {
+        "query": "year_group",
+        "ms": 270.4785
+      },
+      {
+        "query": "year_eq",
+        "ms": 270.5008
+      },
+      {
+        "query": "mixed",
+        "ms": 450.733
+      },
+      {
+        "query": "topic_eq",
+        "ms": 250.5956
+      },
+      {
+        "query": "citation_top",
+        "ms": 244.6163
+      },
+      {
+        "query": "document_read",
+        "ms": 245.043
+      },
+      {
+        "query": "document_read",
+        "ms": 256.5331
+      },
+      {
+        "query": "document_read",
+        "ms": 249.4054
+      },
+      {
+        "query": "oa_eq",
+        "ms": 267.3139
+      },
+      {
+        "query": "document_read",
+        "ms": 254.0981
+      },
+      {
+        "query": "mixed",
+        "ms": 414.7548
+      },
+      {
+        "query": "type_eq",
+        "ms": 237.359
+      },
+      {
+        "query": "type_eq",
+        "ms": 234.4779
+      },
+      {
+        "query": "topic_eq",
+        "ms": 237.3566
+      },
+      {
+        "query": "lang_eq",
+        "ms": 238.0422
+      },
+      {
+        "query": "document_read",
+        "ms": 270.0633
+      },
+      {
+        "query": "citation_top",
+        "ms": 232.7626
+      },
+      {
+        "query": "citation_top",
+        "ms": 255.9582
+      },
+      {
+        "query": "document_read",
+        "ms": 279.1459
+      },
+      {
+        "query": "lang_eq",
+        "ms": 239.5901
+      },
+      {
+        "query": "lang_eq",
+        "ms": 228.7806
+      },
+      {
+        "query": "source_group",
+        "ms": 4.8014
+      },
+      {
+        "query": "year_group",
+        "ms": 255.0147
+      },
+      {
+        "query": "status_eq",
+        "ms": 266.0808
+      },
+      {
+        "query": "source_group",
+        "ms": 4.6608
+      },
+      {
+        "query": "source_group",
+        "ms": 4.6538
+      },
+      {
+        "query": "source_group",
+        "ms": 5.368
+      },
+      {
+        "query": "type_eq",
+        "ms": 250.5137
+      },
+      {
+        "query": "citation_top",
+        "ms": 253.3013
+      },
+      {
+        "query": "lang_eq",
+        "ms": 240.3201
+      },
+      {
+        "query": "year_eq",
+        "ms": 251.3255
+      },
+      {
+        "query": "oa_eq",
+        "ms": 268.8545
+      },
+      {
+        "query": "source_group",
+        "ms": 5.1158
+      },
+      {
+        "query": "year_group",
+        "ms": 265.2873
+      },
+      {
+        "query": "year_eq",
+        "ms": 286.4029
+      },
+      {
+        "query": "mixed",
+        "ms": 426.9885
+      },
+      {
+        "query": "lang_eq",
+        "ms": 245.5199
+      },
+      {
+        "query": "year_group",
+        "ms": 273.9081
+      },
+      {
+        "query": "status_eq",
+        "ms": 254.547
+      },
+      {
+        "query": "topic_eq",
+        "ms": 236.8055
+      },
+      {
+        "query": "source_group",
+        "ms": 5.043
+      },
+      {
+        "query": "lang_eq",
+        "ms": 239.1492
+      },
+      {
+        "query": "oa_eq",
+        "ms": 250.6239
+      },
+      {
+        "query": "document_read",
+        "ms": 269.2103
+      },
+      {
+        "query": "status_eq",
+        "ms": 252.6242
+      },
+      {
+        "query": "year_group",
+        "ms": 267.9403
+      },
+      {
+        "query": "lang_eq",
+        "ms": 260.331
+      },
+      {
+        "query": "status_eq",
+        "ms": 273.5229
+      },
+      {
+        "query": "status_eq",
+        "ms": 267.8713
+      },
+      {
+        "query": "source_group",
+        "ms": 6.1131
+      },
+      {
+        "query": "year_group",
+        "ms": 262.4865
+      },
+      {
+        "query": "type_eq",
+        "ms": 242.272
+      },
+      {
+        "query": "document_read",
+        "ms": 292.8223
+      },
+      {
+        "query": "type_eq",
+        "ms": 263.8887
+      },
+      {
+        "query": "type_eq",
+        "ms": 284.7519
+      },
+      {
+        "query": "year_group",
+        "ms": 252.7181
+      },
+      {
+        "query": "topic_eq",
+        "ms": 269.8494
+      },
+      {
+        "query": "year_group",
+        "ms": 240.5808
+      },
+      {
+        "query": "oa_eq",
+        "ms": 277.2165
+      },
+      {
+        "query": "mixed",
+        "ms": 429.9805
+      },
+      {
+        "query": "year_eq",
+        "ms": 277.4249
+      },
+      {
+        "query": "topic_eq",
+        "ms": 256.7097
+      },
+      {
+        "query": "status_eq",
+        "ms": 265.3759
+      },
+      {
+        "query": "year_eq",
+        "ms": 253.8835
+      },
+      {
+        "query": "year_eq",
+        "ms": 279.5692
+      },
+      {
+        "query": "type_eq",
+        "ms": 260.6139
+      },
+      {
+        "query": "status_eq",
+        "ms": 244.7447
+      },
+      {
+        "query": "source_group",
+        "ms": 4.8846
+      },
+      {
+        "query": "citation_top",
+        "ms": 264.7831
+      },
+      {
+        "query": "oa_eq",
+        "ms": 249.3644
+      },
+      {
+        "query": "status_eq",
+        "ms": 240.9031
+      },
+      {
+        "query": "topic_eq",
+        "ms": 256.0483
+      },
+      {
+        "query": "citation_top",
+        "ms": 239.0774
+      },
+      {
+        "query": "oa_eq",
+        "ms": 298.376
+      },
+      {
+        "query": "mixed",
+        "ms": 432.8013
+      },
+      {
+        "query": "citation_top",
+        "ms": 251.6694
+      },
+      {
+        "query": "oa_eq",
+        "ms": 280.2202
+      },
+      {
+        "query": "source_group",
+        "ms": 6.7674
+      },
+      {
+        "query": "document_read",
+        "ms": 288.7495
+      },
+      {
+        "query": "topic_eq",
+        "ms": 234.1992
+      },
+      {
+        "query": "year_group",
+        "ms": 275.8677
+      },
+      {
+        "query": "status_eq",
+        "ms": 259.343
+      },
+      {
+        "query": "year_eq",
+        "ms": 293.7076
+      },
+      {
+        "query": "source_group",
+        "ms": 4.596
+      },
+      {
+        "query": "type_eq",
+        "ms": 286.2237
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 841.2639000453055
+  },
+  "citations,kind": {
+    "medians": {
+      "year_eq": 271.1732,
+      "lang_eq": 254.51395000000002,
+      "type_eq": 1.25285,
+      "status_eq": 258.72405,
+      "topic_eq": 265.40515,
+      "source_group": 259.77239999999995,
+      "citation_top": 2.0786,
+      "year_group": 256.0682,
+      "oa_eq": 271.33705,
+      "mixed": 20.66955,
+      "document_read": 259.6438
+    },
+    "samples": {
+      "year_eq": [
+        268.6528,
+        301.8717,
+        316.7265,
+        285.8052,
+        300.5177,
+        272.4845,
+        251.5436,
+        243.7062,
+        251.5145,
+        269.8619
+      ],
+      "lang_eq": [
+        252.0282,
+        269.2548,
+        269.9763,
+        256.9997,
+        261.9925,
+        250.7229,
+        241.4038,
+        262.1822,
+        225.4036,
+        227.9268
+      ],
+      "type_eq": [
+        1.208,
+        2.0375,
+        1.3408,
+        1.1324,
+        1.9534,
+        1.4063,
+        1.2977,
+        0.9061,
+        0.7903,
+        0.9607
+      ],
+      "status_eq": [
+        255.8307,
+        271.6268,
+        253.589,
+        268.6438,
+        286.9075,
+        233.494,
+        261.6174,
+        293.7311,
+        244.7231,
+        255.2622
+      ],
+      "topic_eq": [
+        251.8683,
+        235.6863,
+        278.7276,
+        310.9606,
+        252.0827,
+        278.8097,
+        285.993,
+        250.3811,
+        232.3078,
+        295.7962
+      ],
+      "source_group": [
+        244.2893,
+        258.9084,
+        256.4111,
+        300.5041,
+        253.0634,
+        284.2655,
+        283.4969,
+        285.9799,
+        242.1889,
+        260.6364
+      ],
+      "citation_top": [
+        1.6772,
+        2.1925,
+        2.3772,
+        1.9048,
+        2.3691,
+        2.1188,
+        2.2503,
+        2.0384,
+        2.0063,
+        1.912
+      ],
+      "year_group": [
+        242.4614,
+        252.1565,
+        244.4213,
+        293.0393,
+        296.5685,
+        297.3964,
+        243.6918,
+        259.9799,
+        237.7067,
+        283.1781
+      ],
+      "oa_eq": [
+        273.7657,
+        233.3511,
+        268.9084,
+        303.9707,
+        281.0381,
+        280.1391,
+        309.8912,
+        230.0741,
+        251.683,
+        251.66
+      ],
+      "mixed": [
+        19.4845,
+        27.8324,
+        20.356,
+        25.5898,
+        20.8766,
+        18.8312,
+        20.4625,
+        21.2059,
+        21.9393,
+        19.7638
+      ],
+      "document_read": [
+        256.5116,
+        271.2746,
+        257.0108,
+        259.2194,
+        273.2678,
+        305.7431,
+        260.0682,
+        250.9972,
+        313.1005,
+        246.5448
+      ]
+    },
+    "raw": [
+      {
+        "query": "topic_eq",
+        "ms": 251.8683
+      },
+      {
+        "query": "status_eq",
+        "ms": 255.8307
+      },
+      {
+        "query": "document_read",
+        "ms": 256.5116
+      },
+      {
+        "query": "year_eq",
+        "ms": 268.6528
+      },
+      {
+        "query": "source_group",
+        "ms": 244.2893
+      },
+      {
+        "query": "topic_eq",
+        "ms": 235.6863
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.208
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.6772
+      },
+      {
+        "query": "mixed",
+        "ms": 19.4845
+      },
+      {
+        "query": "year_group",
+        "ms": 242.4614
+      },
+      {
+        "query": "type_eq",
+        "ms": 2.0375
+      },
+      {
+        "query": "oa_eq",
+        "ms": 273.7657
+      },
+      {
+        "query": "document_read",
+        "ms": 271.2746
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.3408
+      },
+      {
+        "query": "year_group",
+        "ms": 252.1565
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.1324
+      },
+      {
+        "query": "lang_eq",
+        "ms": 252.0282
+      },
+      {
+        "query": "mixed",
+        "ms": 27.8324
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.3511
+      },
+      {
+        "query": "status_eq",
+        "ms": 271.6268
+      },
+      {
+        "query": "lang_eq",
+        "ms": 269.2548
+      },
+      {
+        "query": "document_read",
+        "ms": 257.0108
+      },
+      {
+        "query": "oa_eq",
+        "ms": 268.9084
+      },
+      {
+        "query": "document_read",
+        "ms": 259.2194
+      },
+      {
+        "query": "status_eq",
+        "ms": 253.589
+      },
+      {
+        "query": "source_group",
+        "ms": 258.9084
+      },
+      {
+        "query": "source_group",
+        "ms": 256.4111
+      },
+      {
+        "query": "mixed",
+        "ms": 20.356
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.1925
+      },
+      {
+        "query": "status_eq",
+        "ms": 268.6438
+      },
+      {
+        "query": "document_read",
+        "ms": 273.2678
+      },
+      {
+        "query": "topic_eq",
+        "ms": 278.7276
+      },
+      {
+        "query": "topic_eq",
+        "ms": 310.9606
+      },
+      {
+        "query": "oa_eq",
+        "ms": 303.9707
+      },
+      {
+        "query": "status_eq",
+        "ms": 286.9075
+      },
+      {
+        "query": "oa_eq",
+        "ms": 281.0381
+      },
+      {
+        "query": "source_group",
+        "ms": 300.5041
+      },
+      {
+        "query": "source_group",
+        "ms": 253.0634
+      },
+      {
+        "query": "mixed",
+        "ms": 25.5898
+      },
+      {
+        "query": "source_group",
+        "ms": 284.2655
+      },
+      {
+        "query": "source_group",
+        "ms": 283.4969
+      },
+      {
+        "query": "topic_eq",
+        "ms": 252.0827
+      },
+      {
+        "query": "year_group",
+        "ms": 244.4213
+      },
+      {
+        "query": "status_eq",
+        "ms": 233.494
+      },
+      {
+        "query": "year_eq",
+        "ms": 301.8717
+      },
+      {
+        "query": "year_group",
+        "ms": 293.0393
+      },
+      {
+        "query": "oa_eq",
+        "ms": 280.1391
+      },
+      {
+        "query": "year_group",
+        "ms": 296.5685
+      },
+      {
+        "query": "lang_eq",
+        "ms": 269.9763
+      },
+      {
+        "query": "lang_eq",
+        "ms": 256.9997
+      },
+      {
+        "query": "oa_eq",
+        "ms": 309.8912
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.9534
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3772
+      },
+      {
+        "query": "year_group",
+        "ms": 297.3964
+      },
+      {
+        "query": "year_eq",
+        "ms": 316.7265
+      },
+      {
+        "query": "document_read",
+        "ms": 305.7431
+      },
+      {
+        "query": "topic_eq",
+        "ms": 278.8097
+      },
+      {
+        "query": "lang_eq",
+        "ms": 261.9925
+      },
+      {
+        "query": "document_read",
+        "ms": 260.0682
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.9048
+      },
+      {
+        "query": "year_eq",
+        "ms": 285.8052
+      },
+      {
+        "query": "year_eq",
+        "ms": 300.5177
+      },
+      {
+        "query": "source_group",
+        "ms": 285.9799
+      },
+      {
+        "query": "topic_eq",
+        "ms": 285.993
+      },
+      {
+        "query": "status_eq",
+        "ms": 261.6174
+      },
+      {
+        "query": "lang_eq",
+        "ms": 250.7229
+      },
+      {
+        "query": "document_read",
+        "ms": 250.9972
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.4063
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3691
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.1188
+      },
+      {
+        "query": "mixed",
+        "ms": 20.8766
+      },
+      {
+        "query": "year_group",
+        "ms": 243.6918
+      },
+      {
+        "query": "oa_eq",
+        "ms": 230.0741
+      },
+      {
+        "query": "oa_eq",
+        "ms": 251.683
+      },
+      {
+        "query": "oa_eq",
+        "ms": 251.66
+      },
+      {
+        "query": "year_eq",
+        "ms": 272.4845
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.2503
+      },
+      {
+        "query": "year_eq",
+        "ms": 251.5436
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.2977
+      },
+      {
+        "query": "lang_eq",
+        "ms": 241.4038
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0384
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9061
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.7903
+      },
+      {
+        "query": "document_read",
+        "ms": 313.1005
+      },
+      {
+        "query": "topic_eq",
+        "ms": 250.3811
+      },
+      {
+        "query": "mixed",
+        "ms": 18.8312
+      },
+      {
+        "query": "mixed",
+        "ms": 20.4625
+      },
+      {
+        "query": "year_group",
+        "ms": 259.9799
+      },
+      {
+        "query": "year_eq",
+        "ms": 243.7062
+      },
+      {
+        "query": "year_eq",
+        "ms": 251.5145
+      },
+      {
+        "query": "year_eq",
+        "ms": 269.8619
+      },
+      {
+        "query": "topic_eq",
+        "ms": 232.3078
+      },
+      {
+        "query": "mixed",
+        "ms": 21.2059
+      },
+      {
+        "query": "status_eq",
+        "ms": 293.7311
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0063
+      },
+      {
+        "query": "source_group",
+        "ms": 242.1889
+      },
+      {
+        "query": "source_group",
+        "ms": 260.6364
+      },
+      {
+        "query": "topic_eq",
+        "ms": 295.7962
+      },
+      {
+        "query": "mixed",
+        "ms": 21.9393
+      },
+      {
+        "query": "lang_eq",
+        "ms": 262.1822
+      },
+      {
+        "query": "document_read",
+        "ms": 246.5448
+      },
+      {
+        "query": "mixed",
+        "ms": 19.7638
+      },
+      {
+        "query": "year_group",
+        "ms": 237.7067
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9607
+      },
+      {
+        "query": "lang_eq",
+        "ms": 225.4036
+      },
+      {
+        "query": "year_group",
+        "ms": 283.1781
+      },
+      {
+        "query": "status_eq",
+        "ms": 244.7231
+      },
+      {
+        "query": "lang_eq",
+        "ms": 227.9268
+      },
+      {
+        "query": "status_eq",
+        "ms": 255.2622
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.912
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 810.0733000319451
+  },
+  "field,year": {
+    "medians": {
+      "year_eq": 1.2929,
+      "lang_eq": 285.11365,
+      "type_eq": 290.65665,
+      "status_eq": 288.84614999999997,
+      "topic_eq": 1.1592,
+      "source_group": 296.58805,
+      "citation_top": 298.09635000000003,
+      "year_group": 2.56995,
+      "oa_eq": 266.02520000000004,
+      "mixed": 188.4298,
+      "document_read": 21.616950000000003
+    },
+    "samples": {
+      "year_eq": [
+        1.44,
+        1.1631,
+        1.3774,
+        1.3135,
+        1.1787,
+        1.2723,
+        1.1278,
+        1.0365,
+        1.6003,
+        1.6335
+      ],
+      "lang_eq": [
+        292.8848,
+        286.782,
+        315.2003,
+        283.4453,
+        280.6011,
+        273.7498,
+        246.1178,
+        295.3441,
+        369.6778,
+        276.2573
+      ],
+      "type_eq": [
+        293.1608,
+        253.6031,
+        294.944,
+        303.2842,
+        267.9108,
+        281.4372,
+        288.1525,
+        303.4212,
+        287.1248,
+        486.3903
+      ],
+      "status_eq": [
+        281.7403,
+        271.0392,
+        271.8968,
+        266.7897,
+        287.5195,
+        290.1728,
+        330.9388,
+        381.0502,
+        365.3876,
+        317.3775
+      ],
+      "topic_eq": [
+        1.0239,
+        1.1205,
+        1.5192,
+        1.2098,
+        1.6898,
+        1.3408,
+        1.0111,
+        0.9189,
+        0.824,
+        1.1979
+      ],
+      "source_group": [
+        263.18,
+        281.3546,
+        316.3946,
+        309.1292,
+        285.8638,
+        251.7729,
+        268.9717,
+        471.3048,
+        485.2507,
+        307.3123
+      ],
+      "citation_top": [
+        288.1159,
+        296.0721,
+        327.8774,
+        300.1206,
+        332.0018,
+        327.2043,
+        258.4278,
+        287.7776,
+        258.5531,
+        303.4392
+      ],
+      "year_group": [
+        1.6644,
+        2.1967,
+        2.8657,
+        2.4934,
+        2.429,
+        2.9061,
+        2.2766,
+        2.6465,
+        2.8382,
+        3.2517
+      ],
+      "oa_eq": [
+        267.5558,
+        265.6766,
+        284.7563,
+        257.4087,
+        302.5037,
+        302.5076,
+        247.7417,
+        266.3738,
+        246.2832,
+        257.0336
+      ],
+      "mixed": [
+        179.5349,
+        192.0754,
+        221.2763,
+        213.6049,
+        196.4963,
+        178.2643,
+        180.5438,
+        211.7728,
+        184.7842,
+        171.8817
+      ],
+      "document_read": [
+        16.9845,
+        21.5269,
+        22.3411,
+        19.5528,
+        19.9123,
+        17.7626,
+        39.7789,
+        21.707,
+        27.1534,
+        21.9558
+      ]
+    },
+    "raw": [
+      {
+        "query": "oa_eq",
+        "ms": 267.5558
+      },
+      {
+        "query": "document_read",
+        "ms": 16.9845
+      },
+      {
+        "query": "source_group",
+        "ms": 263.18
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0239
+      },
+      {
+        "query": "year_group",
+        "ms": 1.6644
+      },
+      {
+        "query": "mixed",
+        "ms": 179.5349
+      },
+      {
+        "query": "year_group",
+        "ms": 2.1967
+      },
+      {
+        "query": "status_eq",
+        "ms": 281.7403
+      },
+      {
+        "query": "type_eq",
+        "ms": 293.1608
+      },
+      {
+        "query": "lang_eq",
+        "ms": 292.8848
+      },
+      {
+        "query": "type_eq",
+        "ms": 253.6031
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1205
+      },
+      {
+        "query": "citation_top",
+        "ms": 288.1159
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.44
+      },
+      {
+        "query": "type_eq",
+        "ms": 294.944
+      },
+      {
+        "query": "status_eq",
+        "ms": 271.0392
+      },
+      {
+        "query": "oa_eq",
+        "ms": 265.6766
+      },
+      {
+        "query": "citation_top",
+        "ms": 296.0721
+      },
+      {
+        "query": "citation_top",
+        "ms": 327.8774
+      },
+      {
+        "query": "lang_eq",
+        "ms": 286.782
+      },
+      {
+        "query": "citation_top",
+        "ms": 300.1206
+      },
+      {
+        "query": "oa_eq",
+        "ms": 284.7563
+      },
+      {
+        "query": "document_read",
+        "ms": 21.5269
+      },
+      {
+        "query": "mixed",
+        "ms": 192.0754
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1631
+      },
+      {
+        "query": "mixed",
+        "ms": 221.2763
+      },
+      {
+        "query": "type_eq",
+        "ms": 303.2842
+      },
+      {
+        "query": "lang_eq",
+        "ms": 315.2003
+      },
+      {
+        "query": "citation_top",
+        "ms": 332.0018
+      },
+      {
+        "query": "document_read",
+        "ms": 22.3411
+      },
+      {
+        "query": "lang_eq",
+        "ms": 283.4453
+      },
+      {
+        "query": "citation_top",
+        "ms": 327.2043
+      },
+      {
+        "query": "year_group",
+        "ms": 2.8657
+      },
+      {
+        "query": "lang_eq",
+        "ms": 280.6011
+      },
+      {
+        "query": "type_eq",
+        "ms": 267.9108
+      },
+      {
+        "query": "oa_eq",
+        "ms": 257.4087
+      },
+      {
+        "query": "status_eq",
+        "ms": 271.8968
+      },
+      {
+        "query": "citation_top",
+        "ms": 258.4278
+      },
+      {
+        "query": "lang_eq",
+        "ms": 273.7498
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.5192
+      },
+      {
+        "query": "type_eq",
+        "ms": 281.4372
+      },
+      {
+        "query": "citation_top",
+        "ms": 287.7776
+      },
+      {
+        "query": "source_group",
+        "ms": 281.3546
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3774
+      },
+      {
+        "query": "status_eq",
+        "ms": 266.7897
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.2098
+      },
+      {
+        "query": "status_eq",
+        "ms": 287.5195
+      },
+      {
+        "query": "oa_eq",
+        "ms": 302.5037
+      },
+      {
+        "query": "year_group",
+        "ms": 2.4934
+      },
+      {
+        "query": "oa_eq",
+        "ms": 302.5076
+      },
+      {
+        "query": "source_group",
+        "ms": 316.3946
+      },
+      {
+        "query": "status_eq",
+        "ms": 290.1728
+      },
+      {
+        "query": "type_eq",
+        "ms": 288.1525
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.6898
+      },
+      {
+        "query": "document_read",
+        "ms": 19.5528
+      },
+      {
+        "query": "year_group",
+        "ms": 2.429
+      },
+      {
+        "query": "type_eq",
+        "ms": 303.4212
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.3408
+      },
+      {
+        "query": "mixed",
+        "ms": 213.6049
+      },
+      {
+        "query": "source_group",
+        "ms": 309.1292
+      },
+      {
+        "query": "source_group",
+        "ms": 285.8638
+      },
+      {
+        "query": "document_read",
+        "ms": 19.9123
+      },
+      {
+        "query": "mixed",
+        "ms": 196.4963
+      },
+      {
+        "query": "source_group",
+        "ms": 251.7729
+      },
+      {
+        "query": "mixed",
+        "ms": 178.2643
+      },
+      {
+        "query": "citation_top",
+        "ms": 258.5531
+      },
+      {
+        "query": "document_read",
+        "ms": 17.7626
+      },
+      {
+        "query": "mixed",
+        "ms": 180.5438
+      },
+      {
+        "query": "lang_eq",
+        "ms": 246.1178
+      },
+      {
+        "query": "document_read",
+        "ms": 39.7789
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3135
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1787
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.2723
+      },
+      {
+        "query": "oa_eq",
+        "ms": 247.7417
+      },
+      {
+        "query": "source_group",
+        "ms": 268.9717
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0111
+      },
+      {
+        "query": "mixed",
+        "ms": 211.7728
+      },
+      {
+        "query": "oa_eq",
+        "ms": 266.3738
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1278
+      },
+      {
+        "query": "mixed",
+        "ms": 184.7842
+      },
+      {
+        "query": "year_group",
+        "ms": 2.9061
+      },
+      {
+        "query": "oa_eq",
+        "ms": 246.2832
+      },
+      {
+        "query": "lang_eq",
+        "ms": 295.3441
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0365
+      },
+      {
+        "query": "year_group",
+        "ms": 2.2766
+      },
+      {
+        "query": "citation_top",
+        "ms": 303.4392
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9189
+      },
+      {
+        "query": "mixed",
+        "ms": 171.8817
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.824
+      },
+      {
+        "query": "type_eq",
+        "ms": 287.1248
+      },
+      {
+        "query": "oa_eq",
+        "ms": 257.0336
+      },
+      {
+        "query": "source_group",
+        "ms": 471.3048
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.6003
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.6335
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1979
+      },
+      {
+        "query": "lang_eq",
+        "ms": 369.6778
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6465
+      },
+      {
+        "query": "document_read",
+        "ms": 21.707
+      },
+      {
+        "query": "status_eq",
+        "ms": 330.9388
+      },
+      {
+        "query": "status_eq",
+        "ms": 381.0502
+      },
+      {
+        "query": "status_eq",
+        "ms": 365.3876
+      },
+      {
+        "query": "year_group",
+        "ms": 2.8382
+      },
+      {
+        "query": "type_eq",
+        "ms": 486.3903
+      },
+      {
+        "query": "document_read",
+        "ms": 27.1534
+      },
+      {
+        "query": "year_group",
+        "ms": 3.2517
+      },
+      {
+        "query": "source_group",
+        "ms": 485.2507
+      },
+      {
+        "query": "lang_eq",
+        "ms": 276.2573
+      },
+      {
+        "query": "document_read",
+        "ms": 21.9558
+      },
+      {
+        "query": "source_group",
+        "ms": 307.3123
+      },
+      {
+        "query": "status_eq",
+        "ms": 317.3775
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 833.2957000238821
+  },
+  "status": {
+    "medians": {
+      "year_eq": 266.0376,
+      "lang_eq": 246.74349999999998,
+      "type_eq": 255.87855000000002,
+      "status_eq": 1.11335,
+      "topic_eq": 261.90965,
+      "source_group": 250.43265,
+      "citation_top": 266.197,
+      "year_group": 264.61375,
+      "oa_eq": 264.26419999999996,
+      "mixed": 445.37535,
+      "document_read": 274.3295
+    },
+    "samples": {
+      "year_eq": [
+        275.3834,
+        279.5448,
+        267.9294,
+        264.1458,
+        277.1934,
+        258.8269,
+        250.2321,
+        270.1585,
+        258.1626,
+        243.1957
+      ],
+      "lang_eq": [
+        237.9728,
+        214.5881,
+        271.0039,
+        240.5921,
+        252.8949,
+        271.5144,
+        264.3744,
+        237.9503,
+        231.0333,
+        253.598
+      ],
+      "type_eq": [
+        255.7042,
+        232.9649,
+        267.3783,
+        256.0529,
+        254.411,
+        259.2445,
+        246.1498,
+        249.5094,
+        315.2824,
+        267.8839
+      ],
+      "status_eq": [
+        1.3748,
+        1.1389,
+        1.1513,
+        1.0878,
+        1.5622,
+        0.9461,
+        0.8909,
+        1.1549,
+        0.9538,
+        1.0123
+      ],
+      "topic_eq": [
+        256.8665,
+        270.9183,
+        276.7454,
+        257.9205,
+        266.8072,
+        250.4174,
+        265.8988,
+        279.4695,
+        243.2826,
+        245.828
+      ],
+      "source_group": [
+        219.6089,
+        274.6636,
+        251.3062,
+        257.427,
+        258.1386,
+        241.2268,
+        239.9196,
+        267.6012,
+        249.5591,
+        242.6997
+      ],
+      "citation_top": [
+        264.0124,
+        253.1385,
+        266.8586,
+        282.2989,
+        280.4369,
+        252.8526,
+        265.7873,
+        272.4782,
+        262.2459,
+        266.6067
+      ],
+      "year_group": [
+        230.8677,
+        237.3083,
+        274.9487,
+        268.6755,
+        281.149,
+        258.8052,
+        260.552,
+        252.9622,
+        280.5833,
+        276.675
+      ],
+      "oa_eq": [
+        277.5015,
+        312.9057,
+        256.8114,
+        262.4465,
+        263.9093,
+        264.6191,
+        288.1385,
+        271.775,
+        261.6852,
+        255.2974
+      ],
+      "mixed": [
+        410.2836,
+        448.8522,
+        436.8103,
+        471.8474,
+        444.6041,
+        455.6768,
+        430.9227,
+        421.959,
+        446.1466,
+        459.9742
+      ],
+      "document_read": [
+        257.879,
+        279.4016,
+        288.5692,
+        321.8979,
+        261.3713,
+        281.8034,
+        260.0428,
+        293.3421,
+        269.2574,
+        260.7087
+      ]
+    },
+    "raw": [
+      {
+        "query": "year_group",
+        "ms": 230.8677
+      },
+      {
+        "query": "lang_eq",
+        "ms": 237.9728
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.3748
+      },
+      {
+        "query": "topic_eq",
+        "ms": 256.8665
+      },
+      {
+        "query": "citation_top",
+        "ms": 264.0124
+      },
+      {
+        "query": "type_eq",
+        "ms": 255.7042
+      },
+      {
+        "query": "source_group",
+        "ms": 219.6089
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.1389
+      },
+      {
+        "query": "lang_eq",
+        "ms": 214.5881
+      },
+      {
+        "query": "document_read",
+        "ms": 257.879
+      },
+      {
+        "query": "type_eq",
+        "ms": 232.9649
+      },
+      {
+        "query": "year_group",
+        "ms": 237.3083
+      },
+      {
+        "query": "mixed",
+        "ms": 410.2836
+      },
+      {
+        "query": "citation_top",
+        "ms": 253.1385
+      },
+      {
+        "query": "year_eq",
+        "ms": 275.3834
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.1513
+      },
+      {
+        "query": "topic_eq",
+        "ms": 270.9183
+      },
+      {
+        "query": "topic_eq",
+        "ms": 276.7454
+      },
+      {
+        "query": "document_read",
+        "ms": 279.4016
+      },
+      {
+        "query": "oa_eq",
+        "ms": 277.5015
+      },
+      {
+        "query": "year_group",
+        "ms": 274.9487
+      },
+      {
+        "query": "mixed",
+        "ms": 448.8522
+      },
+      {
+        "query": "topic_eq",
+        "ms": 257.9205
+      },
+      {
+        "query": "type_eq",
+        "ms": 267.3783
+      },
+      {
+        "query": "citation_top",
+        "ms": 266.8586
+      },
+      {
+        "query": "oa_eq",
+        "ms": 312.9057
+      },
+      {
+        "query": "lang_eq",
+        "ms": 271.0039
+      },
+      {
+        "query": "mixed",
+        "ms": 436.8103
+      },
+      {
+        "query": "type_eq",
+        "ms": 256.0529
+      },
+      {
+        "query": "year_eq",
+        "ms": 279.5448
+      },
+      {
+        "query": "source_group",
+        "ms": 274.6636
+      },
+      {
+        "query": "type_eq",
+        "ms": 254.411
+      },
+      {
+        "query": "oa_eq",
+        "ms": 256.8114
+      },
+      {
+        "query": "oa_eq",
+        "ms": 262.4465
+      },
+      {
+        "query": "oa_eq",
+        "ms": 263.9093
+      },
+      {
+        "query": "lang_eq",
+        "ms": 240.5921
+      },
+      {
+        "query": "lang_eq",
+        "ms": 252.8949
+      },
+      {
+        "query": "year_group",
+        "ms": 268.6755
+      },
+      {
+        "query": "year_eq",
+        "ms": 267.9294
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.0878
+      },
+      {
+        "query": "lang_eq",
+        "ms": 271.5144
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.5622
+      },
+      {
+        "query": "mixed",
+        "ms": 471.8474
+      },
+      {
+        "query": "oa_eq",
+        "ms": 264.6191
+      },
+      {
+        "query": "topic_eq",
+        "ms": 266.8072
+      },
+      {
+        "query": "citation_top",
+        "ms": 282.2989
+      },
+      {
+        "query": "source_group",
+        "ms": 251.3062
+      },
+      {
+        "query": "topic_eq",
+        "ms": 250.4174
+      },
+      {
+        "query": "oa_eq",
+        "ms": 288.1385
+      },
+      {
+        "query": "year_eq",
+        "ms": 264.1458
+      },
+      {
+        "query": "topic_eq",
+        "ms": 265.8988
+      },
+      {
+        "query": "year_group",
+        "ms": 281.149
+      },
+      {
+        "query": "document_read",
+        "ms": 288.5692
+      },
+      {
+        "query": "topic_eq",
+        "ms": 279.4695
+      },
+      {
+        "query": "document_read",
+        "ms": 321.8979
+      },
+      {
+        "query": "citation_top",
+        "ms": 280.4369
+      },
+      {
+        "query": "status_eq",
+        "ms": 0.9461
+      },
+      {
+        "query": "topic_eq",
+        "ms": 243.2826
+      },
+      {
+        "query": "source_group",
+        "ms": 257.427
+      },
+      {
+        "query": "source_group",
+        "ms": 258.1386
+      },
+      {
+        "query": "year_eq",
+        "ms": 277.1934
+      },
+      {
+        "query": "type_eq",
+        "ms": 259.2445
+      },
+      {
+        "query": "mixed",
+        "ms": 444.6041
+      },
+      {
+        "query": "document_read",
+        "ms": 261.3713
+      },
+      {
+        "query": "year_group",
+        "ms": 258.8052
+      },
+      {
+        "query": "status_eq",
+        "ms": 0.8909
+      },
+      {
+        "query": "year_group",
+        "ms": 260.552
+      },
+      {
+        "query": "type_eq",
+        "ms": 246.1498
+      },
+      {
+        "query": "source_group",
+        "ms": 241.2268
+      },
+      {
+        "query": "year_eq",
+        "ms": 258.8269
+      },
+      {
+        "query": "year_group",
+        "ms": 252.9622
+      },
+      {
+        "query": "year_group",
+        "ms": 280.5833
+      },
+      {
+        "query": "document_read",
+        "ms": 281.8034
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.1549
+      },
+      {
+        "query": "year_eq",
+        "ms": 250.2321
+      },
+      {
+        "query": "mixed",
+        "ms": 455.6768
+      },
+      {
+        "query": "source_group",
+        "ms": 239.9196
+      },
+      {
+        "query": "citation_top",
+        "ms": 252.8526
+      },
+      {
+        "query": "citation_top",
+        "ms": 265.7873
+      },
+      {
+        "query": "citation_top",
+        "ms": 272.4782
+      },
+      {
+        "query": "document_read",
+        "ms": 260.0428
+      },
+      {
+        "query": "year_eq",
+        "ms": 270.1585
+      },
+      {
+        "query": "source_group",
+        "ms": 267.6012
+      },
+      {
+        "query": "source_group",
+        "ms": 249.5591
+      },
+      {
+        "query": "status_eq",
+        "ms": 0.9538
+      },
+      {
+        "query": "oa_eq",
+        "ms": 271.775
+      },
+      {
+        "query": "year_eq",
+        "ms": 258.1626
+      },
+      {
+        "query": "document_read",
+        "ms": 293.3421
+      },
+      {
+        "query": "citation_top",
+        "ms": 262.2459
+      },
+      {
+        "query": "status_eq",
+        "ms": 1.0123
+      },
+      {
+        "query": "mixed",
+        "ms": 430.9227
+      },
+      {
+        "query": "document_read",
+        "ms": 269.2574
+      },
+      {
+        "query": "source_group",
+        "ms": 242.6997
+      },
+      {
+        "query": "lang_eq",
+        "ms": 264.3744
+      },
+      {
+        "query": "oa_eq",
+        "ms": 261.6852
+      },
+      {
+        "query": "mixed",
+        "ms": 421.959
+      },
+      {
+        "query": "type_eq",
+        "ms": 249.5094
+      },
+      {
+        "query": "topic_eq",
+        "ms": 245.828
+      },
+      {
+        "query": "document_read",
+        "ms": 260.7087
+      },
+      {
+        "query": "oa_eq",
+        "ms": 255.2974
+      },
+      {
+        "query": "citation_top",
+        "ms": 266.6067
+      },
+      {
+        "query": "mixed",
+        "ms": 446.1466
+      },
+      {
+        "query": "mixed",
+        "ms": 459.9742
+      },
+      {
+        "query": "type_eq",
+        "ms": 315.2824
+      },
+      {
+        "query": "type_eq",
+        "ms": 267.8839
+      },
+      {
+        "query": "lang_eq",
+        "ms": 237.9503
+      },
+      {
+        "query": "lang_eq",
+        "ms": 231.0333
+      },
+      {
+        "query": "year_group",
+        "ms": 276.675
+      },
+      {
+        "query": "lang_eq",
+        "ms": 253.598
+      },
+      {
+        "query": "year_eq",
+        "ms": 243.1957
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 768.1784000014886
+  },
+  "year": {
+    "medians": {
+      "year_eq": 1.22555,
+      "lang_eq": 272.3397,
+      "type_eq": 248.15755000000001,
+      "status_eq": 267.34394999999995,
+      "topic_eq": 289.08889999999997,
+      "source_group": 282.2435,
+      "citation_top": 282.5661,
+      "year_group": 2.43595,
+      "oa_eq": 268.01675,
+      "mixed": 202.42955,
+      "document_read": 279.21360000000004
+    },
+    "samples": {
+      "year_eq": [
+        0.9903,
+        1.4409,
+        1.0635,
+        1.8771,
+        1.0561,
+        1.1581,
+        1.1501,
+        1.3091,
+        1.5199,
+        1.293
+      ],
+      "lang_eq": [
+        233.5479,
+        273.7944,
+        318.1296,
+        270.885,
+        276.3246,
+        251.3603,
+        259.626,
+        336.0349,
+        246.624,
+        282.5482
+      ],
+      "type_eq": [
+        236.6969,
+        240.1423,
+        240.4963,
+        336.3105,
+        222.494,
+        270.6473,
+        255.8188,
+        262.18,
+        225.0706,
+        267.8057
+      ],
+      "status_eq": [
+        233.509,
+        250.8607,
+        236.7458,
+        265.4992,
+        284.533,
+        335.7632,
+        301.2884,
+        269.1887,
+        342.5176,
+        224.1702
+      ],
+      "topic_eq": [
+        264.4305,
+        234.7822,
+        300.4943,
+        302.4473,
+        304.8079,
+        309.9016,
+        321.1713,
+        277.6835,
+        215.6575,
+        256.413
+      ],
+      "source_group": [
+        241.7029,
+        238.2628,
+        271.2007,
+        333.108,
+        325.0657,
+        270.0619,
+        319.4405,
+        293.2863,
+        307.4997,
+        237.384
+      ],
+      "citation_top": [
+        242.0427,
+        304.0552,
+        354.5837,
+        295.9336,
+        290.6795,
+        294.4449,
+        274.4527,
+        254.7482,
+        265.3937,
+        237.1393
+      ],
+      "year_group": [
+        1.7186,
+        1.9341,
+        2.3511,
+        2.6991,
+        2.6851,
+        2.5048,
+        2.5864,
+        2.3671,
+        1.6896,
+        2.8729
+      ],
+      "oa_eq": [
+        243.9769,
+        242.6204,
+        270.8678,
+        278.719,
+        265.4259,
+        270.6076,
+        306.572,
+        291.2745,
+        246.3454,
+        228.2796
+      ],
+      "mixed": [
+        174.7143,
+        187.5545,
+        225.8212,
+        221.3637,
+        219.4409,
+        202.8141,
+        207.5309,
+        201.839,
+        202.045,
+        170.3994
+      ],
+      "document_read": [
+        247.8797,
+        249.3786,
+        379.5697,
+        322.6812,
+        290.8518,
+        291.3135,
+        276.1204,
+        263.3213,
+        282.3068,
+        242.9325
+      ]
+    },
+    "raw": [
+      {
+        "query": "source_group",
+        "ms": 241.7029
+      },
+      {
+        "query": "lang_eq",
+        "ms": 233.5479
+      },
+      {
+        "query": "year_group",
+        "ms": 1.7186
+      },
+      {
+        "query": "document_read",
+        "ms": 247.8797
+      },
+      {
+        "query": "citation_top",
+        "ms": 242.0427
+      },
+      {
+        "query": "type_eq",
+        "ms": 236.6969
+      },
+      {
+        "query": "status_eq",
+        "ms": 233.509
+      },
+      {
+        "query": "mixed",
+        "ms": 174.7143
+      },
+      {
+        "query": "type_eq",
+        "ms": 240.1423
+      },
+      {
+        "query": "year_eq",
+        "ms": 0.9903
+      },
+      {
+        "query": "source_group",
+        "ms": 238.2628
+      },
+      {
+        "query": "year_group",
+        "ms": 1.9341
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.4409
+      },
+      {
+        "query": "type_eq",
+        "ms": 240.4963
+      },
+      {
+        "query": "oa_eq",
+        "ms": 243.9769
+      },
+      {
+        "query": "oa_eq",
+        "ms": 242.6204
+      },
+      {
+        "query": "topic_eq",
+        "ms": 264.4305
+      },
+      {
+        "query": "status_eq",
+        "ms": 250.8607
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0635
+      },
+      {
+        "query": "citation_top",
+        "ms": 304.0552
+      },
+      {
+        "query": "topic_eq",
+        "ms": 234.7822
+      },
+      {
+        "query": "status_eq",
+        "ms": 236.7458
+      },
+      {
+        "query": "oa_eq",
+        "ms": 270.8678
+      },
+      {
+        "query": "mixed",
+        "ms": 187.5545
+      },
+      {
+        "query": "document_read",
+        "ms": 249.3786
+      },
+      {
+        "query": "source_group",
+        "ms": 271.2007
+      },
+      {
+        "query": "oa_eq",
+        "ms": 278.719
+      },
+      {
+        "query": "oa_eq",
+        "ms": 265.4259
+      },
+      {
+        "query": "oa_eq",
+        "ms": 270.6076
+      },
+      {
+        "query": "status_eq",
+        "ms": 265.4992
+      },
+      {
+        "query": "year_group",
+        "ms": 2.3511
+      },
+      {
+        "query": "topic_eq",
+        "ms": 300.4943
+      },
+      {
+        "query": "lang_eq",
+        "ms": 273.7944
+      },
+      {
+        "query": "status_eq",
+        "ms": 284.533
+      },
+      {
+        "query": "lang_eq",
+        "ms": 318.1296
+      },
+      {
+        "query": "mixed",
+        "ms": 225.8212
+      },
+      {
+        "query": "mixed",
+        "ms": 221.3637
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6991
+      },
+      {
+        "query": "status_eq",
+        "ms": 335.7632
+      },
+      {
+        "query": "document_read",
+        "ms": 379.5697
+      },
+      {
+        "query": "mixed",
+        "ms": 219.4409
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6851
+      },
+      {
+        "query": "type_eq",
+        "ms": 336.3105
+      },
+      {
+        "query": "source_group",
+        "ms": 333.108
+      },
+      {
+        "query": "source_group",
+        "ms": 325.0657
+      },
+      {
+        "query": "status_eq",
+        "ms": 301.2884
+      },
+      {
+        "query": "document_read",
+        "ms": 322.6812
+      },
+      {
+        "query": "lang_eq",
+        "ms": 270.885
+      },
+      {
+        "query": "source_group",
+        "ms": 270.0619
+      },
+      {
+        "query": "type_eq",
+        "ms": 222.494
+      },
+      {
+        "query": "mixed",
+        "ms": 202.8141
+      },
+      {
+        "query": "year_group",
+        "ms": 2.5048
+      },
+      {
+        "query": "lang_eq",
+        "ms": 276.3246
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.8771
+      },
+      {
+        "query": "year_group",
+        "ms": 2.5864
+      },
+      {
+        "query": "mixed",
+        "ms": 207.5309
+      },
+      {
+        "query": "citation_top",
+        "ms": 354.5837
+      },
+      {
+        "query": "source_group",
+        "ms": 319.4405
+      },
+      {
+        "query": "topic_eq",
+        "ms": 302.4473
+      },
+      {
+        "query": "oa_eq",
+        "ms": 306.572
+      },
+      {
+        "query": "mixed",
+        "ms": 201.839
+      },
+      {
+        "query": "citation_top",
+        "ms": 295.9336
+      },
+      {
+        "query": "document_read",
+        "ms": 290.8518
+      },
+      {
+        "query": "type_eq",
+        "ms": 270.6473
+      },
+      {
+        "query": "status_eq",
+        "ms": 269.1887
+      },
+      {
+        "query": "oa_eq",
+        "ms": 291.2745
+      },
+      {
+        "query": "lang_eq",
+        "ms": 251.3603
+      },
+      {
+        "query": "source_group",
+        "ms": 293.2863
+      },
+      {
+        "query": "year_group",
+        "ms": 2.3671
+      },
+      {
+        "query": "citation_top",
+        "ms": 290.6795
+      },
+      {
+        "query": "type_eq",
+        "ms": 255.8188
+      },
+      {
+        "query": "mixed",
+        "ms": 202.045
+      },
+      {
+        "query": "document_read",
+        "ms": 291.3135
+      },
+      {
+        "query": "lang_eq",
+        "ms": 259.626
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0561
+      },
+      {
+        "query": "year_group",
+        "ms": 1.6896
+      },
+      {
+        "query": "source_group",
+        "ms": 307.4997
+      },
+      {
+        "query": "lang_eq",
+        "ms": 336.0349
+      },
+      {
+        "query": "year_group",
+        "ms": 2.8729
+      },
+      {
+        "query": "topic_eq",
+        "ms": 304.8079
+      },
+      {
+        "query": "citation_top",
+        "ms": 294.4449
+      },
+      {
+        "query": "topic_eq",
+        "ms": 309.9016
+      },
+      {
+        "query": "status_eq",
+        "ms": 342.5176
+      },
+      {
+        "query": "topic_eq",
+        "ms": 321.1713
+      },
+      {
+        "query": "citation_top",
+        "ms": 274.4527
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1581
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1501
+      },
+      {
+        "query": "topic_eq",
+        "ms": 277.6835
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3091
+      },
+      {
+        "query": "lang_eq",
+        "ms": 246.624
+      },
+      {
+        "query": "document_read",
+        "ms": 276.1204
+      },
+      {
+        "query": "citation_top",
+        "ms": 254.7482
+      },
+      {
+        "query": "citation_top",
+        "ms": 265.3937
+      },
+      {
+        "query": "lang_eq",
+        "ms": 282.5482
+      },
+      {
+        "query": "type_eq",
+        "ms": 262.18
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.5199
+      },
+      {
+        "query": "document_read",
+        "ms": 263.3213
+      },
+      {
+        "query": "status_eq",
+        "ms": 224.1702
+      },
+      {
+        "query": "topic_eq",
+        "ms": 215.6575
+      },
+      {
+        "query": "oa_eq",
+        "ms": 246.3454
+      },
+      {
+        "query": "type_eq",
+        "ms": 225.0706
+      },
+      {
+        "query": "oa_eq",
+        "ms": 228.2796
+      },
+      {
+        "query": "topic_eq",
+        "ms": 256.413
+      },
+      {
+        "query": "source_group",
+        "ms": 237.384
+      },
+      {
+        "query": "type_eq",
+        "ms": 267.8057
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.293
+      },
+      {
+        "query": "document_read",
+        "ms": 282.3068
+      },
+      {
+        "query": "document_read",
+        "ms": 242.9325
+      },
+      {
+        "query": "citation_top",
+        "ms": 237.1393
+      },
+      {
+        "query": "mixed",
+        "ms": 170.3994
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 771.614900091663
+  },
+  "": {
+    "medians": {
+      "year_eq": 352.7878,
+      "lang_eq": 268.62315,
+      "type_eq": 328.7407,
+      "status_eq": 306.93179999999995,
+      "topic_eq": 299.3215,
+      "source_group": 320.2731,
+      "citation_top": 275.7638,
+      "year_group": 340.51300000000003,
+      "oa_eq": 304.7563,
+      "mixed": 582.6454,
+      "document_read": 350.14155
+    },
+    "samples": {
+      "year_eq": [
+        373.6574,
+        275.1834,
+        356.4657,
+        340.743,
+        373.5248,
+        334.7241,
+        361.1588,
+        358.2481,
+        349.1099,
+        345.6491
+      ],
+      "lang_eq": [
+        287.8986,
+        266.616,
+        242.6693,
+        250.1163,
+        257.755,
+        262.295,
+        270.6303,
+        352.4379,
+        325.0071,
+        339.1709
+      ],
+      "type_eq": [
+        290.0086,
+        293.9277,
+        288.1946,
+        348.7416,
+        322.5394,
+        341.8204,
+        324.4363,
+        335.1502,
+        333.0451,
+        335.9663
+      ],
+      "status_eq": [
+        278.3277,
+        305.4351,
+        262.8208,
+        250.0439,
+        308.4285,
+        330.9072,
+        333.5885,
+        348.7996,
+        334.27,
+        298.4335
+      ],
+      "topic_eq": [
+        310.9319,
+        264.0767,
+        287.7111,
+        263.4041,
+        247.5389,
+        238.4748,
+        348.2396,
+        362.2177,
+        345.9651,
+        345.9113
+      ],
+      "source_group": [
+        327.7803,
+        288.4451,
+        264.1848,
+        268.5528,
+        252.6844,
+        332.7721,
+        339.6042,
+        312.7659,
+        338.967,
+        355.9243
+      ],
+      "citation_top": [
+        284.2588,
+        260.6164,
+        261.8537,
+        267.2688,
+        263.8888,
+        240.4066,
+        350.1834,
+        339.563,
+        345.1351,
+        318.8792
+      ],
+      "year_group": [
+        273.6358,
+        250.9028,
+        352.5314,
+        352.6212,
+        359.4303,
+        326.6291,
+        328.4946,
+        381.6566,
+        355.8485,
+        320.0605
+      ],
+      "oa_eq": [
+        305.0587,
+        296.4787,
+        282.3792,
+        304.4539,
+        235.1155,
+        267.6438,
+        354.961,
+        339.7438,
+        326.1549,
+        335.508
+      ],
+      "mixed": [
+        553.0719,
+        521.9678,
+        443.5213,
+        449.6677,
+        680.2633,
+        625.1959,
+        608.3249,
+        575.1507,
+        590.1401,
+        601.9785
+      ],
+      "document_read": [
+        347.1024,
+        332.4593,
+        256.6699,
+        278.892,
+        272.0383,
+        353.1807,
+        371.1646,
+        386.362,
+        370.0015,
+        372.9687
+      ]
+    },
+    "raw": [
+      {
+        "query": "type_eq",
+        "ms": 290.0086
+      },
+      {
+        "query": "lang_eq",
+        "ms": 287.8986
+      },
+      {
+        "query": "mixed",
+        "ms": 553.0719
+      },
+      {
+        "query": "citation_top",
+        "ms": 284.2588
+      },
+      {
+        "query": "status_eq",
+        "ms": 278.3277
+      },
+      {
+        "query": "year_eq",
+        "ms": 373.6574
+      },
+      {
+        "query": "source_group",
+        "ms": 327.7803
+      },
+      {
+        "query": "document_read",
+        "ms": 347.1024
+      },
+      {
+        "query": "document_read",
+        "ms": 332.4593
+      },
+      {
+        "query": "mixed",
+        "ms": 521.9678
+      },
+      {
+        "query": "year_eq",
+        "ms": 275.1834
+      },
+      {
+        "query": "status_eq",
+        "ms": 305.4351
+      },
+      {
+        "query": "source_group",
+        "ms": 288.4451
+      },
+      {
+        "query": "topic_eq",
+        "ms": 310.9319
+      },
+      {
+        "query": "year_group",
+        "ms": 273.6358
+      },
+      {
+        "query": "topic_eq",
+        "ms": 264.0767
+      },
+      {
+        "query": "topic_eq",
+        "ms": 287.7111
+      },
+      {
+        "query": "oa_eq",
+        "ms": 305.0587
+      },
+      {
+        "query": "oa_eq",
+        "ms": 296.4787
+      },
+      {
+        "query": "type_eq",
+        "ms": 293.9277
+      },
+      {
+        "query": "type_eq",
+        "ms": 288.1946
+      },
+      {
+        "query": "oa_eq",
+        "ms": 282.3792
+      },
+      {
+        "query": "citation_top",
+        "ms": 260.6164
+      },
+      {
+        "query": "source_group",
+        "ms": 264.1848
+      },
+      {
+        "query": "source_group",
+        "ms": 268.5528
+      },
+      {
+        "query": "mixed",
+        "ms": 443.5213
+      },
+      {
+        "query": "status_eq",
+        "ms": 262.8208
+      },
+      {
+        "query": "topic_eq",
+        "ms": 263.4041
+      },
+      {
+        "query": "citation_top",
+        "ms": 261.8537
+      },
+      {
+        "query": "status_eq",
+        "ms": 250.0439
+      },
+      {
+        "query": "source_group",
+        "ms": 252.6844
+      },
+      {
+        "query": "citation_top",
+        "ms": 267.2688
+      },
+      {
+        "query": "document_read",
+        "ms": 256.6699
+      },
+      {
+        "query": "citation_top",
+        "ms": 263.8888
+      },
+      {
+        "query": "year_group",
+        "ms": 250.9028
+      },
+      {
+        "query": "topic_eq",
+        "ms": 247.5389
+      },
+      {
+        "query": "lang_eq",
+        "ms": 266.616
+      },
+      {
+        "query": "document_read",
+        "ms": 278.892
+      },
+      {
+        "query": "oa_eq",
+        "ms": 304.4539
+      },
+      {
+        "query": "mixed",
+        "ms": 449.6677
+      },
+      {
+        "query": "lang_eq",
+        "ms": 242.6693
+      },
+      {
+        "query": "lang_eq",
+        "ms": 250.1163
+      },
+      {
+        "query": "lang_eq",
+        "ms": 257.755
+      },
+      {
+        "query": "citation_top",
+        "ms": 240.4066
+      },
+      {
+        "query": "topic_eq",
+        "ms": 238.4748
+      },
+      {
+        "query": "oa_eq",
+        "ms": 235.1155
+      },
+      {
+        "query": "lang_eq",
+        "ms": 262.295
+      },
+      {
+        "query": "oa_eq",
+        "ms": 267.6438
+      },
+      {
+        "query": "document_read",
+        "ms": 272.0383
+      },
+      {
+        "query": "lang_eq",
+        "ms": 270.6303
+      },
+      {
+        "query": "year_group",
+        "ms": 352.5314
+      },
+      {
+        "query": "year_eq",
+        "ms": 356.4657
+      },
+      {
+        "query": "topic_eq",
+        "ms": 348.2396
+      },
+      {
+        "query": "type_eq",
+        "ms": 348.7416
+      },
+      {
+        "query": "year_group",
+        "ms": 352.6212
+      },
+      {
+        "query": "mixed",
+        "ms": 680.2633
+      },
+      {
+        "query": "year_group",
+        "ms": 359.4303
+      },
+      {
+        "query": "status_eq",
+        "ms": 308.4285
+      },
+      {
+        "query": "status_eq",
+        "ms": 330.9072
+      },
+      {
+        "query": "year_group",
+        "ms": 326.6291
+      },
+      {
+        "query": "document_read",
+        "ms": 353.1807
+      },
+      {
+        "query": "oa_eq",
+        "ms": 354.961
+      },
+      {
+        "query": "year_group",
+        "ms": 328.4946
+      },
+      {
+        "query": "year_eq",
+        "ms": 340.743
+      },
+      {
+        "query": "status_eq",
+        "ms": 333.5885
+      },
+      {
+        "query": "type_eq",
+        "ms": 322.5394
+      },
+      {
+        "query": "citation_top",
+        "ms": 350.1834
+      },
+      {
+        "query": "year_group",
+        "ms": 381.6566
+      },
+      {
+        "query": "citation_top",
+        "ms": 339.563
+      },
+      {
+        "query": "type_eq",
+        "ms": 341.8204
+      },
+      {
+        "query": "document_read",
+        "ms": 371.1646
+      },
+      {
+        "query": "oa_eq",
+        "ms": 339.7438
+      },
+      {
+        "query": "oa_eq",
+        "ms": 326.1549
+      },
+      {
+        "query": "document_read",
+        "ms": 386.362
+      },
+      {
+        "query": "lang_eq",
+        "ms": 352.4379
+      },
+      {
+        "query": "year_eq",
+        "ms": 373.5248
+      },
+      {
+        "query": "mixed",
+        "ms": 625.1959
+      },
+      {
+        "query": "document_read",
+        "ms": 370.0015
+      },
+      {
+        "query": "year_eq",
+        "ms": 334.7241
+      },
+      {
+        "query": "oa_eq",
+        "ms": 335.508
+      },
+      {
+        "query": "status_eq",
+        "ms": 348.7996
+      },
+      {
+        "query": "source_group",
+        "ms": 332.7721
+      },
+      {
+        "query": "status_eq",
+        "ms": 334.27
+      },
+      {
+        "query": "type_eq",
+        "ms": 324.4363
+      },
+      {
+        "query": "year_eq",
+        "ms": 361.1588
+      },
+      {
+        "query": "mixed",
+        "ms": 608.3249
+      },
+      {
+        "query": "source_group",
+        "ms": 339.6042
+      },
+      {
+        "query": "topic_eq",
+        "ms": 362.2177
+      },
+      {
+        "query": "type_eq",
+        "ms": 335.1502
+      },
+      {
+        "query": "year_group",
+        "ms": 355.8485
+      },
+      {
+        "query": "mixed",
+        "ms": 575.1507
+      },
+      {
+        "query": "year_eq",
+        "ms": 358.2481
+      },
+      {
+        "query": "source_group",
+        "ms": 312.7659
+      },
+      {
+        "query": "type_eq",
+        "ms": 333.0451
+      },
+      {
+        "query": "lang_eq",
+        "ms": 325.0071
+      },
+      {
+        "query": "document_read",
+        "ms": 372.9687
+      },
+      {
+        "query": "topic_eq",
+        "ms": 345.9651
+      },
+      {
+        "query": "year_eq",
+        "ms": 349.1099
+      },
+      {
+        "query": "source_group",
+        "ms": 338.967
+      },
+      {
+        "query": "type_eq",
+        "ms": 335.9663
+      },
+      {
+        "query": "citation_top",
+        "ms": 345.1351
+      },
+      {
+        "query": "lang_eq",
+        "ms": 339.1709
+      },
+      {
+        "query": "year_eq",
+        "ms": 345.6491
+      },
+      {
+        "query": "source_group",
+        "ms": 355.9243
+      },
+      {
+        "query": "mixed",
+        "ms": 590.1401
+      },
+      {
+        "query": "citation_top",
+        "ms": 318.8792
+      },
+      {
+        "query": "status_eq",
+        "ms": 298.4335
+      },
+      {
+        "query": "topic_eq",
+        "ms": 345.9113
+      },
+      {
+        "query": "year_group",
+        "ms": 320.0605
+      },
+      {
+        "query": "mixed",
+        "ms": 601.9785
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 389.68129991553724
+  },
+  "citations": {
+    "medians": {
+      "year_eq": 336.22545,
+      "lang_eq": 263.97895,
+      "type_eq": 310.64549999999997,
+      "status_eq": 313.77909999999997,
+      "topic_eq": 293.9144,
+      "source_group": 286.764,
+      "citation_top": 2.1539,
+      "year_group": 305.12715000000003,
+      "oa_eq": 286.8965,
+      "mixed": 25.64545,
+      "document_read": 295.9402
+    },
+    "samples": {
+      "year_eq": [
+        330.3592,
+        319.6415,
+        367.3856,
+        345.5497,
+        342.0917,
+        368.3403,
+        295.5605,
+        235.8905,
+        236.1254,
+        418.4493
+      ],
+      "lang_eq": [
+        329.1426,
+        273.2065,
+        289.0711,
+        250.5054,
+        268.5313,
+        282.6124,
+        254.8009,
+        259.4266,
+        238.4461,
+        241.7002
+      ],
+      "type_eq": [
+        302.483,
+        329.3089,
+        321.7208,
+        259.4067,
+        337.7439,
+        318.808,
+        335.7991,
+        232.761,
+        243.0338,
+        279.2211
+      ],
+      "status_eq": [
+        348.3409,
+        325.2766,
+        321.3845,
+        300.5535,
+        360.4805,
+        298.0654,
+        336.5744,
+        271.9584,
+        306.1737,
+        264.9007
+      ],
+      "topic_eq": [
+        345.4338,
+        324.6147,
+        349.2029,
+        247.6409,
+        278.169,
+        287.7316,
+        267.6176,
+        300.0972,
+        236.558,
+        411.0568
+      ],
+      "source_group": [
+        286.5767,
+        282.9735,
+        286.9513,
+        333.9029,
+        306.0569,
+        267.007,
+        335.1899,
+        327.377,
+        249.2765,
+        240.0635
+      ],
+      "citation_top": [
+        2.6348,
+        2.6469,
+        1.7743,
+        1.841,
+        2.388,
+        2.0103,
+        2.3423,
+        2.0104,
+        2.2974,
+        1.8162
+      ],
+      "year_group": [
+        352.1518,
+        367.2837,
+        295.0445,
+        267.7529,
+        417.567,
+        315.2098,
+        256.2386,
+        316.0624,
+        251.5395,
+        253.1538
+      ],
+      "oa_eq": [
+        300.5907,
+        331.0398,
+        275.2638,
+        289.2056,
+        284.5874,
+        277.9298,
+        344.1052,
+        338.5583,
+        247.7506,
+        236.9317
+      ],
+      "mixed": [
+        27.9878,
+        27.1114,
+        29.6954,
+        26.2663,
+        25.0246,
+        20.2288,
+        21.0853,
+        23.327,
+        27.2229,
+        18.7217
+      ],
+      "document_read": [
+        297.9564,
+        321.9894,
+        318.048,
+        293.924,
+        344.472,
+        289.7838,
+        247.8044,
+        254.1321,
+        270.8685,
+        400.5356
+      ]
+    },
+    "raw": [
+      {
+        "query": "oa_eq",
+        "ms": 300.5907
+      },
+      {
+        "query": "oa_eq",
+        "ms": 331.0398
+      },
+      {
+        "query": "mixed",
+        "ms": 27.9878
+      },
+      {
+        "query": "status_eq",
+        "ms": 348.3409
+      },
+      {
+        "query": "year_group",
+        "ms": 352.1518
+      },
+      {
+        "query": "topic_eq",
+        "ms": 345.4338
+      },
+      {
+        "query": "topic_eq",
+        "ms": 324.6147
+      },
+      {
+        "query": "status_eq",
+        "ms": 325.2766
+      },
+      {
+        "query": "year_eq",
+        "ms": 330.3592
+      },
+      {
+        "query": "status_eq",
+        "ms": 321.3845
+      },
+      {
+        "query": "year_group",
+        "ms": 367.2837
+      },
+      {
+        "query": "lang_eq",
+        "ms": 329.1426
+      },
+      {
+        "query": "mixed",
+        "ms": 27.1114
+      },
+      {
+        "query": "year_eq",
+        "ms": 319.6415
+      },
+      {
+        "query": "year_eq",
+        "ms": 367.3856
+      },
+      {
+        "query": "topic_eq",
+        "ms": 349.2029
+      },
+      {
+        "query": "mixed",
+        "ms": 29.6954
+      },
+      {
+        "query": "year_eq",
+        "ms": 345.5497
+      },
+      {
+        "query": "type_eq",
+        "ms": 302.483
+      },
+      {
+        "query": "lang_eq",
+        "ms": 273.2065
+      },
+      {
+        "query": "status_eq",
+        "ms": 300.5535
+      },
+      {
+        "query": "year_group",
+        "ms": 295.0445
+      },
+      {
+        "query": "year_group",
+        "ms": 267.7529
+      },
+      {
+        "query": "topic_eq",
+        "ms": 247.6409
+      },
+      {
+        "query": "source_group",
+        "ms": 286.5767
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.6348
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.6469
+      },
+      {
+        "query": "year_group",
+        "ms": 417.567
+      },
+      {
+        "query": "mixed",
+        "ms": 26.2663
+      },
+      {
+        "query": "type_eq",
+        "ms": 329.3089
+      },
+      {
+        "query": "type_eq",
+        "ms": 321.7208
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7743
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.841
+      },
+      {
+        "query": "year_eq",
+        "ms": 342.0917
+      },
+      {
+        "query": "year_eq",
+        "ms": 368.3403
+      },
+      {
+        "query": "status_eq",
+        "ms": 360.4805
+      },
+      {
+        "query": "source_group",
+        "ms": 282.9735
+      },
+      {
+        "query": "mixed",
+        "ms": 25.0246
+      },
+      {
+        "query": "lang_eq",
+        "ms": 289.0711
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.388
+      },
+      {
+        "query": "document_read",
+        "ms": 297.9564
+      },
+      {
+        "query": "mixed",
+        "ms": 20.2288
+      },
+      {
+        "query": "source_group",
+        "ms": 286.9513
+      },
+      {
+        "query": "oa_eq",
+        "ms": 275.2638
+      },
+      {
+        "query": "lang_eq",
+        "ms": 250.5054
+      },
+      {
+        "query": "mixed",
+        "ms": 21.0853
+      },
+      {
+        "query": "mixed",
+        "ms": 23.327
+      },
+      {
+        "query": "lang_eq",
+        "ms": 268.5313
+      },
+      {
+        "query": "type_eq",
+        "ms": 259.4067
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0103
+      },
+      {
+        "query": "document_read",
+        "ms": 321.9894
+      },
+      {
+        "query": "source_group",
+        "ms": 333.9029
+      },
+      {
+        "query": "source_group",
+        "ms": 306.0569
+      },
+      {
+        "query": "topic_eq",
+        "ms": 278.169
+      },
+      {
+        "query": "topic_eq",
+        "ms": 287.7316
+      },
+      {
+        "query": "document_read",
+        "ms": 318.048
+      },
+      {
+        "query": "topic_eq",
+        "ms": 267.6176
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3423
+      },
+      {
+        "query": "status_eq",
+        "ms": 298.0654
+      },
+      {
+        "query": "lang_eq",
+        "ms": 282.6124
+      },
+      {
+        "query": "source_group",
+        "ms": 267.007
+      },
+      {
+        "query": "document_read",
+        "ms": 293.924
+      },
+      {
+        "query": "year_eq",
+        "ms": 295.5605
+      },
+      {
+        "query": "document_read",
+        "ms": 344.472
+      },
+      {
+        "query": "topic_eq",
+        "ms": 300.0972
+      },
+      {
+        "query": "source_group",
+        "ms": 335.1899
+      },
+      {
+        "query": "status_eq",
+        "ms": 336.5744
+      },
+      {
+        "query": "year_group",
+        "ms": 315.2098
+      },
+      {
+        "query": "oa_eq",
+        "ms": 289.2056
+      },
+      {
+        "query": "type_eq",
+        "ms": 337.7439
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0104
+      },
+      {
+        "query": "type_eq",
+        "ms": 318.808
+      },
+      {
+        "query": "type_eq",
+        "ms": 335.7991
+      },
+      {
+        "query": "oa_eq",
+        "ms": 284.5874
+      },
+      {
+        "query": "document_read",
+        "ms": 289.7838
+      },
+      {
+        "query": "status_eq",
+        "ms": 271.9584
+      },
+      {
+        "query": "lang_eq",
+        "ms": 254.8009
+      },
+      {
+        "query": "oa_eq",
+        "ms": 277.9298
+      },
+      {
+        "query": "oa_eq",
+        "ms": 344.1052
+      },
+      {
+        "query": "source_group",
+        "ms": 327.377
+      },
+      {
+        "query": "oa_eq",
+        "ms": 338.5583
+      },
+      {
+        "query": "status_eq",
+        "ms": 306.1737
+      },
+      {
+        "query": "lang_eq",
+        "ms": 259.4266
+      },
+      {
+        "query": "year_group",
+        "ms": 256.2386
+      },
+      {
+        "query": "document_read",
+        "ms": 247.8044
+      },
+      {
+        "query": "year_eq",
+        "ms": 235.8905
+      },
+      {
+        "query": "type_eq",
+        "ms": 232.761
+      },
+      {
+        "query": "year_group",
+        "ms": 316.0624
+      },
+      {
+        "query": "mixed",
+        "ms": 27.2229
+      },
+      {
+        "query": "source_group",
+        "ms": 249.2765
+      },
+      {
+        "query": "lang_eq",
+        "ms": 238.4461
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.2974
+      },
+      {
+        "query": "status_eq",
+        "ms": 264.9007
+      },
+      {
+        "query": "lang_eq",
+        "ms": 241.7002
+      },
+      {
+        "query": "oa_eq",
+        "ms": 247.7506
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8162
+      },
+      {
+        "query": "type_eq",
+        "ms": 243.0338
+      },
+      {
+        "query": "oa_eq",
+        "ms": 236.9317
+      },
+      {
+        "query": "year_eq",
+        "ms": 236.1254
+      },
+      {
+        "query": "topic_eq",
+        "ms": 236.558
+      },
+      {
+        "query": "mixed",
+        "ms": 18.7217
+      },
+      {
+        "query": "source_group",
+        "ms": 240.0635
+      },
+      {
+        "query": "year_group",
+        "ms": 251.5395
+      },
+      {
+        "query": "document_read",
+        "ms": 254.1321
+      },
+      {
+        "query": "year_group",
+        "ms": 253.1538
+      },
+      {
+        "query": "document_read",
+        "ms": 270.8685
+      },
+      {
+        "query": "type_eq",
+        "ms": 279.2211
+      },
+      {
+        "query": "document_read",
+        "ms": 400.5356
+      },
+      {
+        "query": "topic_eq",
+        "ms": 411.0568
+      },
+      {
+        "query": "year_eq",
+        "ms": 418.4493
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 853.7098000524566
+  },
+  "field,kind,year": {
+    "medians": {
+      "year_eq": 1.30205,
+      "lang_eq": 247.48095,
+      "type_eq": 1.34545,
+      "status_eq": 261.73055,
+      "topic_eq": 0.95625,
+      "source_group": 265.66020000000003,
+      "citation_top": 268.9756,
+      "year_group": 2.4695,
+      "oa_eq": 245.9838,
+      "mixed": 184.3615,
+      "document_read": 17.9574
+    },
+    "samples": {
+      "year_eq": [
+        1.4938,
+        1.8627,
+        1.6649,
+        1.0635,
+        2.0677,
+        1.0534,
+        2.2502,
+        1.1103,
+        1.089,
+        0.9512
+      ],
+      "lang_eq": [
+        241.7772,
+        353.3107,
+        343.5094,
+        293.9256,
+        257.5633,
+        226.995,
+        227.5076,
+        250.6701,
+        239.7039,
+        244.2918
+      ],
+      "type_eq": [
+        1.3581,
+        1.3568,
+        1.3341,
+        1.6235,
+        1.4034,
+        0.817,
+        1.3794,
+        1.0859,
+        0.8306,
+        0.9454
+      ],
+      "status_eq": [
+        340.2994,
+        241.6286,
+        270.9312,
+        273.1996,
+        268.8783,
+        244.2275,
+        239.7449,
+        268.7429,
+        254.7182,
+        246.9516
+      ],
+      "topic_eq": [
+        1.4417,
+        1.1586,
+        0.9287,
+        0.8529,
+        0.8338,
+        0.8336,
+        1.0729,
+        0.9838,
+        0.9949,
+        0.8425
+      ],
+      "source_group": [
+        235.2981,
+        286.102,
+        270.3754,
+        292.3912,
+        271.8414,
+        238.8869,
+        260.945,
+        250.1128,
+        243.5971,
+        273.5458
+      ],
+      "citation_top": [
+        280.0913,
+        294.4479,
+        353.6481,
+        293.1876,
+        249.1714,
+        256.0309,
+        230.8573,
+        246.1038,
+        277.8257,
+        260.1255
+      ],
+      "year_group": [
+        2.5449,
+        2.3941,
+        3.3483,
+        2.2045,
+        2.9139,
+        2.3176,
+        3.2474,
+        1.9776,
+        2.6115,
+        2.0587
+      ],
+      "oa_eq": [
+        245.8829,
+        246.0847,
+        233.7114,
+        231.9173,
+        242.2567,
+        259.3339,
+        251.7198,
+        295.5311,
+        247.1223,
+        233.3883
+      ],
+      "mixed": [
+        184.782,
+        236.7188,
+        209.585,
+        186.3418,
+        199.9082,
+        179.076,
+        169.7907,
+        171.7321,
+        182.3314,
+        183.941
+      ],
+      "document_read": [
+        24.4969,
+        20.7586,
+        18.0807,
+        17.8341,
+        16.9733,
+        16.0636,
+        15.8685,
+        21.7779,
+        20.902,
+        17.8022
+      ]
+    },
+    "raw": [
+      {
+        "query": "lang_eq",
+        "ms": 241.7772
+      },
+      {
+        "query": "source_group",
+        "ms": 235.2981
+      },
+      {
+        "query": "citation_top",
+        "ms": 280.0913
+      },
+      {
+        "query": "mixed",
+        "ms": 184.782
+      },
+      {
+        "query": "citation_top",
+        "ms": 294.4479
+      },
+      {
+        "query": "document_read",
+        "ms": 24.4969
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.4417
+      },
+      {
+        "query": "lang_eq",
+        "ms": 353.3107
+      },
+      {
+        "query": "lang_eq",
+        "ms": 343.5094
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.3581
+      },
+      {
+        "query": "status_eq",
+        "ms": 340.2994
+      },
+      {
+        "query": "mixed",
+        "ms": 236.7188
+      },
+      {
+        "query": "lang_eq",
+        "ms": 293.9256
+      },
+      {
+        "query": "source_group",
+        "ms": 286.102
+      },
+      {
+        "query": "year_group",
+        "ms": 2.5449
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1586
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.4938
+      },
+      {
+        "query": "citation_top",
+        "ms": 353.6481
+      },
+      {
+        "query": "year_group",
+        "ms": 2.3941
+      },
+      {
+        "query": "source_group",
+        "ms": 270.3754
+      },
+      {
+        "query": "source_group",
+        "ms": 292.3912
+      },
+      {
+        "query": "mixed",
+        "ms": 209.585
+      },
+      {
+        "query": "mixed",
+        "ms": 186.3418
+      },
+      {
+        "query": "status_eq",
+        "ms": 241.6286
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.3568
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.3341
+      },
+      {
+        "query": "year_group",
+        "ms": 3.3483
+      },
+      {
+        "query": "year_group",
+        "ms": 2.2045
+      },
+      {
+        "query": "document_read",
+        "ms": 20.7586
+      },
+      {
+        "query": "document_read",
+        "ms": 18.0807
+      },
+      {
+        "query": "status_eq",
+        "ms": 270.9312
+      },
+      {
+        "query": "mixed",
+        "ms": 199.9082
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.8627
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.6649
+      },
+      {
+        "query": "source_group",
+        "ms": 271.8414
+      },
+      {
+        "query": "year_group",
+        "ms": 2.9139
+      },
+      {
+        "query": "citation_top",
+        "ms": 293.1876
+      },
+      {
+        "query": "document_read",
+        "ms": 17.8341
+      },
+      {
+        "query": "document_read",
+        "ms": 16.9733
+      },
+      {
+        "query": "status_eq",
+        "ms": 273.1996
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.6235
+      },
+      {
+        "query": "status_eq",
+        "ms": 268.8783
+      },
+      {
+        "query": "lang_eq",
+        "ms": 257.5633
+      },
+      {
+        "query": "lang_eq",
+        "ms": 226.995
+      },
+      {
+        "query": "lang_eq",
+        "ms": 227.5076
+      },
+      {
+        "query": "year_group",
+        "ms": 2.3176
+      },
+      {
+        "query": "citation_top",
+        "ms": 249.1714
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9287
+      },
+      {
+        "query": "year_group",
+        "ms": 3.2474
+      },
+      {
+        "query": "source_group",
+        "ms": 238.8869
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0635
+      },
+      {
+        "query": "oa_eq",
+        "ms": 245.8829
+      },
+      {
+        "query": "status_eq",
+        "ms": 244.2275
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.4034
+      },
+      {
+        "query": "mixed",
+        "ms": 179.076
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8529
+      },
+      {
+        "query": "citation_top",
+        "ms": 256.0309
+      },
+      {
+        "query": "lang_eq",
+        "ms": 250.6701
+      },
+      {
+        "query": "year_eq",
+        "ms": 2.0677
+      },
+      {
+        "query": "citation_top",
+        "ms": 230.8573
+      },
+      {
+        "query": "lang_eq",
+        "ms": 239.7039
+      },
+      {
+        "query": "status_eq",
+        "ms": 239.7449
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8338
+      },
+      {
+        "query": "oa_eq",
+        "ms": 246.0847
+      },
+      {
+        "query": "year_group",
+        "ms": 1.9776
+      },
+      {
+        "query": "source_group",
+        "ms": 260.945
+      },
+      {
+        "query": "status_eq",
+        "ms": 268.7429
+      },
+      {
+        "query": "source_group",
+        "ms": 250.1128
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8336
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.817
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.7114
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0534
+      },
+      {
+        "query": "oa_eq",
+        "ms": 231.9173
+      },
+      {
+        "query": "source_group",
+        "ms": 243.5971
+      },
+      {
+        "query": "mixed",
+        "ms": 169.7907
+      },
+      {
+        "query": "citation_top",
+        "ms": 246.1038
+      },
+      {
+        "query": "document_read",
+        "ms": 16.0636
+      },
+      {
+        "query": "document_read",
+        "ms": 15.8685
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.3794
+      },
+      {
+        "query": "document_read",
+        "ms": 21.7779
+      },
+      {
+        "query": "source_group",
+        "ms": 273.5458
+      },
+      {
+        "query": "document_read",
+        "ms": 20.902
+      },
+      {
+        "query": "year_eq",
+        "ms": 2.2502
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6115
+      },
+      {
+        "query": "status_eq",
+        "ms": 254.7182
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0859
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1103
+      },
+      {
+        "query": "mixed",
+        "ms": 171.7321
+      },
+      {
+        "query": "oa_eq",
+        "ms": 242.2567
+      },
+      {
+        "query": "oa_eq",
+        "ms": 259.3339
+      },
+      {
+        "query": "document_read",
+        "ms": 17.8022
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0729
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9838
+      },
+      {
+        "query": "citation_top",
+        "ms": 277.8257
+      },
+      {
+        "query": "lang_eq",
+        "ms": 244.2918
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.089
+      },
+      {
+        "query": "year_eq",
+        "ms": 0.9512
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.8306
+      },
+      {
+        "query": "status_eq",
+        "ms": 246.9516
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9454
+      },
+      {
+        "query": "oa_eq",
+        "ms": 251.7198
+      },
+      {
+        "query": "mixed",
+        "ms": 182.3314
+      },
+      {
+        "query": "citation_top",
+        "ms": 260.1255
+      },
+      {
+        "query": "oa_eq",
+        "ms": 295.5311
+      },
+      {
+        "query": "oa_eq",
+        "ms": 247.1223
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9949
+      },
+      {
+        "query": "year_group",
+        "ms": 2.0587
+      },
+      {
+        "query": "mixed",
+        "ms": 183.941
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.3883
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8425
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 1242.648100014776
+  },
+  "oa": {
+    "medians": {
+      "year_eq": 280.50225,
+      "lang_eq": 258.60935,
+      "type_eq": 269.1458,
+      "status_eq": 277.47635,
+      "topic_eq": 253.57639999999998,
+      "source_group": 259.33705,
+      "citation_top": 266.6259,
+      "year_group": 279.06265,
+      "oa_eq": 0.9876,
+      "mixed": 469.25660000000005,
+      "document_read": 275.72555
+    },
+    "samples": {
+      "year_eq": [
+        288.1076,
+        300.9451,
+        295.575,
+        286.1348,
+        267.6207,
+        332.0796,
+        274.8697,
+        222.2222,
+        268.3743,
+        260.3963
+      ],
+      "lang_eq": [
+        233.6308,
+        288.0715,
+        301.946,
+        274.0818,
+        240.6111,
+        237.6259,
+        265.0611,
+        334.1192,
+        252.1576,
+        247.7257
+      ],
+      "type_eq": [
+        312.3237,
+        284.1513,
+        294.7415,
+        229.5494,
+        318.3602,
+        323.5632,
+        252.2205,
+        253.5431,
+        254.1403,
+        250.352
+      ],
+      "status_eq": [
+        273.2475,
+        271.1073,
+        334.5355,
+        281.7052,
+        314.8185,
+        283.2321,
+        246.0755,
+        257.6861,
+        287.612,
+        252.7428
+      ],
+      "topic_eq": [
+        252.4939,
+        318.621,
+        260.294,
+        245.3203,
+        232.7947,
+        239.1356,
+        249.1097,
+        268.9809,
+        271.3458,
+        254.6589
+      ],
+      "source_group": [
+        315.7981,
+        323.7922,
+        346.1325,
+        296.9083,
+        244.4999,
+        238.5823,
+        244.8124,
+        257.2205,
+        261.4536,
+        252.0466
+      ],
+      "citation_top": [
+        320.712,
+        297.5852,
+        274.9349,
+        263.0051,
+        266.7429,
+        228.1219,
+        258.4964,
+        316.4954,
+        266.5089,
+        249.179
+      ],
+      "year_group": [
+        303.2097,
+        314.1846,
+        283.348,
+        356.7956,
+        257.5297,
+        285.5606,
+        266.9121,
+        273.6888,
+        274.7773,
+        242.2821
+      ],
+      "oa_eq": [
+        1.1141,
+        2.2611,
+        1.3565,
+        1.2445,
+        1.0604,
+        0.8469,
+        0.8871,
+        0.9148,
+        0.8286,
+        0.8364
+      ],
+      "mixed": [
+        468.1539,
+        512.8104,
+        497.0512,
+        470.3593,
+        399.3856,
+        481.6109,
+        396.8877,
+        514.8581,
+        427.4319,
+        434.7665
+      ],
+      "document_read": [
+        324.6483,
+        256.8442,
+        260.2715,
+        275.5071,
+        276.4469,
+        269.5082,
+        289.7334,
+        282.5863,
+        275.944,
+        265.8199
+      ]
+    },
+    "raw": [
+      {
+        "query": "year_group",
+        "ms": 303.2097
+      },
+      {
+        "query": "year_eq",
+        "ms": 288.1076
+      },
+      {
+        "query": "type_eq",
+        "ms": 312.3237
+      },
+      {
+        "query": "type_eq",
+        "ms": 284.1513
+      },
+      {
+        "query": "status_eq",
+        "ms": 273.2475
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.1141
+      },
+      {
+        "query": "lang_eq",
+        "ms": 233.6308
+      },
+      {
+        "query": "source_group",
+        "ms": 315.7981
+      },
+      {
+        "query": "mixed",
+        "ms": 468.1539
+      },
+      {
+        "query": "source_group",
+        "ms": 323.7922
+      },
+      {
+        "query": "year_group",
+        "ms": 314.1846
+      },
+      {
+        "query": "mixed",
+        "ms": 512.8104
+      },
+      {
+        "query": "topic_eq",
+        "ms": 252.4939
+      },
+      {
+        "query": "citation_top",
+        "ms": 320.712
+      },
+      {
+        "query": "mixed",
+        "ms": 497.0512
+      },
+      {
+        "query": "year_group",
+        "ms": 283.348
+      },
+      {
+        "query": "status_eq",
+        "ms": 271.1073
+      },
+      {
+        "query": "topic_eq",
+        "ms": 318.621
+      },
+      {
+        "query": "oa_eq",
+        "ms": 2.2611
+      },
+      {
+        "query": "status_eq",
+        "ms": 334.5355
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.3565
+      },
+      {
+        "query": "citation_top",
+        "ms": 297.5852
+      },
+      {
+        "query": "year_eq",
+        "ms": 300.9451
+      },
+      {
+        "query": "year_eq",
+        "ms": 295.575
+      },
+      {
+        "query": "citation_top",
+        "ms": 274.9349
+      },
+      {
+        "query": "topic_eq",
+        "ms": 260.294
+      },
+      {
+        "query": "year_eq",
+        "ms": 286.1348
+      },
+      {
+        "query": "year_eq",
+        "ms": 267.6207
+      },
+      {
+        "query": "document_read",
+        "ms": 324.6483
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.2445
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.0604
+      },
+      {
+        "query": "source_group",
+        "ms": 346.1325
+      },
+      {
+        "query": "year_eq",
+        "ms": 332.0796
+      },
+      {
+        "query": "lang_eq",
+        "ms": 288.0715
+      },
+      {
+        "query": "citation_top",
+        "ms": 263.0051
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.8469
+      },
+      {
+        "query": "year_eq",
+        "ms": 274.8697
+      },
+      {
+        "query": "source_group",
+        "ms": 296.9083
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.8871
+      },
+      {
+        "query": "document_read",
+        "ms": 256.8442
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.9148
+      },
+      {
+        "query": "lang_eq",
+        "ms": 301.946
+      },
+      {
+        "query": "type_eq",
+        "ms": 294.7415
+      },
+      {
+        "query": "mixed",
+        "ms": 470.3593
+      },
+      {
+        "query": "lang_eq",
+        "ms": 274.0818
+      },
+      {
+        "query": "document_read",
+        "ms": 260.2715
+      },
+      {
+        "query": "topic_eq",
+        "ms": 245.3203
+      },
+      {
+        "query": "citation_top",
+        "ms": 266.7429
+      },
+      {
+        "query": "year_group",
+        "ms": 356.7956
+      },
+      {
+        "query": "status_eq",
+        "ms": 281.7052
+      },
+      {
+        "query": "status_eq",
+        "ms": 314.8185
+      },
+      {
+        "query": "document_read",
+        "ms": 275.5071
+      },
+      {
+        "query": "topic_eq",
+        "ms": 232.7947
+      },
+      {
+        "query": "mixed",
+        "ms": 399.3856
+      },
+      {
+        "query": "citation_top",
+        "ms": 228.1219
+      },
+      {
+        "query": "type_eq",
+        "ms": 229.5494
+      },
+      {
+        "query": "topic_eq",
+        "ms": 239.1356
+      },
+      {
+        "query": "source_group",
+        "ms": 244.4999
+      },
+      {
+        "query": "year_eq",
+        "ms": 222.2222
+      },
+      {
+        "query": "source_group",
+        "ms": 238.5823
+      },
+      {
+        "query": "mixed",
+        "ms": 481.6109
+      },
+      {
+        "query": "source_group",
+        "ms": 244.8124
+      },
+      {
+        "query": "lang_eq",
+        "ms": 240.6111
+      },
+      {
+        "query": "citation_top",
+        "ms": 258.4964
+      },
+      {
+        "query": "lang_eq",
+        "ms": 237.6259
+      },
+      {
+        "query": "mixed",
+        "ms": 396.8877
+      },
+      {
+        "query": "topic_eq",
+        "ms": 249.1097
+      },
+      {
+        "query": "year_group",
+        "ms": 257.5297
+      },
+      {
+        "query": "lang_eq",
+        "ms": 265.0611
+      },
+      {
+        "query": "mixed",
+        "ms": 514.8581
+      },
+      {
+        "query": "type_eq",
+        "ms": 318.3602
+      },
+      {
+        "query": "type_eq",
+        "ms": 323.5632
+      },
+      {
+        "query": "lang_eq",
+        "ms": 334.1192
+      },
+      {
+        "query": "status_eq",
+        "ms": 283.2321
+      },
+      {
+        "query": "type_eq",
+        "ms": 252.2205
+      },
+      {
+        "query": "lang_eq",
+        "ms": 252.1576
+      },
+      {
+        "query": "status_eq",
+        "ms": 246.0755
+      },
+      {
+        "query": "source_group",
+        "ms": 257.2205
+      },
+      {
+        "query": "citation_top",
+        "ms": 316.4954
+      },
+      {
+        "query": "year_group",
+        "ms": 285.5606
+      },
+      {
+        "query": "year_group",
+        "ms": 266.9121
+      },
+      {
+        "query": "document_read",
+        "ms": 276.4469
+      },
+      {
+        "query": "year_eq",
+        "ms": 268.3743
+      },
+      {
+        "query": "year_eq",
+        "ms": 260.3963
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.8286
+      },
+      {
+        "query": "document_read",
+        "ms": 269.5082
+      },
+      {
+        "query": "type_eq",
+        "ms": 253.5431
+      },
+      {
+        "query": "type_eq",
+        "ms": 254.1403
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.8364
+      },
+      {
+        "query": "status_eq",
+        "ms": 257.6861
+      },
+      {
+        "query": "mixed",
+        "ms": 427.4319
+      },
+      {
+        "query": "citation_top",
+        "ms": 266.5089
+      },
+      {
+        "query": "document_read",
+        "ms": 289.7334
+      },
+      {
+        "query": "year_group",
+        "ms": 273.6888
+      },
+      {
+        "query": "status_eq",
+        "ms": 287.612
+      },
+      {
+        "query": "document_read",
+        "ms": 282.5863
+      },
+      {
+        "query": "year_group",
+        "ms": 274.7773
+      },
+      {
+        "query": "source_group",
+        "ms": 261.4536
+      },
+      {
+        "query": "topic_eq",
+        "ms": 268.9809
+      },
+      {
+        "query": "topic_eq",
+        "ms": 271.3458
+      },
+      {
+        "query": "topic_eq",
+        "ms": 254.6589
+      },
+      {
+        "query": "document_read",
+        "ms": 275.944
+      },
+      {
+        "query": "type_eq",
+        "ms": 250.352
+      },
+      {
+        "query": "citation_top",
+        "ms": 249.179
+      },
+      {
+        "query": "document_read",
+        "ms": 265.8199
+      },
+      {
+        "query": "source_group",
+        "ms": 252.0466
+      },
+      {
+        "query": "year_group",
+        "ms": 242.2821
+      },
+      {
+        "query": "lang_eq",
+        "ms": 247.7257
+      },
+      {
+        "query": "mixed",
+        "ms": 434.7665
+      },
+      {
+        "query": "status_eq",
+        "ms": 252.7428
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 590.5925999395549
+  },
+  "citations,field,year": {
+    "medians": {
+      "year_eq": 1.1686999999999999,
+      "lang_eq": 254.76934999999997,
+      "type_eq": 267.72505,
+      "status_eq": 256.2741,
+      "topic_eq": 1.04365,
+      "source_group": 257.26395,
+      "citation_top": 2.31255,
+      "year_group": 2.06165,
+      "oa_eq": 254.74509999999998,
+      "mixed": 1.28375,
+      "document_read": 17.6344
+    },
+    "samples": {
+      "year_eq": [
+        1.4331,
+        1.2891,
+        1.3867,
+        1.1535,
+        1.0064,
+        1.0815,
+        0.9321,
+        1.1506,
+        1.1839,
+        1.7725
+      ],
+      "lang_eq": [
+        260.1643,
+        241.6037,
+        257.9124,
+        251.2752,
+        253.8113,
+        252.3477,
+        235.5215,
+        255.7274,
+        324.1848,
+        319.045
+      ],
+      "type_eq": [
+        278.5045,
+        250.7634,
+        262.9124,
+        272.5377,
+        250.8249,
+        244.9637,
+        251.8094,
+        355.7218,
+        343.1031,
+        289.8174
+      ],
+      "status_eq": [
+        258.5367,
+        267.4456,
+        254.0115,
+        253.6738,
+        249.8733,
+        246.3511,
+        253.394,
+        348.4828,
+        303.8266,
+        276.6845
+      ],
+      "topic_eq": [
+        1.0435,
+        0.9139,
+        1.1474,
+        1.1124,
+        1.0438,
+        1.0818,
+        0.9066,
+        0.9336,
+        0.8083,
+        1.4547
+      ],
+      "source_group": [
+        252.2841,
+        248.3633,
+        239.973,
+        256.2194,
+        257.9135,
+        256.6144,
+        275.622,
+        278.0679,
+        321.7402,
+        348.6553
+      ],
+      "citation_top": [
+        2.2938,
+        1.9785,
+        2.4587,
+        1.7997,
+        2.3313,
+        2.3454,
+        2.2051,
+        2.4732,
+        2.2242,
+        2.8808
+      ],
+      "year_group": [
+        2.0525,
+        1.9387,
+        2.0708,
+        2.7097,
+        2.6121,
+        3.3669,
+        2.0371,
+        1.8203,
+        1.7925,
+        2.504
+      ],
+      "oa_eq": [
+        263.338,
+        261.3357,
+        251.6702,
+        243.9451,
+        255.8626,
+        253.6276,
+        248.1307,
+        273.1329,
+        251.5544,
+        263.0921
+      ],
+      "mixed": [
+        1.4477,
+        1.2984,
+        1.122,
+        1.4215,
+        1.4278,
+        1.2193,
+        1.2691,
+        1.079,
+        1.1303,
+        2.0855
+      ],
+      "document_read": [
+        21.8849,
+        16.9621,
+        16.3952,
+        16.9122,
+        16.684,
+        18.3067,
+        18.4312,
+        16.5203,
+        26.1064,
+        24.5103
+      ]
+    },
+    "raw": [
+      {
+        "query": "mixed",
+        "ms": 1.4477
+      },
+      {
+        "query": "type_eq",
+        "ms": 278.5045
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.2938
+      },
+      {
+        "query": "document_read",
+        "ms": 21.8849
+      },
+      {
+        "query": "type_eq",
+        "ms": 250.7634
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.4331
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.2891
+      },
+      {
+        "query": "oa_eq",
+        "ms": 263.338
+      },
+      {
+        "query": "source_group",
+        "ms": 252.2841
+      },
+      {
+        "query": "mixed",
+        "ms": 1.2984
+      },
+      {
+        "query": "mixed",
+        "ms": 1.122
+      },
+      {
+        "query": "source_group",
+        "ms": 248.3633
+      },
+      {
+        "query": "document_read",
+        "ms": 16.9621
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.9785
+      },
+      {
+        "query": "source_group",
+        "ms": 239.973
+      },
+      {
+        "query": "year_group",
+        "ms": 2.0525
+      },
+      {
+        "query": "source_group",
+        "ms": 256.2194
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0435
+      },
+      {
+        "query": "type_eq",
+        "ms": 262.9124
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9139
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4587
+      },
+      {
+        "query": "status_eq",
+        "ms": 258.5367
+      },
+      {
+        "query": "year_group",
+        "ms": 1.9387
+      },
+      {
+        "query": "document_read",
+        "ms": 16.3952
+      },
+      {
+        "query": "year_group",
+        "ms": 2.0708
+      },
+      {
+        "query": "source_group",
+        "ms": 257.9135
+      },
+      {
+        "query": "document_read",
+        "ms": 16.9122
+      },
+      {
+        "query": "mixed",
+        "ms": 1.4215
+      },
+      {
+        "query": "document_read",
+        "ms": 16.684
+      },
+      {
+        "query": "oa_eq",
+        "ms": 261.3357
+      },
+      {
+        "query": "oa_eq",
+        "ms": 251.6702
+      },
+      {
+        "query": "lang_eq",
+        "ms": 260.1643
+      },
+      {
+        "query": "status_eq",
+        "ms": 267.4456
+      },
+      {
+        "query": "lang_eq",
+        "ms": 241.6037
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7997
+      },
+      {
+        "query": "source_group",
+        "ms": 256.6144
+      },
+      {
+        "query": "lang_eq",
+        "ms": 257.9124
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1474
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3313
+      },
+      {
+        "query": "document_read",
+        "ms": 18.3067
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3454
+      },
+      {
+        "query": "year_group",
+        "ms": 2.7097
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.2051
+      },
+      {
+        "query": "lang_eq",
+        "ms": 251.2752
+      },
+      {
+        "query": "lang_eq",
+        "ms": 253.8113
+      },
+      {
+        "query": "year_group",
+        "ms": 2.6121
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.3867
+      },
+      {
+        "query": "status_eq",
+        "ms": 254.0115
+      },
+      {
+        "query": "mixed",
+        "ms": 1.4278
+      },
+      {
+        "query": "document_read",
+        "ms": 18.4312
+      },
+      {
+        "query": "type_eq",
+        "ms": 272.5377
+      },
+      {
+        "query": "lang_eq",
+        "ms": 252.3477
+      },
+      {
+        "query": "source_group",
+        "ms": 275.622
+      },
+      {
+        "query": "year_group",
+        "ms": 3.3669
+      },
+      {
+        "query": "status_eq",
+        "ms": 253.6738
+      },
+      {
+        "query": "mixed",
+        "ms": 1.2193
+      },
+      {
+        "query": "type_eq",
+        "ms": 250.8249
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1535
+      },
+      {
+        "query": "status_eq",
+        "ms": 249.8733
+      },
+      {
+        "query": "type_eq",
+        "ms": 244.9637
+      },
+      {
+        "query": "mixed",
+        "ms": 1.2691
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0064
+      },
+      {
+        "query": "oa_eq",
+        "ms": 243.9451
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4732
+      },
+      {
+        "query": "status_eq",
+        "ms": 246.3511
+      },
+      {
+        "query": "oa_eq",
+        "ms": 255.8626
+      },
+      {
+        "query": "lang_eq",
+        "ms": 235.5215
+      },
+      {
+        "query": "year_group",
+        "ms": 2.0371
+      },
+      {
+        "query": "year_group",
+        "ms": 1.8203
+      },
+      {
+        "query": "oa_eq",
+        "ms": 253.6276
+      },
+      {
+        "query": "year_group",
+        "ms": 1.7925
+      },
+      {
+        "query": "oa_eq",
+        "ms": 248.1307
+      },
+      {
+        "query": "oa_eq",
+        "ms": 273.1329
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1124
+      },
+      {
+        "query": "document_read",
+        "ms": 16.5203
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0438
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0818
+      },
+      {
+        "query": "oa_eq",
+        "ms": 251.5544
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9066
+      },
+      {
+        "query": "mixed",
+        "ms": 1.079
+      },
+      {
+        "query": "type_eq",
+        "ms": 251.8094
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.0815
+      },
+      {
+        "query": "year_eq",
+        "ms": 0.9321
+      },
+      {
+        "query": "lang_eq",
+        "ms": 255.7274
+      },
+      {
+        "query": "source_group",
+        "ms": 278.0679
+      },
+      {
+        "query": "status_eq",
+        "ms": 253.394
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1506
+      },
+      {
+        "query": "mixed",
+        "ms": 1.1303
+      },
+      {
+        "query": "oa_eq",
+        "ms": 263.0921
+      },
+      {
+        "query": "status_eq",
+        "ms": 348.4828
+      },
+      {
+        "query": "document_read",
+        "ms": 26.1064
+      },
+      {
+        "query": "source_group",
+        "ms": 321.7402
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.2242
+      },
+      {
+        "query": "lang_eq",
+        "ms": 324.1848
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9336
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8083
+      },
+      {
+        "query": "source_group",
+        "ms": 348.6553
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.1839
+      },
+      {
+        "query": "lang_eq",
+        "ms": 319.045
+      },
+      {
+        "query": "document_read",
+        "ms": 24.5103
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.4547
+      },
+      {
+        "query": "type_eq",
+        "ms": 355.7218
+      },
+      {
+        "query": "type_eq",
+        "ms": 343.1031
+      },
+      {
+        "query": "mixed",
+        "ms": 2.0855
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.8808
+      },
+      {
+        "query": "year_eq",
+        "ms": 1.7725
+      },
+      {
+        "query": "status_eq",
+        "ms": 303.8266
+      },
+      {
+        "query": "status_eq",
+        "ms": 276.6845
+      },
+      {
+        "query": "year_group",
+        "ms": 2.504
+      },
+      {
+        "query": "type_eq",
+        "ms": 289.8174
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 1030.7457000017166
+  },
+  "citations,field,kind": {
+    "medians": {
+      "year_eq": 277.25244999999995,
+      "lang_eq": 259.35845,
+      "type_eq": 1.1905,
+      "status_eq": 253.3414,
+      "topic_eq": 1.111,
+      "source_group": 262.59839999999997,
+      "citation_top": 1.979,
+      "year_group": 264.84950000000003,
+      "oa_eq": 280.67094999999995,
+      "mixed": 20.00355,
+      "document_read": 17.38945
+    },
+    "samples": {
+      "year_eq": [
+        258.8142,
+        284.1892,
+        276.4824,
+        253.6488,
+        261.389,
+        267.7715,
+        281.4986,
+        316.6283,
+        310.6727,
+        278.0225
+      ],
+      "lang_eq": [
+        255.5912,
+        255.3182,
+        261.2761,
+        257.4408,
+        262.8512,
+        296.6693,
+        275.9235,
+        263.0994,
+        226.6698,
+        217.8359
+      ],
+      "type_eq": [
+        1.1238,
+        1.0711,
+        1.5614,
+        1.3161,
+        1.5801,
+        1.7614,
+        1.2389,
+        1.1421,
+        0.9977,
+        1.1305
+      ],
+      "status_eq": [
+        253.8732,
+        256.098,
+        282.9307,
+        252.8096,
+        251.8532,
+        258.8692,
+        245.0845,
+        230.3002,
+        257.5238,
+        235.4009
+      ],
+      "topic_eq": [
+        1.1453,
+        1.1551,
+        1.0767,
+        1.4527,
+        1.2868,
+        0.8881,
+        1.0329,
+        1.237,
+        0.8384,
+        0.9199
+      ],
+      "source_group": [
+        249.3781,
+        266.1906,
+        296.7044,
+        295.2745,
+        259.0062,
+        346.6202,
+        296.3165,
+        246.42,
+        258.9331,
+        237.1926
+      ],
+      "citation_top": [
+        1.8366,
+        1.8489,
+        2.5378,
+        1.9103,
+        2.4241,
+        2.0269,
+        2.7829,
+        2.6069,
+        1.9311,
+        1.8136
+      ],
+      "year_group": [
+        277.5429,
+        274.6223,
+        253.8737,
+        251.9881,
+        298.6332,
+        266.9981,
+        262.7009,
+        289.2114,
+        232.3391,
+        253.2094
+      ],
+      "oa_eq": [
+        287.6284,
+        277.246,
+        288.6622,
+        289.9823,
+        306.8251,
+        284.0959,
+        266.0371,
+        249.4744,
+        228.7679,
+        227.1695
+      ],
+      "mixed": [
+        20.5716,
+        32.5493,
+        25.3466,
+        19.9265,
+        20.0806,
+        19.3385,
+        21.6966,
+        17.9267,
+        17.7542,
+        18.8663
+      ],
+      "document_read": [
+        18.9968,
+        20.0092,
+        18.9638,
+        17.0239,
+        21.6838,
+        17.755,
+        16.66,
+        15.4351,
+        15.1144,
+        15.4959
+      ]
+    },
+    "raw": [
+      {
+        "query": "document_read",
+        "ms": 18.9968
+      },
+      {
+        "query": "year_group",
+        "ms": 277.5429
+      },
+      {
+        "query": "lang_eq",
+        "ms": 255.5912
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8366
+      },
+      {
+        "query": "year_group",
+        "ms": 274.6223
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8489
+      },
+      {
+        "query": "mixed",
+        "ms": 20.5716
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.1238
+      },
+      {
+        "query": "document_read",
+        "ms": 20.0092
+      },
+      {
+        "query": "status_eq",
+        "ms": 253.8732
+      },
+      {
+        "query": "year_eq",
+        "ms": 258.8142
+      },
+      {
+        "query": "year_group",
+        "ms": 253.8737
+      },
+      {
+        "query": "year_group",
+        "ms": 251.9881
+      },
+      {
+        "query": "source_group",
+        "ms": 249.3781
+      },
+      {
+        "query": "mixed",
+        "ms": 32.5493
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.5378
+      },
+      {
+        "query": "oa_eq",
+        "ms": 287.6284
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1453
+      },
+      {
+        "query": "mixed",
+        "ms": 25.3466
+      },
+      {
+        "query": "document_read",
+        "ms": 18.9638
+      },
+      {
+        "query": "source_group",
+        "ms": 266.1906
+      },
+      {
+        "query": "mixed",
+        "ms": 19.9265
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.9103
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0711
+      },
+      {
+        "query": "year_eq",
+        "ms": 284.1892
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.4241
+      },
+      {
+        "query": "source_group",
+        "ms": 296.7044
+      },
+      {
+        "query": "year_group",
+        "ms": 298.6332
+      },
+      {
+        "query": "year_eq",
+        "ms": 276.4824
+      },
+      {
+        "query": "year_eq",
+        "ms": 253.6488
+      },
+      {
+        "query": "document_read",
+        "ms": 17.0239
+      },
+      {
+        "query": "lang_eq",
+        "ms": 255.3182
+      },
+      {
+        "query": "year_eq",
+        "ms": 261.389
+      },
+      {
+        "query": "year_eq",
+        "ms": 267.7715
+      },
+      {
+        "query": "lang_eq",
+        "ms": 261.2761
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.5614
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.3161
+      },
+      {
+        "query": "document_read",
+        "ms": 21.6838
+      },
+      {
+        "query": "source_group",
+        "ms": 295.2745
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.1551
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0269
+      },
+      {
+        "query": "document_read",
+        "ms": 17.755
+      },
+      {
+        "query": "oa_eq",
+        "ms": 277.246
+      },
+      {
+        "query": "year_eq",
+        "ms": 281.4986
+      },
+      {
+        "query": "year_eq",
+        "ms": 316.6283
+      },
+      {
+        "query": "year_eq",
+        "ms": 310.6727
+      },
+      {
+        "query": "oa_eq",
+        "ms": 288.6622
+      },
+      {
+        "query": "status_eq",
+        "ms": 256.098
+      },
+      {
+        "query": "source_group",
+        "ms": 259.0062
+      },
+      {
+        "query": "status_eq",
+        "ms": 282.9307
+      },
+      {
+        "query": "year_eq",
+        "ms": 278.0225
+      },
+      {
+        "query": "oa_eq",
+        "ms": 289.9823
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.7829
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.5801
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0767
+      },
+      {
+        "query": "source_group",
+        "ms": 346.6202
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.4527
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.2868
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.6069
+      },
+      {
+        "query": "oa_eq",
+        "ms": 306.8251
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.7614
+      },
+      {
+        "query": "oa_eq",
+        "ms": 284.0959
+      },
+      {
+        "query": "source_group",
+        "ms": 296.3165
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.2389
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8881
+      },
+      {
+        "query": "year_group",
+        "ms": 266.9981
+      },
+      {
+        "query": "oa_eq",
+        "ms": 266.0371
+      },
+      {
+        "query": "status_eq",
+        "ms": 252.8096
+      },
+      {
+        "query": "mixed",
+        "ms": 20.0806
+      },
+      {
+        "query": "lang_eq",
+        "ms": 257.4408
+      },
+      {
+        "query": "status_eq",
+        "ms": 251.8532
+      },
+      {
+        "query": "year_group",
+        "ms": 262.7009
+      },
+      {
+        "query": "document_read",
+        "ms": 16.66
+      },
+      {
+        "query": "status_eq",
+        "ms": 258.8692
+      },
+      {
+        "query": "lang_eq",
+        "ms": 262.8512
+      },
+      {
+        "query": "mixed",
+        "ms": 19.3385
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0329
+      },
+      {
+        "query": "lang_eq",
+        "ms": 296.6693
+      },
+      {
+        "query": "lang_eq",
+        "ms": 275.9235
+      },
+      {
+        "query": "year_group",
+        "ms": 289.2114
+      },
+      {
+        "query": "lang_eq",
+        "ms": 263.0994
+      },
+      {
+        "query": "source_group",
+        "ms": 246.42
+      },
+      {
+        "query": "oa_eq",
+        "ms": 249.4744
+      },
+      {
+        "query": "document_read",
+        "ms": 15.4351
+      },
+      {
+        "query": "source_group",
+        "ms": 258.9331
+      },
+      {
+        "query": "year_group",
+        "ms": 232.3391
+      },
+      {
+        "query": "lang_eq",
+        "ms": 226.6698
+      },
+      {
+        "query": "status_eq",
+        "ms": 245.0845
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.9311
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.1421
+      },
+      {
+        "query": "lang_eq",
+        "ms": 217.8359
+      },
+      {
+        "query": "source_group",
+        "ms": 237.1926
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.237
+      },
+      {
+        "query": "oa_eq",
+        "ms": 228.7679
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8136
+      },
+      {
+        "query": "mixed",
+        "ms": 21.6966
+      },
+      {
+        "query": "oa_eq",
+        "ms": 227.1695
+      },
+      {
+        "query": "status_eq",
+        "ms": 230.3002
+      },
+      {
+        "query": "document_read",
+        "ms": 15.1144
+      },
+      {
+        "query": "mixed",
+        "ms": 17.9267
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9977
+      },
+      {
+        "query": "document_read",
+        "ms": 15.4959
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.1305
+      },
+      {
+        "query": "mixed",
+        "ms": 17.7542
+      },
+      {
+        "query": "mixed",
+        "ms": 18.8663
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8384
+      },
+      {
+        "query": "year_group",
+        "ms": 253.2094
+      },
+      {
+        "query": "status_eq",
+        "ms": 257.5238
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9199
+      },
+      {
+        "query": "status_eq",
+        "ms": 235.4009
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 1037.5363000202924
+  },
+  "field,kind": {
+    "medians": {
+      "year_eq": 244.71120000000002,
+      "lang_eq": 230.53845,
+      "type_eq": 1.0183,
+      "status_eq": 247.8282,
+      "topic_eq": 0.89555,
+      "source_group": 235.43195,
+      "citation_top": 244.65865,
+      "year_group": 251.6612,
+      "oa_eq": 234.2887,
+      "mixed": 403.63705,
+      "document_read": 16.2267
+    },
+    "samples": {
+      "year_eq": [
+        234.6054,
+        239.5209,
+        247.1464,
+        232.2743,
+        252.0412,
+        242.276,
+        252.2107,
+        272.6052,
+        231.4312,
+        253.1443
+      ],
+      "lang_eq": [
+        232.7183,
+        248.5917,
+        218.9231,
+        230.6636,
+        230.4133,
+        266.2157,
+        234.9221,
+        229.0565,
+        220.3699,
+        226.6674
+      ],
+      "type_eq": [
+        1.0469,
+        1.0895,
+        0.9911,
+        1.0445,
+        1.034,
+        0.8956,
+        0.9652,
+        1.0846,
+        1.0026,
+        0.9499
+      ],
+      "status_eq": [
+        244.5941,
+        242.1669,
+        224.7558,
+        249.2801,
+        229.9226,
+        249.2757,
+        255.0382,
+        248.7177,
+        309.5496,
+        246.9387
+      ],
+      "topic_eq": [
+        0.8418,
+        0.8761,
+        0.9006,
+        0.9044,
+        0.9676,
+        0.8905,
+        0.9588,
+        0.8551,
+        0.7959,
+        0.9067
+      ],
+      "source_group": [
+        228.1203,
+        251.1475,
+        248.4185,
+        235.6192,
+        235.2447,
+        235.8121,
+        280.2584,
+        226.901,
+        224.6467,
+        221.4568
+      ],
+      "citation_top": [
+        254.7676,
+        232.0167,
+        239.6822,
+        253.4744,
+        238.1158,
+        252.6515,
+        233.9741,
+        249.6351,
+        238.0333,
+        264.6403
+      ],
+      "year_group": [
+        261.9684,
+        242.1432,
+        256.68,
+        252.8008,
+        273.4613,
+        252.4421,
+        229.8692,
+        246.2266,
+        250.8803,
+        236.8784
+      ],
+      "oa_eq": [
+        233.9086,
+        263.9546,
+        230.4992,
+        246.8203,
+        234.6688,
+        233.6795,
+        227.6014,
+        258.4577,
+        225.746,
+        252.3475
+      ],
+      "mixed": [
+        403.0687,
+        448.3075,
+        395.5745,
+        388.999,
+        397.2165,
+        404.2054,
+        414.3759,
+        541.9287,
+        413.3985,
+        395.1154
+      ],
+      "document_read": [
+        16.4727,
+        16.8102,
+        14.8697,
+        17.2941,
+        19.74,
+        15.9807,
+        18.5786,
+        15.7589,
+        15.3065,
+        15.5418
+      ]
+    },
+    "raw": [
+      {
+        "query": "lang_eq",
+        "ms": 232.7183
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0469
+      },
+      {
+        "query": "year_group",
+        "ms": 261.9684
+      },
+      {
+        "query": "document_read",
+        "ms": 16.4727
+      },
+      {
+        "query": "mixed",
+        "ms": 403.0687
+      },
+      {
+        "query": "year_eq",
+        "ms": 234.6054
+      },
+      {
+        "query": "year_group",
+        "ms": 242.1432
+      },
+      {
+        "query": "citation_top",
+        "ms": 254.7676
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0895
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8418
+      },
+      {
+        "query": "lang_eq",
+        "ms": 248.5917
+      },
+      {
+        "query": "source_group",
+        "ms": 228.1203
+      },
+      {
+        "query": "document_read",
+        "ms": 16.8102
+      },
+      {
+        "query": "mixed",
+        "ms": 448.3075
+      },
+      {
+        "query": "status_eq",
+        "ms": 244.5941
+      },
+      {
+        "query": "citation_top",
+        "ms": 232.0167
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9911
+      },
+      {
+        "query": "year_eq",
+        "ms": 239.5209
+      },
+      {
+        "query": "citation_top",
+        "ms": 239.6822
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.9086
+      },
+      {
+        "query": "mixed",
+        "ms": 395.5745
+      },
+      {
+        "query": "lang_eq",
+        "ms": 218.9231
+      },
+      {
+        "query": "year_group",
+        "ms": 256.68
+      },
+      {
+        "query": "lang_eq",
+        "ms": 230.6636
+      },
+      {
+        "query": "citation_top",
+        "ms": 253.4744
+      },
+      {
+        "query": "year_eq",
+        "ms": 247.1464
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8761
+      },
+      {
+        "query": "status_eq",
+        "ms": 242.1669
+      },
+      {
+        "query": "oa_eq",
+        "ms": 263.9546
+      },
+      {
+        "query": "status_eq",
+        "ms": 224.7558
+      },
+      {
+        "query": "oa_eq",
+        "ms": 230.4992
+      },
+      {
+        "query": "oa_eq",
+        "ms": 246.8203
+      },
+      {
+        "query": "status_eq",
+        "ms": 249.2801
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0445
+      },
+      {
+        "query": "oa_eq",
+        "ms": 234.6688
+      },
+      {
+        "query": "citation_top",
+        "ms": 238.1158
+      },
+      {
+        "query": "citation_top",
+        "ms": 252.6515
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.034
+      },
+      {
+        "query": "document_read",
+        "ms": 14.8697
+      },
+      {
+        "query": "citation_top",
+        "ms": 233.9741
+      },
+      {
+        "query": "mixed",
+        "ms": 388.999
+      },
+      {
+        "query": "citation_top",
+        "ms": 249.6351
+      },
+      {
+        "query": "year_eq",
+        "ms": 232.2743
+      },
+      {
+        "query": "lang_eq",
+        "ms": 230.4133
+      },
+      {
+        "query": "mixed",
+        "ms": 397.2165
+      },
+      {
+        "query": "year_group",
+        "ms": 252.8008
+      },
+      {
+        "query": "document_read",
+        "ms": 17.2941
+      },
+      {
+        "query": "mixed",
+        "ms": 404.2054
+      },
+      {
+        "query": "year_eq",
+        "ms": 252.0412
+      },
+      {
+        "query": "year_eq",
+        "ms": 242.276
+      },
+      {
+        "query": "document_read",
+        "ms": 19.74
+      },
+      {
+        "query": "document_read",
+        "ms": 15.9807
+      },
+      {
+        "query": "lang_eq",
+        "ms": 266.2157
+      },
+      {
+        "query": "source_group",
+        "ms": 251.1475
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9006
+      },
+      {
+        "query": "status_eq",
+        "ms": 229.9226
+      },
+      {
+        "query": "year_eq",
+        "ms": 252.2107
+      },
+      {
+        "query": "lang_eq",
+        "ms": 234.9221
+      },
+      {
+        "query": "document_read",
+        "ms": 18.5786
+      },
+      {
+        "query": "source_group",
+        "ms": 248.4185
+      },
+      {
+        "query": "year_eq",
+        "ms": 272.6052
+      },
+      {
+        "query": "document_read",
+        "ms": 15.7589
+      },
+      {
+        "query": "source_group",
+        "ms": 235.6192
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9044
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.8956
+      },
+      {
+        "query": "year_eq",
+        "ms": 231.4312
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9652
+      },
+      {
+        "query": "document_read",
+        "ms": 15.3065
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0846
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.6795
+      },
+      {
+        "query": "source_group",
+        "ms": 235.2447
+      },
+      {
+        "query": "year_group",
+        "ms": 273.4613
+      },
+      {
+        "query": "status_eq",
+        "ms": 249.2757
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9676
+      },
+      {
+        "query": "document_read",
+        "ms": 15.5418
+      },
+      {
+        "query": "mixed",
+        "ms": 414.3759
+      },
+      {
+        "query": "lang_eq",
+        "ms": 229.0565
+      },
+      {
+        "query": "year_eq",
+        "ms": 253.1443
+      },
+      {
+        "query": "status_eq",
+        "ms": 255.0382
+      },
+      {
+        "query": "citation_top",
+        "ms": 238.0333
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8905
+      },
+      {
+        "query": "oa_eq",
+        "ms": 227.6014
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0026
+      },
+      {
+        "query": "lang_eq",
+        "ms": 220.3699
+      },
+      {
+        "query": "source_group",
+        "ms": 235.8121
+      },
+      {
+        "query": "year_group",
+        "ms": 252.4421
+      },
+      {
+        "query": "status_eq",
+        "ms": 248.7177
+      },
+      {
+        "query": "status_eq",
+        "ms": 309.5496
+      },
+      {
+        "query": "mixed",
+        "ms": 541.9287
+      },
+      {
+        "query": "source_group",
+        "ms": 280.2584
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9499
+      },
+      {
+        "query": "source_group",
+        "ms": 226.901
+      },
+      {
+        "query": "mixed",
+        "ms": 413.3985
+      },
+      {
+        "query": "citation_top",
+        "ms": 264.6403
+      },
+      {
+        "query": "oa_eq",
+        "ms": 258.4577
+      },
+      {
+        "query": "mixed",
+        "ms": 395.1154
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9588
+      },
+      {
+        "query": "oa_eq",
+        "ms": 225.746
+      },
+      {
+        "query": "oa_eq",
+        "ms": 252.3475
+      },
+      {
+        "query": "year_group",
+        "ms": 229.8692
+      },
+      {
+        "query": "source_group",
+        "ms": 224.6467
+      },
+      {
+        "query": "year_group",
+        "ms": 246.2266
+      },
+      {
+        "query": "year_group",
+        "ms": 250.8803
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8551
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.7959
+      },
+      {
+        "query": "lang_eq",
+        "ms": 226.6674
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9067
+      },
+      {
+        "query": "source_group",
+        "ms": 221.4568
+      },
+      {
+        "query": "status_eq",
+        "ms": 246.9387
+      },
+      {
+        "query": "year_group",
+        "ms": 236.8784
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 882.4258999666199
+  },
+  "kind": {
+    "medians": {
+      "year_eq": 241.4057,
+      "lang_eq": 228.892,
+      "type_eq": 0.9663,
+      "status_eq": 245.99095,
+      "topic_eq": 236.1268,
+      "source_group": 235.0341,
+      "citation_top": 246.4918,
+      "year_group": 249.0097,
+      "oa_eq": 236.65505000000002,
+      "mixed": 408.9471,
+      "document_read": 253.10375000000002
+    },
+    "samples": {
+      "year_eq": [
+        243.932,
+        222.2717,
+        235.2859,
+        240.7423,
+        242.0691,
+        291.3457,
+        237.2123,
+        240.737,
+        279.8517,
+        245.4168
+      ],
+      "lang_eq": [
+        226.6532,
+        225.7323,
+        218.5319,
+        225.9577,
+        236.7692,
+        231.1308,
+        248.2573,
+        223.2418,
+        244.2972,
+        235.6258
+      ],
+      "type_eq": [
+        0.9588,
+        0.9622,
+        1.068,
+        1.1671,
+        1.0348,
+        0.9704,
+        1.0288,
+        0.9221,
+        0.904,
+        0.949
+      ],
+      "status_eq": [
+        243.5632,
+        245.9667,
+        251.3228,
+        246.0152,
+        237.1789,
+        240.2665,
+        256.0782,
+        259.5597,
+        238.337,
+        248.3302
+      ],
+      "topic_eq": [
+        230.0796,
+        230.4596,
+        241.794,
+        226.7068,
+        268.0648,
+        219.3386,
+        228.0474,
+        245.9611,
+        250.7466,
+        254.9171
+      ],
+      "source_group": [
+        245.2581,
+        234.064,
+        247.473,
+        229.459,
+        224.3899,
+        260.5378,
+        220.2587,
+        236.0042,
+        254.8452,
+        232.1687
+      ],
+      "citation_top": [
+        262.0628,
+        298.0103,
+        265.7715,
+        244.5808,
+        237.8882,
+        245.5999,
+        274.2003,
+        247.3837,
+        238.3321,
+        231.7975
+      ],
+      "year_group": [
+        265.4809,
+        249.091,
+        233.3227,
+        227.4877,
+        231.9789,
+        280.1587,
+        275.1732,
+        235.657,
+        248.9284,
+        252.815
+      ],
+      "oa_eq": [
+        239.4947,
+        257.5123,
+        254.7736,
+        228.8155,
+        231.03,
+        233.8154,
+        239.6041,
+        242.6268,
+        225.1294,
+        233.2233
+      ],
+      "mixed": [
+        435.8441,
+        461.8545,
+        423.2018,
+        394.6924,
+        393.8027,
+        383.1171,
+        392.2524,
+        432.7322,
+        429.3118,
+        394.3748
+      ],
+      "document_read": [
+        262.779,
+        247.5509,
+        273.168,
+        282.3426,
+        259.784,
+        241.9398,
+        238.0256,
+        246.3298,
+        258.6566,
+        239.7042
+      ]
+    },
+    "raw": [
+      {
+        "query": "status_eq",
+        "ms": 243.5632
+      },
+      {
+        "query": "year_eq",
+        "ms": 243.932
+      },
+      {
+        "query": "topic_eq",
+        "ms": 230.0796
+      },
+      {
+        "query": "document_read",
+        "ms": 262.779
+      },
+      {
+        "query": "source_group",
+        "ms": 245.2581
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9588
+      },
+      {
+        "query": "source_group",
+        "ms": 234.064
+      },
+      {
+        "query": "oa_eq",
+        "ms": 239.4947
+      },
+      {
+        "query": "topic_eq",
+        "ms": 230.4596
+      },
+      {
+        "query": "year_eq",
+        "ms": 222.2717
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9622
+      },
+      {
+        "query": "document_read",
+        "ms": 247.5509
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.068
+      },
+      {
+        "query": "oa_eq",
+        "ms": 257.5123
+      },
+      {
+        "query": "lang_eq",
+        "ms": 226.6532
+      },
+      {
+        "query": "status_eq",
+        "ms": 245.9667
+      },
+      {
+        "query": "document_read",
+        "ms": 273.168
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.1671
+      },
+      {
+        "query": "mixed",
+        "ms": 435.8441
+      },
+      {
+        "query": "year_eq",
+        "ms": 235.2859
+      },
+      {
+        "query": "status_eq",
+        "ms": 251.3228
+      },
+      {
+        "query": "year_eq",
+        "ms": 240.7423
+      },
+      {
+        "query": "lang_eq",
+        "ms": 225.7323
+      },
+      {
+        "query": "topic_eq",
+        "ms": 241.794
+      },
+      {
+        "query": "year_group",
+        "ms": 265.4809
+      },
+      {
+        "query": "lang_eq",
+        "ms": 218.5319
+      },
+      {
+        "query": "year_eq",
+        "ms": 242.0691
+      },
+      {
+        "query": "status_eq",
+        "ms": 246.0152
+      },
+      {
+        "query": "topic_eq",
+        "ms": 226.7068
+      },
+      {
+        "query": "status_eq",
+        "ms": 237.1789
+      },
+      {
+        "query": "lang_eq",
+        "ms": 225.9577
+      },
+      {
+        "query": "status_eq",
+        "ms": 240.2665
+      },
+      {
+        "query": "mixed",
+        "ms": 461.8545
+      },
+      {
+        "query": "oa_eq",
+        "ms": 254.7736
+      },
+      {
+        "query": "source_group",
+        "ms": 247.473
+      },
+      {
+        "query": "lang_eq",
+        "ms": 236.7692
+      },
+      {
+        "query": "source_group",
+        "ms": 229.459
+      },
+      {
+        "query": "oa_eq",
+        "ms": 228.8155
+      },
+      {
+        "query": "citation_top",
+        "ms": 262.0628
+      },
+      {
+        "query": "document_read",
+        "ms": 282.3426
+      },
+      {
+        "query": "status_eq",
+        "ms": 256.0782
+      },
+      {
+        "query": "year_eq",
+        "ms": 291.3457
+      },
+      {
+        "query": "citation_top",
+        "ms": 298.0103
+      },
+      {
+        "query": "lang_eq",
+        "ms": 231.1308
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0348
+      },
+      {
+        "query": "source_group",
+        "ms": 224.3899
+      },
+      {
+        "query": "document_read",
+        "ms": 259.784
+      },
+      {
+        "query": "year_group",
+        "ms": 249.091
+      },
+      {
+        "query": "mixed",
+        "ms": 423.2018
+      },
+      {
+        "query": "source_group",
+        "ms": 260.5378
+      },
+      {
+        "query": "source_group",
+        "ms": 220.2587
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9704
+      },
+      {
+        "query": "mixed",
+        "ms": 394.6924
+      },
+      {
+        "query": "oa_eq",
+        "ms": 231.03
+      },
+      {
+        "query": "topic_eq",
+        "ms": 268.0648
+      },
+      {
+        "query": "year_eq",
+        "ms": 237.2123
+      },
+      {
+        "query": "citation_top",
+        "ms": 265.7715
+      },
+      {
+        "query": "document_read",
+        "ms": 241.9398
+      },
+      {
+        "query": "source_group",
+        "ms": 236.0042
+      },
+      {
+        "query": "status_eq",
+        "ms": 259.5597
+      },
+      {
+        "query": "mixed",
+        "ms": 393.8027
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.8154
+      },
+      {
+        "query": "mixed",
+        "ms": 383.1171
+      },
+      {
+        "query": "year_group",
+        "ms": 233.3227
+      },
+      {
+        "query": "topic_eq",
+        "ms": 219.3386
+      },
+      {
+        "query": "year_group",
+        "ms": 227.4877
+      },
+      {
+        "query": "topic_eq",
+        "ms": 228.0474
+      },
+      {
+        "query": "document_read",
+        "ms": 238.0256
+      },
+      {
+        "query": "citation_top",
+        "ms": 244.5808
+      },
+      {
+        "query": "year_group",
+        "ms": 231.9789
+      },
+      {
+        "query": "topic_eq",
+        "ms": 245.9611
+      },
+      {
+        "query": "citation_top",
+        "ms": 237.8882
+      },
+      {
+        "query": "oa_eq",
+        "ms": 239.6041
+      },
+      {
+        "query": "mixed",
+        "ms": 392.2524
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0288
+      },
+      {
+        "query": "year_group",
+        "ms": 280.1587
+      },
+      {
+        "query": "citation_top",
+        "ms": 245.5999
+      },
+      {
+        "query": "citation_top",
+        "ms": 274.2003
+      },
+      {
+        "query": "lang_eq",
+        "ms": 248.2573
+      },
+      {
+        "query": "document_read",
+        "ms": 246.3298
+      },
+      {
+        "query": "mixed",
+        "ms": 432.7322
+      },
+      {
+        "query": "year_group",
+        "ms": 275.1732
+      },
+      {
+        "query": "document_read",
+        "ms": 258.6566
+      },
+      {
+        "query": "oa_eq",
+        "ms": 242.6268
+      },
+      {
+        "query": "citation_top",
+        "ms": 247.3837
+      },
+      {
+        "query": "status_eq",
+        "ms": 238.337
+      },
+      {
+        "query": "mixed",
+        "ms": 429.3118
+      },
+      {
+        "query": "document_read",
+        "ms": 239.7042
+      },
+      {
+        "query": "year_eq",
+        "ms": 240.737
+      },
+      {
+        "query": "citation_top",
+        "ms": 238.3321
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9221
+      },
+      {
+        "query": "topic_eq",
+        "ms": 250.7466
+      },
+      {
+        "query": "topic_eq",
+        "ms": 254.9171
+      },
+      {
+        "query": "year_eq",
+        "ms": 279.8517
+      },
+      {
+        "query": "status_eq",
+        "ms": 248.3302
+      },
+      {
+        "query": "year_group",
+        "ms": 235.657
+      },
+      {
+        "query": "oa_eq",
+        "ms": 225.1294
+      },
+      {
+        "query": "mixed",
+        "ms": 394.3748
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.904
+      },
+      {
+        "query": "year_eq",
+        "ms": 245.4168
+      },
+      {
+        "query": "year_group",
+        "ms": 248.9284
+      },
+      {
+        "query": "lang_eq",
+        "ms": 223.2418
+      },
+      {
+        "query": "source_group",
+        "ms": 254.8452
+      },
+      {
+        "query": "lang_eq",
+        "ms": 244.2972
+      },
+      {
+        "query": "lang_eq",
+        "ms": 235.6258
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.949
+      },
+      {
+        "query": "citation_top",
+        "ms": 231.7975
+      },
+      {
+        "query": "year_group",
+        "ms": 252.815
+      },
+      {
+        "query": "source_group",
+        "ms": 232.1687
+      },
+      {
+        "query": "oa_eq",
+        "ms": 233.2233
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 545.5903999973089
+  },
+  "citations,kind,oa": {
+    "medians": {
+      "year_eq": 247.11625,
+      "lang_eq": 237.486,
+      "type_eq": 0.98855,
+      "status_eq": 241.12845,
+      "topic_eq": 237.80235,
+      "source_group": 233.96465,
+      "citation_top": 1.85655,
+      "year_group": 251.88985,
+      "oa_eq": 0.97635,
+      "mixed": 20.6615,
+      "document_read": 259.5923
+    },
+    "samples": {
+      "year_eq": [
+        251.6569,
+        236.7956,
+        245.7358,
+        236.3201,
+        248.4967,
+        269.0537,
+        258.5833,
+        243.7812,
+        258.8833,
+        244.5564
+      ],
+      "lang_eq": [
+        224.555,
+        241.7803,
+        219.0566,
+        256.7833,
+        237.5035,
+        238.2518,
+        237.4685,
+        227.7296,
+        246.503,
+        235.6672
+      ],
+      "type_eq": [
+        0.9734,
+        0.821,
+        1.1525,
+        1.0037,
+        1.0609,
+        0.8014,
+        0.7841,
+        0.9391,
+        1.2711,
+        1.0675
+      ],
+      "status_eq": [
+        236.6564,
+        240.0656,
+        242.1913,
+        260.8788,
+        247.0256,
+        230.8571,
+        278.0272,
+        232.5429,
+        234.8138,
+        269.0606
+      ],
+      "topic_eq": [
+        238.4346,
+        246.4506,
+        220.857,
+        245.0422,
+        224.6016,
+        264.1132,
+        256.0106,
+        234.623,
+        235.6731,
+        237.1701
+      ],
+      "source_group": [
+        238.9374,
+        249.9173,
+        222.3373,
+        248.0761,
+        232.4142,
+        227.4176,
+        235.5151,
+        227.9051,
+        235.7877,
+        228.8672
+      ],
+      "citation_top": [
+        1.7859,
+        1.7679,
+        1.8018,
+        2.3944,
+        1.7717,
+        2.8078,
+        1.8787,
+        2.0548,
+        2.1683,
+        1.8344
+      ],
+      "year_group": [
+        239.6721,
+        261.0232,
+        235.9425,
+        286.5395,
+        280.3604,
+        255.1807,
+        275.8261,
+        248.599,
+        238.924,
+        226.9551
+      ],
+      "oa_eq": [
+        1.4384,
+        0.7997,
+        1.0636,
+        0.9965,
+        1.0012,
+        1.5,
+        0.9364,
+        0.8452,
+        0.9562,
+        0.8604
+      ],
+      "mixed": [
+        17.8263,
+        24.1502,
+        20.4783,
+        24.7878,
+        22.6224,
+        17.9776,
+        19.4556,
+        20.8447,
+        19.077,
+        21.3512
+      ],
+      "document_read": [
+        299.3429,
+        242.7728,
+        256.1836,
+        259.9258,
+        320.861,
+        273.9978,
+        289.3921,
+        245.6448,
+        259.2588,
+        241.5923
+      ]
+    },
+    "raw": [
+      {
+        "query": "source_group",
+        "ms": 238.9374
+      },
+      {
+        "query": "topic_eq",
+        "ms": 238.4346
+      },
+      {
+        "query": "source_group",
+        "ms": 249.9173
+      },
+      {
+        "query": "year_eq",
+        "ms": 251.6569
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9734
+      },
+      {
+        "query": "status_eq",
+        "ms": 236.6564
+      },
+      {
+        "query": "status_eq",
+        "ms": 240.0656
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7859
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.821
+      },
+      {
+        "query": "year_group",
+        "ms": 239.6721
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.4384
+      },
+      {
+        "query": "source_group",
+        "ms": 222.3373
+      },
+      {
+        "query": "year_eq",
+        "ms": 236.7956
+      },
+      {
+        "query": "mixed",
+        "ms": 17.8263
+      },
+      {
+        "query": "status_eq",
+        "ms": 242.1913
+      },
+      {
+        "query": "year_eq",
+        "ms": 245.7358
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7679
+      },
+      {
+        "query": "year_eq",
+        "ms": 236.3201
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8018
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.1525
+      },
+      {
+        "query": "lang_eq",
+        "ms": 224.555
+      },
+      {
+        "query": "source_group",
+        "ms": 248.0761
+      },
+      {
+        "query": "document_read",
+        "ms": 299.3429
+      },
+      {
+        "query": "status_eq",
+        "ms": 260.8788
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0037
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0609
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.7997
+      },
+      {
+        "query": "topic_eq",
+        "ms": 246.4506
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.0636
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.3944
+      },
+      {
+        "query": "lang_eq",
+        "ms": 241.7803
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.9965
+      },
+      {
+        "query": "mixed",
+        "ms": 24.1502
+      },
+      {
+        "query": "year_group",
+        "ms": 261.0232
+      },
+      {
+        "query": "year_group",
+        "ms": 235.9425
+      },
+      {
+        "query": "lang_eq",
+        "ms": 219.0566
+      },
+      {
+        "query": "topic_eq",
+        "ms": 220.857
+      },
+      {
+        "query": "document_read",
+        "ms": 242.7728
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.0012
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.8014
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.7841
+      },
+      {
+        "query": "year_eq",
+        "ms": 248.4967
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.7717
+      },
+      {
+        "query": "topic_eq",
+        "ms": 245.0422
+      },
+      {
+        "query": "year_eq",
+        "ms": 269.0537
+      },
+      {
+        "query": "lang_eq",
+        "ms": 256.7833
+      },
+      {
+        "query": "lang_eq",
+        "ms": 237.5035
+      },
+      {
+        "query": "lang_eq",
+        "ms": 238.2518
+      },
+      {
+        "query": "document_read",
+        "ms": 256.1836
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.8078
+      },
+      {
+        "query": "year_eq",
+        "ms": 258.5833
+      },
+      {
+        "query": "topic_eq",
+        "ms": 224.6016
+      },
+      {
+        "query": "document_read",
+        "ms": 259.9258
+      },
+      {
+        "query": "year_eq",
+        "ms": 243.7812
+      },
+      {
+        "query": "document_read",
+        "ms": 320.861
+      },
+      {
+        "query": "mixed",
+        "ms": 20.4783
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8787
+      },
+      {
+        "query": "mixed",
+        "ms": 24.7878
+      },
+      {
+        "query": "year_group",
+        "ms": 286.5395
+      },
+      {
+        "query": "year_group",
+        "ms": 280.3604
+      },
+      {
+        "query": "topic_eq",
+        "ms": 264.1132
+      },
+      {
+        "query": "document_read",
+        "ms": 273.9978
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.0548
+      },
+      {
+        "query": "source_group",
+        "ms": 232.4142
+      },
+      {
+        "query": "year_group",
+        "ms": 255.1807
+      },
+      {
+        "query": "year_eq",
+        "ms": 258.8833
+      },
+      {
+        "query": "document_read",
+        "ms": 289.3921
+      },
+      {
+        "query": "year_group",
+        "ms": 275.8261
+      },
+      {
+        "query": "mixed",
+        "ms": 22.6224
+      },
+      {
+        "query": "source_group",
+        "ms": 227.4176
+      },
+      {
+        "query": "year_group",
+        "ms": 248.599
+      },
+      {
+        "query": "mixed",
+        "ms": 17.9776
+      },
+      {
+        "query": "lang_eq",
+        "ms": 237.4685
+      },
+      {
+        "query": "lang_eq",
+        "ms": 227.7296
+      },
+      {
+        "query": "type_eq",
+        "ms": 0.9391
+      },
+      {
+        "query": "topic_eq",
+        "ms": 256.0106
+      },
+      {
+        "query": "status_eq",
+        "ms": 247.0256
+      },
+      {
+        "query": "mixed",
+        "ms": 19.4556
+      },
+      {
+        "query": "year_group",
+        "ms": 238.924
+      },
+      {
+        "query": "oa_eq",
+        "ms": 1.5
+      },
+      {
+        "query": "mixed",
+        "ms": 20.8447
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.9364
+      },
+      {
+        "query": "year_eq",
+        "ms": 244.5564
+      },
+      {
+        "query": "source_group",
+        "ms": 235.5151
+      },
+      {
+        "query": "document_read",
+        "ms": 245.6448
+      },
+      {
+        "query": "document_read",
+        "ms": 259.2588
+      },
+      {
+        "query": "status_eq",
+        "ms": 230.8571
+      },
+      {
+        "query": "topic_eq",
+        "ms": 234.623
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.8452
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.9562
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.2711
+      },
+      {
+        "query": "lang_eq",
+        "ms": 246.503
+      },
+      {
+        "query": "type_eq",
+        "ms": 1.0675
+      },
+      {
+        "query": "status_eq",
+        "ms": 278.0272
+      },
+      {
+        "query": "status_eq",
+        "ms": 232.5429
+      },
+      {
+        "query": "status_eq",
+        "ms": 234.8138
+      },
+      {
+        "query": "topic_eq",
+        "ms": 235.6731
+      },
+      {
+        "query": "oa_eq",
+        "ms": 0.8604
+      },
+      {
+        "query": "year_group",
+        "ms": 226.9551
+      },
+      {
+        "query": "lang_eq",
+        "ms": 235.6672
+      },
+      {
+        "query": "document_read",
+        "ms": 241.5923
+      },
+      {
+        "query": "mixed",
+        "ms": 19.077
+      },
+      {
+        "query": "citation_top",
+        "ms": 2.1683
+      },
+      {
+        "query": "source_group",
+        "ms": 227.9051
+      },
+      {
+        "query": "status_eq",
+        "ms": 269.0606
+      },
+      {
+        "query": "mixed",
+        "ms": 21.3512
+      },
+      {
+        "query": "source_group",
+        "ms": 235.7877
+      },
+      {
+        "query": "citation_top",
+        "ms": 1.8344
+      },
+      {
+        "query": "topic_eq",
+        "ms": 237.1701
+      },
+      {
+        "query": "source_group",
+        "ms": 228.8672
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 1127.092199982144
+  },
+  "field": {
+    "medians": {
+      "year_eq": 265.2046,
+      "lang_eq": 234.5446,
+      "type_eq": 250.66635,
+      "status_eq": 238.4387,
+      "topic_eq": 0.90715,
+      "source_group": 238.75015000000002,
+      "citation_top": 245.204,
+      "year_group": 244.0316,
+      "oa_eq": 249.09445,
+      "mixed": 399.30475,
+      "document_read": 16.5545
+    },
+    "samples": {
+      "year_eq": [
+        246.8445,
+        257.4645,
+        269.5028,
+        260.9064,
+        242.4448,
+        224.8074,
+        347.3773,
+        282.9469,
+        682.4189,
+        277.9058
+      ],
+      "lang_eq": [
+        221.6064,
+        234.7968,
+        234.2924,
+        258.3285,
+        228.9397,
+        233.6643,
+        250.0456,
+        237.967,
+        248.0935,
+        232.4856
+      ],
+      "type_eq": [
+        264.9534,
+        261.2554,
+        268.4629,
+        237.4988,
+        249.4228,
+        251.9099,
+        224.4843,
+        240.5304,
+        244.0581,
+        263.7945
+      ],
+      "status_eq": [
+        226.962,
+        235.2415,
+        259.1005,
+        237.6433,
+        241.3539,
+        248.9079,
+        239.2341,
+        248.3975,
+        228.8631,
+        232.5207
+      ],
+      "topic_eq": [
+        0.9533,
+        0.9834,
+        0.8488,
+        0.861,
+        0.9577,
+        1.0863,
+        0.8474,
+        0.8288,
+        0.8251,
+        0.9931
+      ],
+      "source_group": [
+        220.3687,
+        233.981,
+        269.9148,
+        281.3027,
+        267.4009,
+        228.6668,
+        221.2434,
+        236.8552,
+        240.6451,
+        247.144
+      ],
+      "citation_top": [
+        245.6914,
+        227.7645,
+        264.1452,
+        244.7166,
+        277.9339,
+        238.5336,
+        230.9813,
+        252.9863,
+        233.2793,
+        306.7561
+      ],
+      "year_group": [
+        249.8821,
+        239.1566,
+        258.1001,
+        253.2815,
+        248.9066,
+        227.2948,
+        229.5642,
+        237.4718,
+        231.4458,
+        377.1617
+      ],
+      "oa_eq": [
+        265.269,
+        224.136,
+        228.9975,
+        263.6523,
+        268.5136,
+        239.4799,
+        227.1905,
+        249.7842,
+        248.4047,
+        368.5771
+      ],
+      "mixed": [
+        409.0102,
+        385.486,
+        482.0665,
+        442.3079,
+        399.6342,
+        394.0867,
+        398.9753,
+        398.0055,
+        387.9522,
+        412.1155
+      ],
+      "document_read": [
+        14.932,
+        16.7417,
+        15.2176,
+        16.3673,
+        20.3059,
+        17.0772,
+        15.5508,
+        15.415,
+        20.4007,
+        20.3435
+      ]
+    },
+    "raw": [
+      {
+        "query": "status_eq",
+        "ms": 226.962
+      },
+      {
+        "query": "source_group",
+        "ms": 220.3687
+      },
+      {
+        "query": "oa_eq",
+        "ms": 265.269
+      },
+      {
+        "query": "document_read",
+        "ms": 14.932
+      },
+      {
+        "query": "mixed",
+        "ms": 409.0102
+      },
+      {
+        "query": "mixed",
+        "ms": 385.486
+      },
+      {
+        "query": "year_eq",
+        "ms": 246.8445
+      },
+      {
+        "query": "lang_eq",
+        "ms": 221.6064
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9533
+      },
+      {
+        "query": "citation_top",
+        "ms": 245.6914
+      },
+      {
+        "query": "year_group",
+        "ms": 249.8821
+      },
+      {
+        "query": "oa_eq",
+        "ms": 224.136
+      },
+      {
+        "query": "oa_eq",
+        "ms": 228.9975
+      },
+      {
+        "query": "oa_eq",
+        "ms": 263.6523
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9834
+      },
+      {
+        "query": "status_eq",
+        "ms": 235.2415
+      },
+      {
+        "query": "citation_top",
+        "ms": 227.7645
+      },
+      {
+        "query": "document_read",
+        "ms": 16.7417
+      },
+      {
+        "query": "lang_eq",
+        "ms": 234.7968
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8488
+      },
+      {
+        "query": "citation_top",
+        "ms": 264.1452
+      },
+      {
+        "query": "source_group",
+        "ms": 233.981
+      },
+      {
+        "query": "year_group",
+        "ms": 239.1566
+      },
+      {
+        "query": "citation_top",
+        "ms": 244.7166
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.861
+      },
+      {
+        "query": "document_read",
+        "ms": 15.2176
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9577
+      },
+      {
+        "query": "year_group",
+        "ms": 258.1001
+      },
+      {
+        "query": "lang_eq",
+        "ms": 234.2924
+      },
+      {
+        "query": "year_group",
+        "ms": 253.2815
+      },
+      {
+        "query": "document_read",
+        "ms": 16.3673
+      },
+      {
+        "query": "year_eq",
+        "ms": 257.4645
+      },
+      {
+        "query": "source_group",
+        "ms": 269.9148
+      },
+      {
+        "query": "mixed",
+        "ms": 482.0665
+      },
+      {
+        "query": "citation_top",
+        "ms": 277.9339
+      },
+      {
+        "query": "type_eq",
+        "ms": 264.9534
+      },
+      {
+        "query": "document_read",
+        "ms": 20.3059
+      },
+      {
+        "query": "oa_eq",
+        "ms": 268.5136
+      },
+      {
+        "query": "source_group",
+        "ms": 281.3027
+      },
+      {
+        "query": "document_read",
+        "ms": 17.0772
+      },
+      {
+        "query": "type_eq",
+        "ms": 261.2554
+      },
+      {
+        "query": "year_eq",
+        "ms": 269.5028
+      },
+      {
+        "query": "status_eq",
+        "ms": 259.1005
+      },
+      {
+        "query": "topic_eq",
+        "ms": 1.0863
+      },
+      {
+        "query": "source_group",
+        "ms": 267.4009
+      },
+      {
+        "query": "lang_eq",
+        "ms": 258.3285
+      },
+      {
+        "query": "mixed",
+        "ms": 442.3079
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8474
+      },
+      {
+        "query": "citation_top",
+        "ms": 238.5336
+      },
+      {
+        "query": "mixed",
+        "ms": 399.6342
+      },
+      {
+        "query": "oa_eq",
+        "ms": 239.4799
+      },
+      {
+        "query": "type_eq",
+        "ms": 268.4629
+      },
+      {
+        "query": "status_eq",
+        "ms": 237.6433
+      },
+      {
+        "query": "type_eq",
+        "ms": 237.4988
+      },
+      {
+        "query": "year_group",
+        "ms": 248.9066
+      },
+      {
+        "query": "citation_top",
+        "ms": 230.9813
+      },
+      {
+        "query": "type_eq",
+        "ms": 249.4228
+      },
+      {
+        "query": "mixed",
+        "ms": 394.0867
+      },
+      {
+        "query": "document_read",
+        "ms": 15.5508
+      },
+      {
+        "query": "lang_eq",
+        "ms": 228.9397
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8288
+      },
+      {
+        "query": "citation_top",
+        "ms": 252.9863
+      },
+      {
+        "query": "status_eq",
+        "ms": 241.3539
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.8251
+      },
+      {
+        "query": "source_group",
+        "ms": 228.6668
+      },
+      {
+        "query": "lang_eq",
+        "ms": 233.6643
+      },
+      {
+        "query": "year_eq",
+        "ms": 260.9064
+      },
+      {
+        "query": "lang_eq",
+        "ms": 250.0456
+      },
+      {
+        "query": "lang_eq",
+        "ms": 237.967
+      },
+      {
+        "query": "year_group",
+        "ms": 227.2948
+      },
+      {
+        "query": "lang_eq",
+        "ms": 248.0935
+      },
+      {
+        "query": "status_eq",
+        "ms": 248.9079
+      },
+      {
+        "query": "year_eq",
+        "ms": 242.4448
+      },
+      {
+        "query": "source_group",
+        "ms": 221.2434
+      },
+      {
+        "query": "topic_eq",
+        "ms": 0.9931
+      },
+      {
+        "query": "status_eq",
+        "ms": 239.2341
+      },
+      {
+        "query": "document_read",
+        "ms": 15.415
+      },
+      {
+        "query": "oa_eq",
+        "ms": 227.1905
+      },
+      {
+        "query": "type_eq",
+        "ms": 251.9099
+      },
+      {
+        "query": "type_eq",
+        "ms": 224.4843
+      },
+      {
+        "query": "year_eq",
+        "ms": 224.8074
+      },
+      {
+        "query": "status_eq",
+        "ms": 248.3975
+      },
+      {
+        "query": "source_group",
+        "ms": 236.8552
+      },
+      {
+        "query": "oa_eq",
+        "ms": 249.7842
+      },
+      {
+        "query": "year_group",
+        "ms": 229.5642
+      },
+      {
+        "query": "oa_eq",
+        "ms": 248.4047
+      },
+      {
+        "query": "document_read",
+        "ms": 20.4007
+      },
+      {
+        "query": "source_group",
+        "ms": 240.6451
+      },
+      {
+        "query": "status_eq",
+        "ms": 228.8631
+      },
+      {
+        "query": "status_eq",
+        "ms": 232.5207
+      },
+      {
+        "query": "type_eq",
+        "ms": 240.5304
+      },
+      {
+        "query": "mixed",
+        "ms": 398.9753
+      },
+      {
+        "query": "document_read",
+        "ms": 20.3435
+      },
+      {
+        "query": "year_group",
+        "ms": 237.4718
+      },
+      {
+        "query": "mixed",
+        "ms": 398.0055
+      },
+      {
+        "query": "mixed",
+        "ms": 387.9522
+      },
+      {
+        "query": "year_group",
+        "ms": 231.4458
+      },
+      {
+        "query": "citation_top",
+        "ms": 233.2793
+      },
+      {
+        "query": "source_group",
+        "ms": 247.144
+      },
+      {
+        "query": "mixed",
+        "ms": 412.1155
+      },
+      {
+        "query": "lang_eq",
+        "ms": 232.4856
+      },
+      {
+        "query": "type_eq",
+        "ms": 244.0581
+      },
+      {
+        "query": "type_eq",
+        "ms": 263.7945
+      },
+      {
+        "query": "oa_eq",
+        "ms": 368.5771
+      },
+      {
+        "query": "year_group",
+        "ms": 377.1617
+      },
+      {
+        "query": "year_eq",
+        "ms": 347.3773
+      },
+      {
+        "query": "year_eq",
+        "ms": 282.9469
+      },
+      {
+        "query": "year_eq",
+        "ms": 682.4189
+      },
+      {
+        "query": "citation_top",
+        "ms": 306.7561
+      },
+      {
+        "query": "year_eq",
+        "ms": 277.9058
+      }
+    ],
+    "checks": 11,
+    "repeats": 10,
+    "warmup": 1,
+    "migration_ms": 613.761099986732
+  }
+}
