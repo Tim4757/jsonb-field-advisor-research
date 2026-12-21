@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from .extended import OUT
 
-def main():
+def main(selection_only=False):
     scenarios=json.loads((OUT/'scenarios.json').read_text(encoding='utf-8'))
     scaling=json.loads((OUT/'scaling.json').read_text(encoding='utf-8'))
     assert len(scaling)==8 and all('test_speedup' in s['methods']['greedy'] for s in scenarios)
@@ -15,14 +15,16 @@ def main():
     profiles=['balanced','filters','analytics','limited']
     titles=['BAL: смешанная','FIL: фильтры','ANA: аналитика','LIM: частый LIMIT']
     fig,axes=plt.subplots(2,2,figsize=(8,10),layout='constrained')
+    fig.suptitle('Два варианта разработанного метода', fontsize=17, weight='bold')
     for p,title,ax in zip(profiles,titles,axes.flat):
         rows=[next(s for s in scenarios if s['profile']==p and s['budget']['name']==f'K{k}') for k in [1,2,3]]
         x=np.arange(3)
         for offset,method,label in [(-.18,'greedy','Жадный'),(.18,'frequency','Частотный')]:
-            ax.bar(x+offset,[s['methods'][method]['test_speedup'] for s in rows],width=.35,label=label)
+            ax.bar(x+offset,[s['methods'][method]['test_speedup'] for s in rows],width=.35,label=label, color=("#22568A" if method=="greedy" else "#CC7026"), hatch=("//" if method=="frequency" else ""),edgecolor="white",linewidth=.4)
         ax.set_xticks(x,['K1','K2','K3']);ax.set(title=title,ylabel='Ускорение к J0')
-        ax.axhline(1,color='black',linewidth=.7);ax.grid(axis='y',alpha=.2);ax.legend(fontsize=10)
+        ax.axhline(1,color='black',linewidth=.7);ax.grid(axis='y',alpha=.2);ax.legend(fontsize=10,prop={"weight":"bold","size":10})
     fig.savefig(dest/'selection.png',dpi=180);plt.close(fig)
+    if selection_only: return
     fig,axes=plt.subplots(2,1,figsize=(8,8),layout='constrained')
     budgets=['K1','K2','K3','storage_tight','write_tight']
     for method,label,ax in zip(['greedy','frequency'],['Жадный','Частотный'],axes):

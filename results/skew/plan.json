@@ -1,0 +1,34 @@
+{
+  "n": 2000,
+  "budget": {
+    "k": 1,
+    "storage": 1.5,
+    "write": 2.0
+  },
+  "weights": {
+    "lookup": 1000,
+    "grouping": 100,
+    "ranking": 50
+  },
+  "fields": {
+    "lookup": "year",
+    "grouping": "source",
+    "ranking": "citations"
+  },
+  "repeats": {
+    "train": 3,
+    "test": 10
+  },
+  "seed": 41037,
+  "threshold": 0.05,
+  "train": {
+    "lookup": "SELECT (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) FROM documents WHERE id >= 1 ORDER BY id LIMIT 1",
+    "grouping": "SELECT (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) AS src,count(*) FROM documents WHERE id >= 1 GROUP BY 1 ORDER BY 1 NULLS FIRST",
+    "ranking": "SELECT id,(CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) AS c FROM documents ORDER BY c DESC NULLS LAST,id LIMIT 50"
+  },
+  "test": {
+    "lookup": "SELECT (CASE WHEN jsonb_typeof(payload #> '{publication_year}') = 'number' THEN (payload #>> '{publication_year}')::numeric ELSE NULL END) FROM documents WHERE id >= 1001 ORDER BY id LIMIT 1",
+    "grouping": "SELECT (CASE WHEN jsonb_typeof(payload #> '{primary_location,source,display_name}') = 'string' THEN (payload #>> '{primary_location,source,display_name}')::text ELSE NULL END) AS src,count(*) FROM documents WHERE id >= 201 GROUP BY 1 ORDER BY 1 NULLS FIRST",
+    "ranking": "SELECT id,(CASE WHEN jsonb_typeof(payload #> '{cited_by_count}') = 'number' THEN (payload #>> '{cited_by_count}')::numeric ELSE NULL END) AS c FROM documents ORDER BY c DESC NULLS LAST,id LIMIT 100"
+  }
+}

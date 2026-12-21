@@ -1,0 +1,72 @@
+{
+  "train": {
+    "medians_ms": {
+      "base": {
+        "lookup": 0.9499,
+        "grouping": 228.7595,
+        "ranking": 250.7452
+      },
+      "year": {
+        "lookup": 0.4649,
+        "grouping": 230.8716,
+        "ranking": 230.2419
+      },
+      "source": {
+        "lookup": 0.8662,
+        "grouping": 5.4921,
+        "ranking": 236.678
+      },
+      "citations": {
+        "lookup": 1.0034,
+        "grouping": 220.5818,
+        "ranking": 1.9837
+      }
+    },
+    "seconds": {
+      "base": 36.36311,
+      "year": 35.064155,
+      "source": 13.24931,
+      "citations": 23.160764999999998
+    }
+  },
+  "test": {
+    "medians_ms": {
+      "base": {
+        "lookup": 0.75515,
+        "grouping": 205.3637,
+        "ranking": 234.51909999999998
+      },
+      "year": {
+        "lookup": 0.6947,
+        "grouping": 207.38729999999998,
+        "ranking": 234.52114999999998
+      },
+      "source": {
+        "lookup": 0.8362499999999999,
+        "grouping": 4.3818,
+        "ranking": 236.76184999999998
+      },
+      "citations": {
+        "lookup": 0.81445,
+        "grouping": 205.60685,
+        "ranking": 2.3018
+      }
+    },
+    "seconds": {
+      "base": 33.017475,
+      "year": 33.1594875,
+      "source": 13.112522499999999,
+      "citations": 21.490225000000002
+    }
+  },
+  "choice": {
+    "frequency": "year",
+    "greedy": "source",
+    "oracle": "source"
+  },
+  "frequency_probe_s": 1.5668925000354648,
+  "greedy_probe_s": 8.41763220015694,
+  "saving_pct": 60.45619673705754,
+  "speedup": 2.5288412279178165,
+  "payback": 1
+}

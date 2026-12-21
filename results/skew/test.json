@@ -1,0 +1,926 @@
+[
+  {
+    "round": -1,
+    "field": "base",
+    "query": "grouping",
+    "ms": 237.9458,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 232.7516,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "source",
+    "query": "ranking",
+    "ms": 264.4872,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.8582,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "base",
+    "query": "ranking",
+    "ms": 257.3915,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.8912,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.8868,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "year",
+    "query": "ranking",
+    "ms": 256.2516,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 3.4431,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.839,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.4123,
+    "matched": true
+  },
+  {
+    "round": -1,
+    "field": "year",
+    "query": "grouping",
+    "ms": 213.2715,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 1.1885,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "base",
+    "query": "grouping",
+    "ms": 206.2742,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.8318,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 436.2822,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "year",
+    "query": "grouping",
+    "ms": 229.3935,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.9352,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.4064,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "year",
+    "query": "ranking",
+    "ms": 239.0955,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.8243,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "source",
+    "query": "ranking",
+    "ms": 239.8189,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "base",
+    "query": "ranking",
+    "ms": 234.6893,
+    "matched": true
+  },
+  {
+    "round": 0,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.3206,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "year",
+    "query": "ranking",
+    "ms": 230.7615,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.8308,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "base",
+    "query": "ranking",
+    "ms": 237.9697,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 1.0132,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "year",
+    "query": "grouping",
+    "ms": 203.1724,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.9526,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.6255,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.3756,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.353,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "source",
+    "query": "ranking",
+    "ms": 282.1273,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 308.4284,
+    "matched": true
+  },
+  {
+    "round": 1,
+    "field": "base",
+    "query": "grouping",
+    "ms": 257.7783,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "year",
+    "query": "grouping",
+    "ms": 232.7693,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "base",
+    "query": "grouping",
+    "ms": 250.5426,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 210.1816,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "source",
+    "query": "ranking",
+    "ms": 231.5942,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "base",
+    "query": "lookup",
+    "ms": 1.0072,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "base",
+    "query": "ranking",
+    "ms": 240.6576,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "year",
+    "query": "ranking",
+    "ms": 243.3426,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.8934,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.4989,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.2888,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.7619,
+    "matched": true
+  },
+  {
+    "round": 2,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.7639,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.766,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.4695,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "base",
+    "query": "ranking",
+    "ms": 226.2829,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.8417,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.8229,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 195.5959,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "year",
+    "query": "grouping",
+    "ms": 210.8408,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "year",
+    "query": "ranking",
+    "ms": 230.4964,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "source",
+    "query": "ranking",
+    "ms": 241.3802,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.3572,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.8505,
+    "matched": true
+  },
+  {
+    "round": 3,
+    "field": "base",
+    "query": "grouping",
+    "ms": 203.4909,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "base",
+    "query": "grouping",
+    "ms": 208.8602,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "year",
+    "query": "grouping",
+    "ms": 213.0392,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "year",
+    "query": "ranking",
+    "ms": 237.4469,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "source",
+    "query": "lookup",
+    "ms": 1.0234,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "base",
+    "query": "ranking",
+    "ms": 229.7498,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "source",
+    "query": "ranking",
+    "ms": 236.0275,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.6656,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "source",
+    "query": "grouping",
+    "ms": 5.9341,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.736,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.8511,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 1.1438,
+    "matched": true
+  },
+  {
+    "round": 4,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 200.5686,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "base",
+    "query": "grouping",
+    "ms": 201.9439,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.6549,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "base",
+    "query": "ranking",
+    "ms": 234.5735,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.5105,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 208.8964,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "year",
+    "query": "ranking",
+    "ms": 234.3063,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.6081,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "source",
+    "query": "ranking",
+    "ms": 231.7226,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.3556,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "year",
+    "query": "grouping",
+    "ms": 220.3712,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.6209,
+    "matched": true
+  },
+  {
+    "round": 5,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.0667,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.6243,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.5632,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "base",
+    "query": "ranking",
+    "ms": 256.2683,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "base",
+    "query": "grouping",
+    "ms": 209.5143,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.3148,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "year",
+    "query": "lookup",
+    "ms": 1.1125,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 204.2301,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.6115,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "year",
+    "query": "grouping",
+    "ms": 203.9338,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "source",
+    "query": "grouping",
+    "ms": 5.6798,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "year",
+    "query": "ranking",
+    "ms": 229.0458,
+    "matched": true
+  },
+  {
+    "round": 6,
+    "field": "source",
+    "query": "ranking",
+    "ms": 237.4962,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.1135,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "year",
+    "query": "ranking",
+    "ms": 234.736,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "base",
+    "query": "grouping",
+    "ms": 204.4532,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.6108,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.2689,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 206.9836,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.9958,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "source",
+    "query": "lookup",
+    "ms": 1.0082,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.435,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "year",
+    "query": "grouping",
+    "ms": 199.0999,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "source",
+    "query": "ranking",
+    "ms": 231.3824,
+    "matched": true
+  },
+  {
+    "round": 7,
+    "field": "base",
+    "query": "ranking",
+    "ms": 234.4647,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.7784,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "year",
+    "query": "ranking",
+    "ms": 235.6627,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.009,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "source",
+    "query": "grouping",
+    "ms": 3.9932,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.3487,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.4191,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "base",
+    "query": "ranking",
+    "ms": 234.2632,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "source",
+    "query": "ranking",
+    "ms": 238.9614,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.6548,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 203.8769,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "base",
+    "query": "grouping",
+    "ms": 202.0022,
+    "matched": true
+  },
+  {
+    "round": 8,
+    "field": "year",
+    "query": "grouping",
+    "ms": 201.163,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "citations",
+    "query": "lookup",
+    "ms": 0.6165,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "source",
+    "query": "ranking",
+    "ms": 233.4921,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "base",
+    "query": "lookup",
+    "ms": 0.7743,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "year",
+    "query": "ranking",
+    "ms": 231.3424,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "year",
+    "query": "grouping",
+    "ms": 199.6538,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "base",
+    "query": "ranking",
+    "ms": 228.8253,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "citations",
+    "query": "ranking",
+    "ms": 2.0755,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "source",
+    "query": "grouping",
+    "ms": 4.0838,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "year",
+    "query": "lookup",
+    "ms": 0.3803,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "citations",
+    "query": "grouping",
+    "ms": 195.7138,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "source",
+    "query": "lookup",
+    "ms": 0.6262,
+    "matched": true
+  },
+  {
+    "round": 9,
+    "field": "base",
+    "query": "grouping",
+    "ms": 196.6361,
+    "matched": true
+  }
+]
